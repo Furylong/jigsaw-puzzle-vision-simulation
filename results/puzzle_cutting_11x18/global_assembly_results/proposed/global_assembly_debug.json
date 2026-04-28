@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-03-26T18:03:48",
+  "algorithm": "proposed",
+  "grid_size": {
+    "rows": 11,
+    "cols": 18
+  },
+  "frame_candidate_ranking": {
+    "method": "proposed_greedy_frame",
+    "trials": [
+      {
+        "start_piece": "0013_piece_013",
+        "start_rot": 1,
+        "cost": 1.0496743894485432
+      },
+      {
+        "start_piece": "0140_piece_140",
+        "start_rot": 3,
+        "cost": 1.0496743894485434
+      },
+      {
+        "start_piece": "0093_piece_093",
+        "start_rot": 0,
+        "cost": 3.8237782893827057
+      },
+      {
+        "start_piece": "0047_piece_047",
+        "start_rot": 2,
+        "cost": 6.631588736579328
+      }
+    ],
+    "selected": {
+      "start_piece": "0013_piece_013",
+      "start_rot": 1,
+      "cost": 1.0496743894485432
+    }
+  },
+  "conflicts": {
+    "duplicate_piece_usage": [],
+    "missing_piece_ids": []
+  },
+  "low_confidence_positions": []
+}

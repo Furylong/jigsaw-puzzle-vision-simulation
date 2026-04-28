@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="72mm"
+  height="73.5625mm"
+  viewBox="8.999999999999996 199.9375 72 73.5625"
+>
+  <defs>
+    <clipPath id="clip-1-7">
+      <path d="M 30,220.9375 C 36,221.71 45.21,216.21 40.81,222.52 C 36.41,228.83 48.41,228.83 46.81,222.52 C 45.21,216.21 54,222.48 60,220.94C 58.55,227.25 58.28,236.27 64.28,232.35 C 70.28,228.43 70.28,241.06 64.28,238.67 C 58.28,236.27 61.24,246.19 60,252.5C 54,251.87 45.61,256.77 47.57,250.45 C 49.52,244.14 37.52,244.14 41.57,250.45 C 45.61,256.77 36,253.28 30,252.5C 29.33,246.19 27.43,236.45 33.43,240.05 C 39.43,243.65 39.43,231.03 33.43,233.74 C 27.43,236.45 29.59,227.25 30,220.9375Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-1-7)">
+    <image
+        href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAJeCAIAAAAWTAivAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAHOUlEQVR4nO3UQQ0AIBDAMMC/50PDXoSkVbDX9swsgOK8DgD+YxxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAZhxAdgFhSQe5WMvZbwAAAABJRU5ErkJggg=="
+        x="0"
+        y="0"
+        width="300"
+        height="505"
+        preserveAspectRatio="none"
+        clip-path="url(#clip-1-7)"
+      />
+  </g>
+  <path d="M 30,220.9375 C 36,221.71 45.21,216.21 40.81,222.52 C 36.41,228.83 48.41,228.83 46.81,222.52 C 45.21,216.21 54,222.48 60,220.94C 58.55,227.25 58.28,236.27 64.28,232.35 C 70.28,228.43 70.28,241.06 64.28,238.67 C 58.28,236.27 61.24,246.19 60,252.5C 54,251.87 45.61,256.77 47.57,250.45 C 49.52,244.14 37.52,244.14 41.57,250.45 C 45.61,256.77 36,253.28 30,252.5C 29.33,246.19 27.43,236.45 33.43,240.05 C 39.43,243.65 39.43,231.03 33.43,233.74 C 27.43,236.45 29.59,227.25 30,220.9375Z" fill="none" stroke="#000000" stroke-width="0.5" />
+</svg>

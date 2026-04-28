@@ -1,0 +1,121 @@
+{
+  "created_at": "2026-03-31T00:44:04",
+  "source_svg_dir": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces",
+  "rows": 3,
+  "cols": 5,
+  "items": [
+    {
+      "source_svg_name": "A1.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A1.svg",
+      "ground_truth_row": 1,
+      "ground_truth_col": 1
+    },
+    {
+      "source_svg_name": "A2.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A2.svg",
+      "ground_truth_row": 1,
+      "ground_truth_col": 2
+    },
+    {
+      "source_svg_name": "A3.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A3.svg",
+      "ground_truth_row": 1,
+      "ground_truth_col": 3
+    },
+    {
+      "source_svg_name": "A4.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A4.svg",
+      "ground_truth_row": 1,
+      "ground_truth_col": 4
+    },
+    {
+      "source_svg_name": "A5.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A5.svg",
+      "ground_truth_row": 1,
+      "ground_truth_col": 5
+    },
+    {
+      "source_svg_name": "B1.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B1.svg",
+      "ground_truth_row": 2,
+      "ground_truth_col": 1
+    },
+    {
+      "source_svg_name": "B2.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B2.svg",
+      "ground_truth_row": 2,
+      "ground_truth_col": 2
+    },
+    {
+      "source_svg_name": "B3.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B3.svg",
+      "ground_truth_row": 2,
+      "ground_truth_col": 3
+    },
+    {
+      "source_svg_name": "B4.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B4.svg",
+      "ground_truth_row": 2,
+      "ground_truth_col": 4
+    },
+    {
+      "source_svg_name": "B5.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B5.svg",
+      "ground_truth_row": 2,
+      "ground_truth_col": 5
+    },
+    {
+      "source_svg_name": "C1.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C1.svg",
+      "ground_truth_row": 3,
+      "ground_truth_col": 1
+    },
+    {
+      "source_svg_name": "C2.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C2.svg",
+      "ground_truth_row": 3,
+      "ground_truth_col": 2
+    },
+    {
+      "source_svg_name": "C3.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C3.svg",
+      "ground_truth_row": 3,
+      "ground_truth_col": 3
+    },
+    {
+      "source_svg_name": "C4.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C4.svg",
+      "ground_truth_row": 3,
+      "ground_truth_col": 4
+    },
+    {
+      "source_svg_name": "C5.svg",
+      "source_svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C5.svg",
+      "ground_truth_row": 3,
+      "ground_truth_col": 5
+    }
+  ],
+  "table": [
+    [
+      "A1.svg",
+      "A2.svg",
+      "A3.svg",
+      "A4.svg",
+      "A5.svg"
+    ],
+    [
+      "B1.svg",
+      "B2.svg",
+      "B3.svg",
+      "B4.svg",
+      "B5.svg"
+    ],
+    [
+      "C1.svg",
+      "C2.svg",
+      "C3.svg",
+      "C4.svg",
+      "C5.svg"
+    ]
+  ]
+}

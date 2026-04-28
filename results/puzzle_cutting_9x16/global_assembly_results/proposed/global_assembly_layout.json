@@ -1,0 +1,747 @@
+{
+  "created_at": "2026-03-27T00:46:28",
+  "algorithm": "proposed",
+  "rows": 9,
+  "cols": 16,
+  "runtime_sec": 44.59734570002183,
+  "grid": [
+    [
+      {
+        "piece_id": "0003_piece_003",
+        "rotation": 1,
+        "confidence": 0.983593
+      },
+      {
+        "piece_id": "0025_piece_025",
+        "rotation": 1,
+        "confidence": 0.983009
+      },
+      {
+        "piece_id": "0131_piece_131",
+        "rotation": 1,
+        "confidence": 0.983258
+      },
+      {
+        "piece_id": "0043_piece_043",
+        "rotation": 1,
+        "confidence": 0.983279
+      },
+      {
+        "piece_id": "0133_piece_133",
+        "rotation": 1,
+        "confidence": 0.983152
+      },
+      {
+        "piece_id": "0033_piece_033",
+        "rotation": 1,
+        "confidence": 0.983263
+      },
+      {
+        "piece_id": "0099_piece_099",
+        "rotation": 1,
+        "confidence": 0.982971
+      },
+      {
+        "piece_id": "0021_piece_021",
+        "rotation": 1,
+        "confidence": 0.982909
+      },
+      {
+        "piece_id": "0055_piece_055",
+        "rotation": 1,
+        "confidence": 0.98327
+      },
+      {
+        "piece_id": "0120_piece_120",
+        "rotation": 1,
+        "confidence": 0.982785
+      },
+      {
+        "piece_id": "0014_piece_014",
+        "rotation": 1,
+        "confidence": 0.983327
+      },
+      {
+        "piece_id": "0005_piece_005",
+        "rotation": 1,
+        "confidence": 0.983407
+      },
+      {
+        "piece_id": "0038_piece_038",
+        "rotation": 1,
+        "confidence": 0.983082
+      },
+      {
+        "piece_id": "0062_piece_062",
+        "rotation": 1,
+        "confidence": 0.983397
+      },
+      {
+        "piece_id": "0023_piece_023",
+        "rotation": 1,
+        "confidence": 0.983538
+      },
+      {
+        "piece_id": "0064_piece_064",
+        "rotation": 1,
+        "confidence": 0.983889
+      }
+    ],
+    [
+      {
+        "piece_id": "0052_piece_052",
+        "rotation": 1,
+        "confidence": 0.983338
+      },
+      {
+        "piece_id": "0134_piece_134",
+        "rotation": 1,
+        "confidence": 0.982908
+      },
+      {
+        "piece_id": "0009_piece_009",
+        "rotation": 1,
+        "confidence": 0.983232
+      },
+      {
+        "piece_id": "0122_piece_122",
+        "rotation": 1,
+        "confidence": 0.983211
+      },
+      {
+        "piece_id": "0079_piece_079",
+        "rotation": 1,
+        "confidence": 0.98301
+      },
+      {
+        "piece_id": "0074_piece_074",
+        "rotation": 1,
+        "confidence": 0.982665
+      },
+      {
+        "piece_id": "0028_piece_028",
+        "rotation": 1,
+        "confidence": 0.983111
+      },
+      {
+        "piece_id": "0054_piece_054",
+        "rotation": 1,
+        "confidence": 0.983097
+      },
+      {
+        "piece_id": "0082_piece_082",
+        "rotation": 1,
+        "confidence": 0.983184
+      },
+      {
+        "piece_id": "0073_piece_073",
+        "rotation": 1,
+        "confidence": 0.982877
+      },
+      {
+        "piece_id": "0007_piece_007",
+        "rotation": 1,
+        "confidence": 0.98325
+      },
+      {
+        "piece_id": "0121_piece_121",
+        "rotation": 1,
+        "confidence": 0.983496
+      },
+      {
+        "piece_id": "0008_piece_008",
+        "rotation": 1,
+        "confidence": 0.983113
+      },
+      {
+        "piece_id": "0123_piece_123",
+        "rotation": 1,
+        "confidence": 0.983518
+      },
+      {
+        "piece_id": "0128_piece_128",
+        "rotation": 1,
+        "confidence": 0.983301
+      },
+      {
+        "piece_id": "0015_piece_015",
+        "rotation": 1,
+        "confidence": 0.983645
+      }
+    ],
+    [
+      {
+        "piece_id": "0071_piece_071",
+        "rotation": 1,
+        "confidence": 0.983626
+      },
+      {
+        "piece_id": "0013_piece_013",
+        "rotation": 1,
+        "confidence": 0.98303
+      },
+      {
+        "piece_id": "0047_piece_047",
+        "rotation": 1,
+        "confidence": 0.983476
+      },
+      {
+        "piece_id": "0066_piece_066",
+        "rotation": 1,
+        "confidence": 0.983395
+      },
+      {
+        "piece_id": "0072_piece_072",
+        "rotation": 1,
+        "confidence": 0.983445
+      },
+      {
+        "piece_id": "0084_piece_084",
+        "rotation": 1,
+        "confidence": 0.983198
+      },
+      {
+        "piece_id": "0058_piece_058",
+        "rotation": 1,
+        "confidence": 0.982883
+      },
+      {
+        "piece_id": "0093_piece_093",
+        "rotation": 1,
+        "confidence": 0.983008
+      },
+      {
+        "piece_id": "0102_piece_102",
+        "rotation": 1,
+        "confidence": 0.983116
+      },
+      {
+        "piece_id": "0075_piece_075",
+        "rotation": 1,
+        "confidence": 0.983218
+      },
+      {
+        "piece_id": "0105_piece_105",
+        "rotation": 1,
+        "confidence": 0.983444
+      },
+      {
+        "piece_id": "0031_piece_031",
+        "rotation": 1,
+        "confidence": 0.983887
+      },
+      {
+        "piece_id": "0060_piece_060",
+        "rotation": 1,
+        "confidence": 0.983387
+      },
+      {
+        "piece_id": "0141_piece_141",
+        "rotation": 1,
+        "confidence": 0.983567
+      },
+      {
+        "piece_id": "0011_piece_011",
+        "rotation": 1,
+        "confidence": 0.983073
+      },
+      {
+        "piece_id": "0022_piece_022",
+        "rotation": 1,
+        "confidence": 0.983247
+      }
+    ],
+    [
+      {
+        "piece_id": "0119_piece_119",
+        "rotation": 1,
+        "confidence": 0.983643
+      },
+      {
+        "piece_id": "0045_piece_045",
+        "rotation": 1,
+        "confidence": 0.982807
+      },
+      {
+        "piece_id": "0057_piece_057",
+        "rotation": 1,
+        "confidence": 0.983519
+      },
+      {
+        "piece_id": "0089_piece_089",
+        "rotation": 1,
+        "confidence": 0.983504
+      },
+      {
+        "piece_id": "0040_piece_040",
+        "rotation": 1,
+        "confidence": 0.983741
+      },
+      {
+        "piece_id": "0026_piece_026",
+        "rotation": 1,
+        "confidence": 0.98361
+      },
+      {
+        "piece_id": "0034_piece_034",
+        "rotation": 1,
+        "confidence": 0.983355
+      },
+      {
+        "piece_id": "0132_piece_132",
+        "rotation": 1,
+        "confidence": 0.982882
+      },
+      {
+        "piece_id": "0129_piece_129",
+        "rotation": 1,
+        "confidence": 0.98312
+      },
+      {
+        "piece_id": "0020_piece_020",
+        "rotation": 1,
+        "confidence": 0.983131
+      },
+      {
+        "piece_id": "0067_piece_067",
+        "rotation": 1,
+        "confidence": 0.983212
+      },
+      {
+        "piece_id": "0016_piece_016",
+        "rotation": 1,
+        "confidence": 0.983878
+      },
+      {
+        "piece_id": "0111_piece_111",
+        "rotation": 1,
+        "confidence": 0.983234
+      },
+      {
+        "piece_id": "0097_piece_097",
+        "rotation": 1,
+        "confidence": 0.983328
+      },
+      {
+        "piece_id": "0032_piece_032",
+        "rotation": 1,
+        "confidence": 0.983338
+      },
+      {
+        "piece_id": "0039_piece_039",
+        "rotation": 1,
+        "confidence": 0.982925
+      }
+    ],
+    [
+      {
+        "piece_id": "0035_piece_035",
+        "rotation": 1,
+        "confidence": 0.983287
+      },
+      {
+        "piece_id": "0070_piece_070",
+        "rotation": 1,
+        "confidence": 0.982981
+      },
+      {
+        "piece_id": "0090_piece_090",
+        "rotation": 1,
+        "confidence": 0.983344
+      },
+      {
+        "piece_id": "0024_piece_024",
+        "rotation": 1,
+        "confidence": 0.983565
+      },
+      {
+        "piece_id": "0049_piece_049",
+        "rotation": 1,
+        "confidence": 0.98325
+      },
+      {
+        "piece_id": "0001_piece_001",
+        "rotation": 1,
+        "confidence": 0.982817
+      },
+      {
+        "piece_id": "0056_piece_056",
+        "rotation": 1,
+        "confidence": 0.983463
+      },
+      {
+        "piece_id": "0088_piece_088",
+        "rotation": 1,
+        "confidence": 0.983171
+      },
+      {
+        "piece_id": "0048_piece_048",
+        "rotation": 1,
+        "confidence": 0.98336
+      },
+      {
+        "piece_id": "0107_piece_107",
+        "rotation": 1,
+        "confidence": 0.983549
+      },
+      {
+        "piece_id": "0046_piece_046",
+        "rotation": 1,
+        "confidence": 0.98355
+      },
+      {
+        "piece_id": "0103_piece_103",
+        "rotation": 1,
+        "confidence": 0.982998
+      },
+      {
+        "piece_id": "0044_piece_044",
+        "rotation": 1,
+        "confidence": 0.983139
+      },
+      {
+        "piece_id": "0087_piece_087",
+        "rotation": 1,
+        "confidence": 0.983538
+      },
+      {
+        "piece_id": "0063_piece_063",
+        "rotation": 1,
+        "confidence": 0.983599
+      },
+      {
+        "piece_id": "0117_piece_117",
+        "rotation": 1,
+        "confidence": 0.983312
+      }
+    ],
+    [
+      {
+        "piece_id": "0068_piece_068",
+        "rotation": 1,
+        "confidence": 0.983044
+      },
+      {
+        "piece_id": "0004_piece_004",
+        "rotation": 1,
+        "confidence": 0.983
+      },
+      {
+        "piece_id": "0135_piece_135",
+        "rotation": 1,
+        "confidence": 0.983172
+      },
+      {
+        "piece_id": "0017_piece_017",
+        "rotation": 1,
+        "confidence": 0.983598
+      },
+      {
+        "piece_id": "0077_piece_077",
+        "rotation": 1,
+        "confidence": 0.983542
+      },
+      {
+        "piece_id": "0101_piece_101",
+        "rotation": 1,
+        "confidence": 0.983686
+      },
+      {
+        "piece_id": "0059_piece_059",
+        "rotation": 1,
+        "confidence": 0.983572
+      },
+      {
+        "piece_id": "0061_piece_061",
+        "rotation": 1,
+        "confidence": 0.983283
+      },
+      {
+        "piece_id": "0114_piece_114",
+        "rotation": 1,
+        "confidence": 0.983518
+      },
+      {
+        "piece_id": "0006_piece_006",
+        "rotation": 1,
+        "confidence": 0.983475
+      },
+      {
+        "piece_id": "0126_piece_126",
+        "rotation": 1,
+        "confidence": 0.983231
+      },
+      {
+        "piece_id": "0110_piece_110",
+        "rotation": 1,
+        "confidence": 0.983077
+      },
+      {
+        "piece_id": "0065_piece_065",
+        "rotation": 1,
+        "confidence": 0.983765
+      },
+      {
+        "piece_id": "0030_piece_030",
+        "rotation": 1,
+        "confidence": 0.983454
+      },
+      {
+        "piece_id": "0051_piece_051",
+        "rotation": 1,
+        "confidence": 0.983479
+      },
+      {
+        "piece_id": "0029_piece_029",
+        "rotation": 1,
+        "confidence": 0.983666
+      }
+    ],
+    [
+      {
+        "piece_id": "0116_piece_116",
+        "rotation": 1,
+        "confidence": 0.983446
+      },
+      {
+        "piece_id": "0136_piece_136",
+        "rotation": 1,
+        "confidence": 0.983034
+      },
+      {
+        "piece_id": "0037_piece_037",
+        "rotation": 1,
+        "confidence": 0.982992
+      },
+      {
+        "piece_id": "0076_piece_076",
+        "rotation": 1,
+        "confidence": 0.983642
+      },
+      {
+        "piece_id": "0106_piece_106",
+        "rotation": 1,
+        "confidence": 0.983496
+      },
+      {
+        "piece_id": "0083_piece_083",
+        "rotation": 1,
+        "confidence": 0.983465
+      },
+      {
+        "piece_id": "0112_piece_112",
+        "rotation": 1,
+        "confidence": 0.983011
+      },
+      {
+        "piece_id": "0142_piece_142",
+        "rotation": 1,
+        "confidence": 0.982692
+      },
+      {
+        "piece_id": "0143_piece_143",
+        "rotation": 1,
+        "confidence": 0.983053
+      },
+      {
+        "piece_id": "0109_piece_109",
+        "rotation": 1,
+        "confidence": 0.983491
+      },
+      {
+        "piece_id": "0094_piece_094",
+        "rotation": 1,
+        "confidence": 0.983244
+      },
+      {
+        "piece_id": "0113_piece_113",
+        "rotation": 1,
+        "confidence": 0.983384
+      },
+      {
+        "piece_id": "0081_piece_081",
+        "rotation": 1,
+        "confidence": 0.983442
+      },
+      {
+        "piece_id": "0127_piece_127",
+        "rotation": 1,
+        "confidence": 0.982661
+      },
+      {
+        "piece_id": "0095_piece_095",
+        "rotation": 1,
+        "confidence": 0.983223
+      },
+      {
+        "piece_id": "0010_piece_010",
+        "rotation": 1,
+        "confidence": 0.983755
+      }
+    ],
+    [
+      {
+        "piece_id": "0080_piece_080",
+        "rotation": 1,
+        "confidence": 0.983653
+      },
+      {
+        "piece_id": "0036_piece_036",
+        "rotation": 1,
+        "confidence": 0.98302
+      },
+      {
+        "piece_id": "0002_piece_002",
+        "rotation": 1,
+        "confidence": 0.982875
+      },
+      {
+        "piece_id": "0096_piece_096",
+        "rotation": 1,
+        "confidence": 0.983445
+      },
+      {
+        "piece_id": "0108_piece_108",
+        "rotation": 1,
+        "confidence": 0.983721
+      },
+      {
+        "piece_id": "0041_piece_041",
+        "rotation": 1,
+        "confidence": 0.983728
+      },
+      {
+        "piece_id": "0078_piece_078",
+        "rotation": 1,
+        "confidence": 0.983027
+      },
+      {
+        "piece_id": "0018_piece_018",
+        "rotation": 1,
+        "confidence": 0.983395
+      },
+      {
+        "piece_id": "0098_piece_098",
+        "rotation": 1,
+        "confidence": 0.983637
+      },
+      {
+        "piece_id": "0085_piece_085",
+        "rotation": 1,
+        "confidence": 0.983587
+      },
+      {
+        "piece_id": "0144_piece_144",
+        "rotation": 1,
+        "confidence": 0.983987
+      },
+      {
+        "piece_id": "0130_piece_130",
+        "rotation": 1,
+        "confidence": 0.98364
+      },
+      {
+        "piece_id": "0086_piece_086",
+        "rotation": 1,
+        "confidence": 0.983021
+      },
+      {
+        "piece_id": "0118_piece_118",
+        "rotation": 1,
+        "confidence": 0.982711
+      },
+      {
+        "piece_id": "0091_piece_091",
+        "rotation": 1,
+        "confidence": 0.982903
+      },
+      {
+        "piece_id": "0100_piece_100",
+        "rotation": 1,
+        "confidence": 0.983436
+      }
+    ],
+    [
+      {
+        "piece_id": "0069_piece_069",
+        "rotation": 1,
+        "confidence": 0.983404
+      },
+      {
+        "piece_id": "0053_piece_053",
+        "rotation": 1,
+        "confidence": 0.983061
+      },
+      {
+        "piece_id": "0050_piece_050",
+        "rotation": 1,
+        "confidence": 0.983169
+      },
+      {
+        "piece_id": "0019_piece_019",
+        "rotation": 1,
+        "confidence": 0.983355
+      },
+      {
+        "piece_id": "0042_piece_042",
+        "rotation": 1,
+        "confidence": 0.983743
+      },
+      {
+        "piece_id": "0138_piece_138",
+        "rotation": 1,
+        "confidence": 0.983643
+      },
+      {
+        "piece_id": "0137_piece_137",
+        "rotation": 1,
+        "confidence": 0.983706
+      },
+      {
+        "piece_id": "0115_piece_115",
+        "rotation": 1,
+        "confidence": 0.983546
+      },
+      {
+        "piece_id": "0139_piece_139",
+        "rotation": 1,
+        "confidence": 0.98304
+      },
+      {
+        "piece_id": "0092_piece_092",
+        "rotation": 1,
+        "confidence": 0.982417
+      },
+      {
+        "piece_id": "0027_piece_027",
+        "rotation": 1,
+        "confidence": 0.983021
+      },
+      {
+        "piece_id": "0012_piece_012",
+        "rotation": 1,
+        "confidence": 0.982937
+      },
+      {
+        "piece_id": "0124_piece_124",
+        "rotation": 1,
+        "confidence": 0.982537
+      },
+      {
+        "piece_id": "0140_piece_140",
+        "rotation": 1,
+        "confidence": 0.983741
+      },
+      {
+        "piece_id": "0104_piece_104",
+        "rotation": 1,
+        "confidence": 0.983024
+      },
+      {
+        "piece_id": "0125_piece_125",
+        "rotation": 1,
+        "confidence": 0.982388
+      }
+    ]
+  ]
+}

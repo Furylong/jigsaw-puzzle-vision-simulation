@@ -1,0 +1,3775 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-03-26T19:41:18.878Z",
+  "puzzle": {
+    "width": 300,
+    "height": 505,
+    "tilesX": 11,
+    "tilesY": 18,
+    "totalPieces": 198
+  },
+  "pieces": [
+    {
+      "id": "A1",
+      "gridX": 0,
+      "gridY": 0,
+      "fileName": "pieces/A1.svg",
+      "label": "A1",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 46.36,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "B1",
+        "bottom": "A2",
+        "left": null
+      }
+    },
+    {
+      "id": "B1",
+      "gridX": 1,
+      "gridY": 0,
+      "fileName": "pieces/B1.svg",
+      "label": "B1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "C1",
+        "bottom": "B2",
+        "left": "A1"
+      }
+    },
+    {
+      "id": "C1",
+      "gridX": 2,
+      "gridY": 0,
+      "fileName": "pieces/C1.svg",
+      "label": "C1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "D1",
+        "bottom": "C2",
+        "left": "B1"
+      }
+    },
+    {
+      "id": "D1",
+      "gridX": 3,
+      "gridY": 0,
+      "fileName": "pieces/D1.svg",
+      "label": "D1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "E1",
+        "bottom": "D2",
+        "left": "C1"
+      }
+    },
+    {
+      "id": "E1",
+      "gridX": 4,
+      "gridY": 0,
+      "fileName": "pieces/E1.svg",
+      "label": "E1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "F1",
+        "bottom": "E2",
+        "left": "D1"
+      }
+    },
+    {
+      "id": "F1",
+      "gridX": 5,
+      "gridY": 0,
+      "fileName": "pieces/F1.svg",
+      "label": "F1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "G1",
+        "bottom": "F2",
+        "left": "E1"
+      }
+    },
+    {
+      "id": "G1",
+      "gridX": 6,
+      "gridY": 0,
+      "fileName": "pieces/G1.svg",
+      "label": "G1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "H1",
+        "bottom": "G2",
+        "left": "F1"
+      }
+    },
+    {
+      "id": "H1",
+      "gridX": 7,
+      "gridY": 0,
+      "fileName": "pieces/H1.svg",
+      "label": "H1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "I1",
+        "bottom": "H2",
+        "left": "G1"
+      }
+    },
+    {
+      "id": "I1",
+      "gridX": 8,
+      "gridY": 0,
+      "fileName": "pieces/I1.svg",
+      "label": "I1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "J1",
+        "bottom": "I2",
+        "left": "H1"
+      }
+    },
+    {
+      "id": "J1",
+      "gridX": 9,
+      "gridY": 0,
+      "fileName": "pieces/J1.svg",
+      "label": "J1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": "K1",
+        "bottom": "J2",
+        "left": "I1"
+      }
+    },
+    {
+      "id": "K1",
+      "gridX": 10,
+      "gridY": 0,
+      "fileName": "pieces/K1.svg",
+      "label": "K1",
+      "bounds": {
+        "x": -19.09,
+        "y": 0,
+        "width": 46.36,
+        "height": 47.15
+      },
+      "connections": {
+        "top": null,
+        "right": null,
+        "bottom": "K2",
+        "left": "J1"
+      }
+    },
+    {
+      "id": "A2",
+      "gridX": 0,
+      "gridY": 1,
+      "fileName": "pieces/A2.svg",
+      "label": "A2",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A1",
+        "right": "B2",
+        "bottom": "A3",
+        "left": null
+      }
+    },
+    {
+      "id": "B2",
+      "gridX": 1,
+      "gridY": 1,
+      "fileName": "pieces/B2.svg",
+      "label": "B2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B1",
+        "right": "C2",
+        "bottom": "B3",
+        "left": "A2"
+      }
+    },
+    {
+      "id": "C2",
+      "gridX": 2,
+      "gridY": 1,
+      "fileName": "pieces/C2.svg",
+      "label": "C2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C1",
+        "right": "D2",
+        "bottom": "C3",
+        "left": "B2"
+      }
+    },
+    {
+      "id": "D2",
+      "gridX": 3,
+      "gridY": 1,
+      "fileName": "pieces/D2.svg",
+      "label": "D2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D1",
+        "right": "E2",
+        "bottom": "D3",
+        "left": "C2"
+      }
+    },
+    {
+      "id": "E2",
+      "gridX": 4,
+      "gridY": 1,
+      "fileName": "pieces/E2.svg",
+      "label": "E2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E1",
+        "right": "F2",
+        "bottom": "E3",
+        "left": "D2"
+      }
+    },
+    {
+      "id": "F2",
+      "gridX": 5,
+      "gridY": 1,
+      "fileName": "pieces/F2.svg",
+      "label": "F2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F1",
+        "right": "G2",
+        "bottom": "F3",
+        "left": "E2"
+      }
+    },
+    {
+      "id": "G2",
+      "gridX": 6,
+      "gridY": 1,
+      "fileName": "pieces/G2.svg",
+      "label": "G2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G1",
+        "right": "H2",
+        "bottom": "G3",
+        "left": "F2"
+      }
+    },
+    {
+      "id": "H2",
+      "gridX": 7,
+      "gridY": 1,
+      "fileName": "pieces/H2.svg",
+      "label": "H2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H1",
+        "right": "I2",
+        "bottom": "H3",
+        "left": "G2"
+      }
+    },
+    {
+      "id": "I2",
+      "gridX": 8,
+      "gridY": 1,
+      "fileName": "pieces/I2.svg",
+      "label": "I2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I1",
+        "right": "J2",
+        "bottom": "I3",
+        "left": "H2"
+      }
+    },
+    {
+      "id": "J2",
+      "gridX": 9,
+      "gridY": 1,
+      "fileName": "pieces/J2.svg",
+      "label": "J2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J1",
+        "right": "K2",
+        "bottom": "J3",
+        "left": "I2"
+      }
+    },
+    {
+      "id": "K2",
+      "gridX": 10,
+      "gridY": 1,
+      "fileName": "pieces/K2.svg",
+      "label": "K2",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K1",
+        "right": null,
+        "bottom": "K3",
+        "left": "J2"
+      }
+    },
+    {
+      "id": "A3",
+      "gridX": 0,
+      "gridY": 2,
+      "fileName": "pieces/A3.svg",
+      "label": "A3",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A2",
+        "right": "B3",
+        "bottom": "A4",
+        "left": null
+      }
+    },
+    {
+      "id": "B3",
+      "gridX": 1,
+      "gridY": 2,
+      "fileName": "pieces/B3.svg",
+      "label": "B3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B2",
+        "right": "C3",
+        "bottom": "B4",
+        "left": "A3"
+      }
+    },
+    {
+      "id": "C3",
+      "gridX": 2,
+      "gridY": 2,
+      "fileName": "pieces/C3.svg",
+      "label": "C3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C2",
+        "right": "D3",
+        "bottom": "C4",
+        "left": "B3"
+      }
+    },
+    {
+      "id": "D3",
+      "gridX": 3,
+      "gridY": 2,
+      "fileName": "pieces/D3.svg",
+      "label": "D3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D2",
+        "right": "E3",
+        "bottom": "D4",
+        "left": "C3"
+      }
+    },
+    {
+      "id": "E3",
+      "gridX": 4,
+      "gridY": 2,
+      "fileName": "pieces/E3.svg",
+      "label": "E3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E2",
+        "right": "F3",
+        "bottom": "E4",
+        "left": "D3"
+      }
+    },
+    {
+      "id": "F3",
+      "gridX": 5,
+      "gridY": 2,
+      "fileName": "pieces/F3.svg",
+      "label": "F3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F2",
+        "right": "G3",
+        "bottom": "F4",
+        "left": "E3"
+      }
+    },
+    {
+      "id": "G3",
+      "gridX": 6,
+      "gridY": 2,
+      "fileName": "pieces/G3.svg",
+      "label": "G3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G2",
+        "right": "H3",
+        "bottom": "G4",
+        "left": "F3"
+      }
+    },
+    {
+      "id": "H3",
+      "gridX": 7,
+      "gridY": 2,
+      "fileName": "pieces/H3.svg",
+      "label": "H3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H2",
+        "right": "I3",
+        "bottom": "H4",
+        "left": "G3"
+      }
+    },
+    {
+      "id": "I3",
+      "gridX": 8,
+      "gridY": 2,
+      "fileName": "pieces/I3.svg",
+      "label": "I3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I2",
+        "right": "J3",
+        "bottom": "I4",
+        "left": "H3"
+      }
+    },
+    {
+      "id": "J3",
+      "gridX": 9,
+      "gridY": 2,
+      "fileName": "pieces/J3.svg",
+      "label": "J3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J2",
+        "right": "K3",
+        "bottom": "J4",
+        "left": "I3"
+      }
+    },
+    {
+      "id": "K3",
+      "gridX": 10,
+      "gridY": 2,
+      "fileName": "pieces/K3.svg",
+      "label": "K3",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K2",
+        "right": null,
+        "bottom": "K4",
+        "left": "J3"
+      }
+    },
+    {
+      "id": "A4",
+      "gridX": 0,
+      "gridY": 3,
+      "fileName": "pieces/A4.svg",
+      "label": "A4",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A3",
+        "right": "B4",
+        "bottom": "A5",
+        "left": null
+      }
+    },
+    {
+      "id": "B4",
+      "gridX": 1,
+      "gridY": 3,
+      "fileName": "pieces/B4.svg",
+      "label": "B4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B3",
+        "right": "C4",
+        "bottom": "B5",
+        "left": "A4"
+      }
+    },
+    {
+      "id": "C4",
+      "gridX": 2,
+      "gridY": 3,
+      "fileName": "pieces/C4.svg",
+      "label": "C4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C3",
+        "right": "D4",
+        "bottom": "C5",
+        "left": "B4"
+      }
+    },
+    {
+      "id": "D4",
+      "gridX": 3,
+      "gridY": 3,
+      "fileName": "pieces/D4.svg",
+      "label": "D4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D3",
+        "right": "E4",
+        "bottom": "D5",
+        "left": "C4"
+      }
+    },
+    {
+      "id": "E4",
+      "gridX": 4,
+      "gridY": 3,
+      "fileName": "pieces/E4.svg",
+      "label": "E4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E3",
+        "right": "F4",
+        "bottom": "E5",
+        "left": "D4"
+      }
+    },
+    {
+      "id": "F4",
+      "gridX": 5,
+      "gridY": 3,
+      "fileName": "pieces/F4.svg",
+      "label": "F4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F3",
+        "right": "G4",
+        "bottom": "F5",
+        "left": "E4"
+      }
+    },
+    {
+      "id": "G4",
+      "gridX": 6,
+      "gridY": 3,
+      "fileName": "pieces/G4.svg",
+      "label": "G4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G3",
+        "right": "H4",
+        "bottom": "G5",
+        "left": "F4"
+      }
+    },
+    {
+      "id": "H4",
+      "gridX": 7,
+      "gridY": 3,
+      "fileName": "pieces/H4.svg",
+      "label": "H4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H3",
+        "right": "I4",
+        "bottom": "H5",
+        "left": "G4"
+      }
+    },
+    {
+      "id": "I4",
+      "gridX": 8,
+      "gridY": 3,
+      "fileName": "pieces/I4.svg",
+      "label": "I4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I3",
+        "right": "J4",
+        "bottom": "I5",
+        "left": "H4"
+      }
+    },
+    {
+      "id": "J4",
+      "gridX": 9,
+      "gridY": 3,
+      "fileName": "pieces/J4.svg",
+      "label": "J4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J3",
+        "right": "K4",
+        "bottom": "J5",
+        "left": "I4"
+      }
+    },
+    {
+      "id": "K4",
+      "gridX": 10,
+      "gridY": 3,
+      "fileName": "pieces/K4.svg",
+      "label": "K4",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K3",
+        "right": null,
+        "bottom": "K5",
+        "left": "J4"
+      }
+    },
+    {
+      "id": "A5",
+      "gridX": 0,
+      "gridY": 4,
+      "fileName": "pieces/A5.svg",
+      "label": "A5",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A4",
+        "right": "B5",
+        "bottom": "A6",
+        "left": null
+      }
+    },
+    {
+      "id": "B5",
+      "gridX": 1,
+      "gridY": 4,
+      "fileName": "pieces/B5.svg",
+      "label": "B5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B4",
+        "right": "C5",
+        "bottom": "B6",
+        "left": "A5"
+      }
+    },
+    {
+      "id": "C5",
+      "gridX": 2,
+      "gridY": 4,
+      "fileName": "pieces/C5.svg",
+      "label": "C5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C4",
+        "right": "D5",
+        "bottom": "C6",
+        "left": "B5"
+      }
+    },
+    {
+      "id": "D5",
+      "gridX": 3,
+      "gridY": 4,
+      "fileName": "pieces/D5.svg",
+      "label": "D5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D4",
+        "right": "E5",
+        "bottom": "D6",
+        "left": "C5"
+      }
+    },
+    {
+      "id": "E5",
+      "gridX": 4,
+      "gridY": 4,
+      "fileName": "pieces/E5.svg",
+      "label": "E5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E4",
+        "right": "F5",
+        "bottom": "E6",
+        "left": "D5"
+      }
+    },
+    {
+      "id": "F5",
+      "gridX": 5,
+      "gridY": 4,
+      "fileName": "pieces/F5.svg",
+      "label": "F5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F4",
+        "right": "G5",
+        "bottom": "F6",
+        "left": "E5"
+      }
+    },
+    {
+      "id": "G5",
+      "gridX": 6,
+      "gridY": 4,
+      "fileName": "pieces/G5.svg",
+      "label": "G5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G4",
+        "right": "H5",
+        "bottom": "G6",
+        "left": "F5"
+      }
+    },
+    {
+      "id": "H5",
+      "gridX": 7,
+      "gridY": 4,
+      "fileName": "pieces/H5.svg",
+      "label": "H5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H4",
+        "right": "I5",
+        "bottom": "H6",
+        "left": "G5"
+      }
+    },
+    {
+      "id": "I5",
+      "gridX": 8,
+      "gridY": 4,
+      "fileName": "pieces/I5.svg",
+      "label": "I5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I4",
+        "right": "J5",
+        "bottom": "I6",
+        "left": "H5"
+      }
+    },
+    {
+      "id": "J5",
+      "gridX": 9,
+      "gridY": 4,
+      "fileName": "pieces/J5.svg",
+      "label": "J5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J4",
+        "right": "K5",
+        "bottom": "J6",
+        "left": "I5"
+      }
+    },
+    {
+      "id": "K5",
+      "gridX": 10,
+      "gridY": 4,
+      "fileName": "pieces/K5.svg",
+      "label": "K5",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K4",
+        "right": null,
+        "bottom": "K6",
+        "left": "J5"
+      }
+    },
+    {
+      "id": "A6",
+      "gridX": 0,
+      "gridY": 5,
+      "fileName": "pieces/A6.svg",
+      "label": "A6",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A5",
+        "right": "B6",
+        "bottom": "A7",
+        "left": null
+      }
+    },
+    {
+      "id": "B6",
+      "gridX": 1,
+      "gridY": 5,
+      "fileName": "pieces/B6.svg",
+      "label": "B6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B5",
+        "right": "C6",
+        "bottom": "B7",
+        "left": "A6"
+      }
+    },
+    {
+      "id": "C6",
+      "gridX": 2,
+      "gridY": 5,
+      "fileName": "pieces/C6.svg",
+      "label": "C6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C5",
+        "right": "D6",
+        "bottom": "C7",
+        "left": "B6"
+      }
+    },
+    {
+      "id": "D6",
+      "gridX": 3,
+      "gridY": 5,
+      "fileName": "pieces/D6.svg",
+      "label": "D6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D5",
+        "right": "E6",
+        "bottom": "D7",
+        "left": "C6"
+      }
+    },
+    {
+      "id": "E6",
+      "gridX": 4,
+      "gridY": 5,
+      "fileName": "pieces/E6.svg",
+      "label": "E6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E5",
+        "right": "F6",
+        "bottom": "E7",
+        "left": "D6"
+      }
+    },
+    {
+      "id": "F6",
+      "gridX": 5,
+      "gridY": 5,
+      "fileName": "pieces/F6.svg",
+      "label": "F6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F5",
+        "right": "G6",
+        "bottom": "F7",
+        "left": "E6"
+      }
+    },
+    {
+      "id": "G6",
+      "gridX": 6,
+      "gridY": 5,
+      "fileName": "pieces/G6.svg",
+      "label": "G6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G5",
+        "right": "H6",
+        "bottom": "G7",
+        "left": "F6"
+      }
+    },
+    {
+      "id": "H6",
+      "gridX": 7,
+      "gridY": 5,
+      "fileName": "pieces/H6.svg",
+      "label": "H6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H5",
+        "right": "I6",
+        "bottom": "H7",
+        "left": "G6"
+      }
+    },
+    {
+      "id": "I6",
+      "gridX": 8,
+      "gridY": 5,
+      "fileName": "pieces/I6.svg",
+      "label": "I6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I5",
+        "right": "J6",
+        "bottom": "I7",
+        "left": "H6"
+      }
+    },
+    {
+      "id": "J6",
+      "gridX": 9,
+      "gridY": 5,
+      "fileName": "pieces/J6.svg",
+      "label": "J6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J5",
+        "right": "K6",
+        "bottom": "J7",
+        "left": "I6"
+      }
+    },
+    {
+      "id": "K6",
+      "gridX": 10,
+      "gridY": 5,
+      "fileName": "pieces/K6.svg",
+      "label": "K6",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K5",
+        "right": null,
+        "bottom": "K7",
+        "left": "J6"
+      }
+    },
+    {
+      "id": "A7",
+      "gridX": 0,
+      "gridY": 6,
+      "fileName": "pieces/A7.svg",
+      "label": "A7",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A6",
+        "right": "B7",
+        "bottom": "A8",
+        "left": null
+      }
+    },
+    {
+      "id": "B7",
+      "gridX": 1,
+      "gridY": 6,
+      "fileName": "pieces/B7.svg",
+      "label": "B7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B6",
+        "right": "C7",
+        "bottom": "B8",
+        "left": "A7"
+      }
+    },
+    {
+      "id": "C7",
+      "gridX": 2,
+      "gridY": 6,
+      "fileName": "pieces/C7.svg",
+      "label": "C7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C6",
+        "right": "D7",
+        "bottom": "C8",
+        "left": "B7"
+      }
+    },
+    {
+      "id": "D7",
+      "gridX": 3,
+      "gridY": 6,
+      "fileName": "pieces/D7.svg",
+      "label": "D7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D6",
+        "right": "E7",
+        "bottom": "D8",
+        "left": "C7"
+      }
+    },
+    {
+      "id": "E7",
+      "gridX": 4,
+      "gridY": 6,
+      "fileName": "pieces/E7.svg",
+      "label": "E7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E6",
+        "right": "F7",
+        "bottom": "E8",
+        "left": "D7"
+      }
+    },
+    {
+      "id": "F7",
+      "gridX": 5,
+      "gridY": 6,
+      "fileName": "pieces/F7.svg",
+      "label": "F7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F6",
+        "right": "G7",
+        "bottom": "F8",
+        "left": "E7"
+      }
+    },
+    {
+      "id": "G7",
+      "gridX": 6,
+      "gridY": 6,
+      "fileName": "pieces/G7.svg",
+      "label": "G7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G6",
+        "right": "H7",
+        "bottom": "G8",
+        "left": "F7"
+      }
+    },
+    {
+      "id": "H7",
+      "gridX": 7,
+      "gridY": 6,
+      "fileName": "pieces/H7.svg",
+      "label": "H7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H6",
+        "right": "I7",
+        "bottom": "H8",
+        "left": "G7"
+      }
+    },
+    {
+      "id": "I7",
+      "gridX": 8,
+      "gridY": 6,
+      "fileName": "pieces/I7.svg",
+      "label": "I7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I6",
+        "right": "J7",
+        "bottom": "I8",
+        "left": "H7"
+      }
+    },
+    {
+      "id": "J7",
+      "gridX": 9,
+      "gridY": 6,
+      "fileName": "pieces/J7.svg",
+      "label": "J7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J6",
+        "right": "K7",
+        "bottom": "J8",
+        "left": "I7"
+      }
+    },
+    {
+      "id": "K7",
+      "gridX": 10,
+      "gridY": 6,
+      "fileName": "pieces/K7.svg",
+      "label": "K7",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K6",
+        "right": null,
+        "bottom": "K8",
+        "left": "J7"
+      }
+    },
+    {
+      "id": "A8",
+      "gridX": 0,
+      "gridY": 7,
+      "fileName": "pieces/A8.svg",
+      "label": "A8",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A7",
+        "right": "B8",
+        "bottom": "A9",
+        "left": null
+      }
+    },
+    {
+      "id": "B8",
+      "gridX": 1,
+      "gridY": 7,
+      "fileName": "pieces/B8.svg",
+      "label": "B8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B7",
+        "right": "C8",
+        "bottom": "B9",
+        "left": "A8"
+      }
+    },
+    {
+      "id": "C8",
+      "gridX": 2,
+      "gridY": 7,
+      "fileName": "pieces/C8.svg",
+      "label": "C8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C7",
+        "right": "D8",
+        "bottom": "C9",
+        "left": "B8"
+      }
+    },
+    {
+      "id": "D8",
+      "gridX": 3,
+      "gridY": 7,
+      "fileName": "pieces/D8.svg",
+      "label": "D8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D7",
+        "right": "E8",
+        "bottom": "D9",
+        "left": "C8"
+      }
+    },
+    {
+      "id": "E8",
+      "gridX": 4,
+      "gridY": 7,
+      "fileName": "pieces/E8.svg",
+      "label": "E8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E7",
+        "right": "F8",
+        "bottom": "E9",
+        "left": "D8"
+      }
+    },
+    {
+      "id": "F8",
+      "gridX": 5,
+      "gridY": 7,
+      "fileName": "pieces/F8.svg",
+      "label": "F8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F7",
+        "right": "G8",
+        "bottom": "F9",
+        "left": "E8"
+      }
+    },
+    {
+      "id": "G8",
+      "gridX": 6,
+      "gridY": 7,
+      "fileName": "pieces/G8.svg",
+      "label": "G8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G7",
+        "right": "H8",
+        "bottom": "G9",
+        "left": "F8"
+      }
+    },
+    {
+      "id": "H8",
+      "gridX": 7,
+      "gridY": 7,
+      "fileName": "pieces/H8.svg",
+      "label": "H8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H7",
+        "right": "I8",
+        "bottom": "H9",
+        "left": "G8"
+      }
+    },
+    {
+      "id": "I8",
+      "gridX": 8,
+      "gridY": 7,
+      "fileName": "pieces/I8.svg",
+      "label": "I8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I7",
+        "right": "J8",
+        "bottom": "I9",
+        "left": "H8"
+      }
+    },
+    {
+      "id": "J8",
+      "gridX": 9,
+      "gridY": 7,
+      "fileName": "pieces/J8.svg",
+      "label": "J8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J7",
+        "right": "K8",
+        "bottom": "J9",
+        "left": "I8"
+      }
+    },
+    {
+      "id": "K8",
+      "gridX": 10,
+      "gridY": 7,
+      "fileName": "pieces/K8.svg",
+      "label": "K8",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K7",
+        "right": null,
+        "bottom": "K9",
+        "left": "J8"
+      }
+    },
+    {
+      "id": "A9",
+      "gridX": 0,
+      "gridY": 8,
+      "fileName": "pieces/A9.svg",
+      "label": "A9",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A8",
+        "right": "B9",
+        "bottom": "A10",
+        "left": null
+      }
+    },
+    {
+      "id": "B9",
+      "gridX": 1,
+      "gridY": 8,
+      "fileName": "pieces/B9.svg",
+      "label": "B9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B8",
+        "right": "C9",
+        "bottom": "B10",
+        "left": "A9"
+      }
+    },
+    {
+      "id": "C9",
+      "gridX": 2,
+      "gridY": 8,
+      "fileName": "pieces/C9.svg",
+      "label": "C9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C8",
+        "right": "D9",
+        "bottom": "C10",
+        "left": "B9"
+      }
+    },
+    {
+      "id": "D9",
+      "gridX": 3,
+      "gridY": 8,
+      "fileName": "pieces/D9.svg",
+      "label": "D9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D8",
+        "right": "E9",
+        "bottom": "D10",
+        "left": "C9"
+      }
+    },
+    {
+      "id": "E9",
+      "gridX": 4,
+      "gridY": 8,
+      "fileName": "pieces/E9.svg",
+      "label": "E9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E8",
+        "right": "F9",
+        "bottom": "E10",
+        "left": "D9"
+      }
+    },
+    {
+      "id": "F9",
+      "gridX": 5,
+      "gridY": 8,
+      "fileName": "pieces/F9.svg",
+      "label": "F9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F8",
+        "right": "G9",
+        "bottom": "F10",
+        "left": "E9"
+      }
+    },
+    {
+      "id": "G9",
+      "gridX": 6,
+      "gridY": 8,
+      "fileName": "pieces/G9.svg",
+      "label": "G9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G8",
+        "right": "H9",
+        "bottom": "G10",
+        "left": "F9"
+      }
+    },
+    {
+      "id": "H9",
+      "gridX": 7,
+      "gridY": 8,
+      "fileName": "pieces/H9.svg",
+      "label": "H9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H8",
+        "right": "I9",
+        "bottom": "H10",
+        "left": "G9"
+      }
+    },
+    {
+      "id": "I9",
+      "gridX": 8,
+      "gridY": 8,
+      "fileName": "pieces/I9.svg",
+      "label": "I9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I8",
+        "right": "J9",
+        "bottom": "I10",
+        "left": "H9"
+      }
+    },
+    {
+      "id": "J9",
+      "gridX": 9,
+      "gridY": 8,
+      "fileName": "pieces/J9.svg",
+      "label": "J9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J8",
+        "right": "K9",
+        "bottom": "J10",
+        "left": "I9"
+      }
+    },
+    {
+      "id": "K9",
+      "gridX": 10,
+      "gridY": 8,
+      "fileName": "pieces/K9.svg",
+      "label": "K9",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K8",
+        "right": null,
+        "bottom": "K10",
+        "left": "J9"
+      }
+    },
+    {
+      "id": "A10",
+      "gridX": 0,
+      "gridY": 9,
+      "fileName": "pieces/A10.svg",
+      "label": "A10",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A9",
+        "right": "B10",
+        "bottom": "A11",
+        "left": null
+      }
+    },
+    {
+      "id": "B10",
+      "gridX": 1,
+      "gridY": 9,
+      "fileName": "pieces/B10.svg",
+      "label": "B10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B9",
+        "right": "C10",
+        "bottom": "B11",
+        "left": "A10"
+      }
+    },
+    {
+      "id": "C10",
+      "gridX": 2,
+      "gridY": 9,
+      "fileName": "pieces/C10.svg",
+      "label": "C10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C9",
+        "right": "D10",
+        "bottom": "C11",
+        "left": "B10"
+      }
+    },
+    {
+      "id": "D10",
+      "gridX": 3,
+      "gridY": 9,
+      "fileName": "pieces/D10.svg",
+      "label": "D10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D9",
+        "right": "E10",
+        "bottom": "D11",
+        "left": "C10"
+      }
+    },
+    {
+      "id": "E10",
+      "gridX": 4,
+      "gridY": 9,
+      "fileName": "pieces/E10.svg",
+      "label": "E10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E9",
+        "right": "F10",
+        "bottom": "E11",
+        "left": "D10"
+      }
+    },
+    {
+      "id": "F10",
+      "gridX": 5,
+      "gridY": 9,
+      "fileName": "pieces/F10.svg",
+      "label": "F10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F9",
+        "right": "G10",
+        "bottom": "F11",
+        "left": "E10"
+      }
+    },
+    {
+      "id": "G10",
+      "gridX": 6,
+      "gridY": 9,
+      "fileName": "pieces/G10.svg",
+      "label": "G10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G9",
+        "right": "H10",
+        "bottom": "G11",
+        "left": "F10"
+      }
+    },
+    {
+      "id": "H10",
+      "gridX": 7,
+      "gridY": 9,
+      "fileName": "pieces/H10.svg",
+      "label": "H10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H9",
+        "right": "I10",
+        "bottom": "H11",
+        "left": "G10"
+      }
+    },
+    {
+      "id": "I10",
+      "gridX": 8,
+      "gridY": 9,
+      "fileName": "pieces/I10.svg",
+      "label": "I10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I9",
+        "right": "J10",
+        "bottom": "I11",
+        "left": "H10"
+      }
+    },
+    {
+      "id": "J10",
+      "gridX": 9,
+      "gridY": 9,
+      "fileName": "pieces/J10.svg",
+      "label": "J10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J9",
+        "right": "K10",
+        "bottom": "J11",
+        "left": "I10"
+      }
+    },
+    {
+      "id": "K10",
+      "gridX": 10,
+      "gridY": 9,
+      "fileName": "pieces/K10.svg",
+      "label": "K10",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K9",
+        "right": null,
+        "bottom": "K11",
+        "left": "J10"
+      }
+    },
+    {
+      "id": "A11",
+      "gridX": 0,
+      "gridY": 10,
+      "fileName": "pieces/A11.svg",
+      "label": "A11",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A10",
+        "right": "B11",
+        "bottom": "A12",
+        "left": null
+      }
+    },
+    {
+      "id": "B11",
+      "gridX": 1,
+      "gridY": 10,
+      "fileName": "pieces/B11.svg",
+      "label": "B11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B10",
+        "right": "C11",
+        "bottom": "B12",
+        "left": "A11"
+      }
+    },
+    {
+      "id": "C11",
+      "gridX": 2,
+      "gridY": 10,
+      "fileName": "pieces/C11.svg",
+      "label": "C11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C10",
+        "right": "D11",
+        "bottom": "C12",
+        "left": "B11"
+      }
+    },
+    {
+      "id": "D11",
+      "gridX": 3,
+      "gridY": 10,
+      "fileName": "pieces/D11.svg",
+      "label": "D11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D10",
+        "right": "E11",
+        "bottom": "D12",
+        "left": "C11"
+      }
+    },
+    {
+      "id": "E11",
+      "gridX": 4,
+      "gridY": 10,
+      "fileName": "pieces/E11.svg",
+      "label": "E11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E10",
+        "right": "F11",
+        "bottom": "E12",
+        "left": "D11"
+      }
+    },
+    {
+      "id": "F11",
+      "gridX": 5,
+      "gridY": 10,
+      "fileName": "pieces/F11.svg",
+      "label": "F11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F10",
+        "right": "G11",
+        "bottom": "F12",
+        "left": "E11"
+      }
+    },
+    {
+      "id": "G11",
+      "gridX": 6,
+      "gridY": 10,
+      "fileName": "pieces/G11.svg",
+      "label": "G11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G10",
+        "right": "H11",
+        "bottom": "G12",
+        "left": "F11"
+      }
+    },
+    {
+      "id": "H11",
+      "gridX": 7,
+      "gridY": 10,
+      "fileName": "pieces/H11.svg",
+      "label": "H11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H10",
+        "right": "I11",
+        "bottom": "H12",
+        "left": "G11"
+      }
+    },
+    {
+      "id": "I11",
+      "gridX": 8,
+      "gridY": 10,
+      "fileName": "pieces/I11.svg",
+      "label": "I11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I10",
+        "right": "J11",
+        "bottom": "I12",
+        "left": "H11"
+      }
+    },
+    {
+      "id": "J11",
+      "gridX": 9,
+      "gridY": 10,
+      "fileName": "pieces/J11.svg",
+      "label": "J11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J10",
+        "right": "K11",
+        "bottom": "J12",
+        "left": "I11"
+      }
+    },
+    {
+      "id": "K11",
+      "gridX": 10,
+      "gridY": 10,
+      "fileName": "pieces/K11.svg",
+      "label": "K11",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K10",
+        "right": null,
+        "bottom": "K12",
+        "left": "J11"
+      }
+    },
+    {
+      "id": "A12",
+      "gridX": 0,
+      "gridY": 11,
+      "fileName": "pieces/A12.svg",
+      "label": "A12",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A11",
+        "right": "B12",
+        "bottom": "A13",
+        "left": null
+      }
+    },
+    {
+      "id": "B12",
+      "gridX": 1,
+      "gridY": 11,
+      "fileName": "pieces/B12.svg",
+      "label": "B12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B11",
+        "right": "C12",
+        "bottom": "B13",
+        "left": "A12"
+      }
+    },
+    {
+      "id": "C12",
+      "gridX": 2,
+      "gridY": 11,
+      "fileName": "pieces/C12.svg",
+      "label": "C12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C11",
+        "right": "D12",
+        "bottom": "C13",
+        "left": "B12"
+      }
+    },
+    {
+      "id": "D12",
+      "gridX": 3,
+      "gridY": 11,
+      "fileName": "pieces/D12.svg",
+      "label": "D12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D11",
+        "right": "E12",
+        "bottom": "D13",
+        "left": "C12"
+      }
+    },
+    {
+      "id": "E12",
+      "gridX": 4,
+      "gridY": 11,
+      "fileName": "pieces/E12.svg",
+      "label": "E12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E11",
+        "right": "F12",
+        "bottom": "E13",
+        "left": "D12"
+      }
+    },
+    {
+      "id": "F12",
+      "gridX": 5,
+      "gridY": 11,
+      "fileName": "pieces/F12.svg",
+      "label": "F12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F11",
+        "right": "G12",
+        "bottom": "F13",
+        "left": "E12"
+      }
+    },
+    {
+      "id": "G12",
+      "gridX": 6,
+      "gridY": 11,
+      "fileName": "pieces/G12.svg",
+      "label": "G12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G11",
+        "right": "H12",
+        "bottom": "G13",
+        "left": "F12"
+      }
+    },
+    {
+      "id": "H12",
+      "gridX": 7,
+      "gridY": 11,
+      "fileName": "pieces/H12.svg",
+      "label": "H12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H11",
+        "right": "I12",
+        "bottom": "H13",
+        "left": "G12"
+      }
+    },
+    {
+      "id": "I12",
+      "gridX": 8,
+      "gridY": 11,
+      "fileName": "pieces/I12.svg",
+      "label": "I12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I11",
+        "right": "J12",
+        "bottom": "I13",
+        "left": "H12"
+      }
+    },
+    {
+      "id": "J12",
+      "gridX": 9,
+      "gridY": 11,
+      "fileName": "pieces/J12.svg",
+      "label": "J12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J11",
+        "right": "K12",
+        "bottom": "J13",
+        "left": "I12"
+      }
+    },
+    {
+      "id": "K12",
+      "gridX": 10,
+      "gridY": 11,
+      "fileName": "pieces/K12.svg",
+      "label": "K12",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K11",
+        "right": null,
+        "bottom": "K13",
+        "left": "J12"
+      }
+    },
+    {
+      "id": "A13",
+      "gridX": 0,
+      "gridY": 12,
+      "fileName": "pieces/A13.svg",
+      "label": "A13",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A12",
+        "right": "B13",
+        "bottom": "A14",
+        "left": null
+      }
+    },
+    {
+      "id": "B13",
+      "gridX": 1,
+      "gridY": 12,
+      "fileName": "pieces/B13.svg",
+      "label": "B13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B12",
+        "right": "C13",
+        "bottom": "B14",
+        "left": "A13"
+      }
+    },
+    {
+      "id": "C13",
+      "gridX": 2,
+      "gridY": 12,
+      "fileName": "pieces/C13.svg",
+      "label": "C13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C12",
+        "right": "D13",
+        "bottom": "C14",
+        "left": "B13"
+      }
+    },
+    {
+      "id": "D13",
+      "gridX": 3,
+      "gridY": 12,
+      "fileName": "pieces/D13.svg",
+      "label": "D13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D12",
+        "right": "E13",
+        "bottom": "D14",
+        "left": "C13"
+      }
+    },
+    {
+      "id": "E13",
+      "gridX": 4,
+      "gridY": 12,
+      "fileName": "pieces/E13.svg",
+      "label": "E13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E12",
+        "right": "F13",
+        "bottom": "E14",
+        "left": "D13"
+      }
+    },
+    {
+      "id": "F13",
+      "gridX": 5,
+      "gridY": 12,
+      "fileName": "pieces/F13.svg",
+      "label": "F13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F12",
+        "right": "G13",
+        "bottom": "F14",
+        "left": "E13"
+      }
+    },
+    {
+      "id": "G13",
+      "gridX": 6,
+      "gridY": 12,
+      "fileName": "pieces/G13.svg",
+      "label": "G13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G12",
+        "right": "H13",
+        "bottom": "G14",
+        "left": "F13"
+      }
+    },
+    {
+      "id": "H13",
+      "gridX": 7,
+      "gridY": 12,
+      "fileName": "pieces/H13.svg",
+      "label": "H13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H12",
+        "right": "I13",
+        "bottom": "H14",
+        "left": "G13"
+      }
+    },
+    {
+      "id": "I13",
+      "gridX": 8,
+      "gridY": 12,
+      "fileName": "pieces/I13.svg",
+      "label": "I13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I12",
+        "right": "J13",
+        "bottom": "I14",
+        "left": "H13"
+      }
+    },
+    {
+      "id": "J13",
+      "gridX": 9,
+      "gridY": 12,
+      "fileName": "pieces/J13.svg",
+      "label": "J13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J12",
+        "right": "K13",
+        "bottom": "J14",
+        "left": "I13"
+      }
+    },
+    {
+      "id": "K13",
+      "gridX": 10,
+      "gridY": 12,
+      "fileName": "pieces/K13.svg",
+      "label": "K13",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K12",
+        "right": null,
+        "bottom": "K14",
+        "left": "J13"
+      }
+    },
+    {
+      "id": "A14",
+      "gridX": 0,
+      "gridY": 13,
+      "fileName": "pieces/A14.svg",
+      "label": "A14",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A13",
+        "right": "B14",
+        "bottom": "A15",
+        "left": null
+      }
+    },
+    {
+      "id": "B14",
+      "gridX": 1,
+      "gridY": 13,
+      "fileName": "pieces/B14.svg",
+      "label": "B14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B13",
+        "right": "C14",
+        "bottom": "B15",
+        "left": "A14"
+      }
+    },
+    {
+      "id": "C14",
+      "gridX": 2,
+      "gridY": 13,
+      "fileName": "pieces/C14.svg",
+      "label": "C14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C13",
+        "right": "D14",
+        "bottom": "C15",
+        "left": "B14"
+      }
+    },
+    {
+      "id": "D14",
+      "gridX": 3,
+      "gridY": 13,
+      "fileName": "pieces/D14.svg",
+      "label": "D14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D13",
+        "right": "E14",
+        "bottom": "D15",
+        "left": "C14"
+      }
+    },
+    {
+      "id": "E14",
+      "gridX": 4,
+      "gridY": 13,
+      "fileName": "pieces/E14.svg",
+      "label": "E14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E13",
+        "right": "F14",
+        "bottom": "E15",
+        "left": "D14"
+      }
+    },
+    {
+      "id": "F14",
+      "gridX": 5,
+      "gridY": 13,
+      "fileName": "pieces/F14.svg",
+      "label": "F14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F13",
+        "right": "G14",
+        "bottom": "F15",
+        "left": "E14"
+      }
+    },
+    {
+      "id": "G14",
+      "gridX": 6,
+      "gridY": 13,
+      "fileName": "pieces/G14.svg",
+      "label": "G14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G13",
+        "right": "H14",
+        "bottom": "G15",
+        "left": "F14"
+      }
+    },
+    {
+      "id": "H14",
+      "gridX": 7,
+      "gridY": 13,
+      "fileName": "pieces/H14.svg",
+      "label": "H14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H13",
+        "right": "I14",
+        "bottom": "H15",
+        "left": "G14"
+      }
+    },
+    {
+      "id": "I14",
+      "gridX": 8,
+      "gridY": 13,
+      "fileName": "pieces/I14.svg",
+      "label": "I14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I13",
+        "right": "J14",
+        "bottom": "I15",
+        "left": "H14"
+      }
+    },
+    {
+      "id": "J14",
+      "gridX": 9,
+      "gridY": 13,
+      "fileName": "pieces/J14.svg",
+      "label": "J14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J13",
+        "right": "K14",
+        "bottom": "J15",
+        "left": "I14"
+      }
+    },
+    {
+      "id": "K14",
+      "gridX": 10,
+      "gridY": 13,
+      "fileName": "pieces/K14.svg",
+      "label": "K14",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K13",
+        "right": null,
+        "bottom": "K15",
+        "left": "J14"
+      }
+    },
+    {
+      "id": "A15",
+      "gridX": 0,
+      "gridY": 14,
+      "fileName": "pieces/A15.svg",
+      "label": "A15",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A14",
+        "right": "B15",
+        "bottom": "A16",
+        "left": null
+      }
+    },
+    {
+      "id": "B15",
+      "gridX": 1,
+      "gridY": 14,
+      "fileName": "pieces/B15.svg",
+      "label": "B15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B14",
+        "right": "C15",
+        "bottom": "B16",
+        "left": "A15"
+      }
+    },
+    {
+      "id": "C15",
+      "gridX": 2,
+      "gridY": 14,
+      "fileName": "pieces/C15.svg",
+      "label": "C15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C14",
+        "right": "D15",
+        "bottom": "C16",
+        "left": "B15"
+      }
+    },
+    {
+      "id": "D15",
+      "gridX": 3,
+      "gridY": 14,
+      "fileName": "pieces/D15.svg",
+      "label": "D15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D14",
+        "right": "E15",
+        "bottom": "D16",
+        "left": "C15"
+      }
+    },
+    {
+      "id": "E15",
+      "gridX": 4,
+      "gridY": 14,
+      "fileName": "pieces/E15.svg",
+      "label": "E15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E14",
+        "right": "F15",
+        "bottom": "E16",
+        "left": "D15"
+      }
+    },
+    {
+      "id": "F15",
+      "gridX": 5,
+      "gridY": 14,
+      "fileName": "pieces/F15.svg",
+      "label": "F15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F14",
+        "right": "G15",
+        "bottom": "F16",
+        "left": "E15"
+      }
+    },
+    {
+      "id": "G15",
+      "gridX": 6,
+      "gridY": 14,
+      "fileName": "pieces/G15.svg",
+      "label": "G15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G14",
+        "right": "H15",
+        "bottom": "G16",
+        "left": "F15"
+      }
+    },
+    {
+      "id": "H15",
+      "gridX": 7,
+      "gridY": 14,
+      "fileName": "pieces/H15.svg",
+      "label": "H15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H14",
+        "right": "I15",
+        "bottom": "H16",
+        "left": "G15"
+      }
+    },
+    {
+      "id": "I15",
+      "gridX": 8,
+      "gridY": 14,
+      "fileName": "pieces/I15.svg",
+      "label": "I15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I14",
+        "right": "J15",
+        "bottom": "I16",
+        "left": "H15"
+      }
+    },
+    {
+      "id": "J15",
+      "gridX": 9,
+      "gridY": 14,
+      "fileName": "pieces/J15.svg",
+      "label": "J15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J14",
+        "right": "K15",
+        "bottom": "J16",
+        "left": "I15"
+      }
+    },
+    {
+      "id": "K15",
+      "gridX": 10,
+      "gridY": 14,
+      "fileName": "pieces/K15.svg",
+      "label": "K15",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K14",
+        "right": null,
+        "bottom": "K16",
+        "left": "J15"
+      }
+    },
+    {
+      "id": "A16",
+      "gridX": 0,
+      "gridY": 15,
+      "fileName": "pieces/A16.svg",
+      "label": "A16",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A15",
+        "right": "B16",
+        "bottom": "A17",
+        "left": null
+      }
+    },
+    {
+      "id": "B16",
+      "gridX": 1,
+      "gridY": 15,
+      "fileName": "pieces/B16.svg",
+      "label": "B16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B15",
+        "right": "C16",
+        "bottom": "B17",
+        "left": "A16"
+      }
+    },
+    {
+      "id": "C16",
+      "gridX": 2,
+      "gridY": 15,
+      "fileName": "pieces/C16.svg",
+      "label": "C16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C15",
+        "right": "D16",
+        "bottom": "C17",
+        "left": "B16"
+      }
+    },
+    {
+      "id": "D16",
+      "gridX": 3,
+      "gridY": 15,
+      "fileName": "pieces/D16.svg",
+      "label": "D16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D15",
+        "right": "E16",
+        "bottom": "D17",
+        "left": "C16"
+      }
+    },
+    {
+      "id": "E16",
+      "gridX": 4,
+      "gridY": 15,
+      "fileName": "pieces/E16.svg",
+      "label": "E16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E15",
+        "right": "F16",
+        "bottom": "E17",
+        "left": "D16"
+      }
+    },
+    {
+      "id": "F16",
+      "gridX": 5,
+      "gridY": 15,
+      "fileName": "pieces/F16.svg",
+      "label": "F16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F15",
+        "right": "G16",
+        "bottom": "F17",
+        "left": "E16"
+      }
+    },
+    {
+      "id": "G16",
+      "gridX": 6,
+      "gridY": 15,
+      "fileName": "pieces/G16.svg",
+      "label": "G16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G15",
+        "right": "H16",
+        "bottom": "G17",
+        "left": "F16"
+      }
+    },
+    {
+      "id": "H16",
+      "gridX": 7,
+      "gridY": 15,
+      "fileName": "pieces/H16.svg",
+      "label": "H16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H15",
+        "right": "I16",
+        "bottom": "H17",
+        "left": "G16"
+      }
+    },
+    {
+      "id": "I16",
+      "gridX": 8,
+      "gridY": 15,
+      "fileName": "pieces/I16.svg",
+      "label": "I16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I15",
+        "right": "J16",
+        "bottom": "I17",
+        "left": "H16"
+      }
+    },
+    {
+      "id": "J16",
+      "gridX": 9,
+      "gridY": 15,
+      "fileName": "pieces/J16.svg",
+      "label": "J16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J15",
+        "right": "K16",
+        "bottom": "J17",
+        "left": "I16"
+      }
+    },
+    {
+      "id": "K16",
+      "gridX": 10,
+      "gridY": 15,
+      "fileName": "pieces/K16.svg",
+      "label": "K16",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K15",
+        "right": null,
+        "bottom": "K17",
+        "left": "J16"
+      }
+    },
+    {
+      "id": "A17",
+      "gridX": 0,
+      "gridY": 16,
+      "fileName": "pieces/A17.svg",
+      "label": "A17",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "A16",
+        "right": "B17",
+        "bottom": "A18",
+        "left": null
+      }
+    },
+    {
+      "id": "B17",
+      "gridX": 1,
+      "gridY": 16,
+      "fileName": "pieces/B17.svg",
+      "label": "B17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "B16",
+        "right": "C17",
+        "bottom": "B18",
+        "left": "A17"
+      }
+    },
+    {
+      "id": "C17",
+      "gridX": 2,
+      "gridY": 16,
+      "fileName": "pieces/C17.svg",
+      "label": "C17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "C16",
+        "right": "D17",
+        "bottom": "C18",
+        "left": "B17"
+      }
+    },
+    {
+      "id": "D17",
+      "gridX": 3,
+      "gridY": 16,
+      "fileName": "pieces/D17.svg",
+      "label": "D17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "D16",
+        "right": "E17",
+        "bottom": "D18",
+        "left": "C17"
+      }
+    },
+    {
+      "id": "E17",
+      "gridX": 4,
+      "gridY": 16,
+      "fileName": "pieces/E17.svg",
+      "label": "E17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "E16",
+        "right": "F17",
+        "bottom": "E18",
+        "left": "D17"
+      }
+    },
+    {
+      "id": "F17",
+      "gridX": 5,
+      "gridY": 16,
+      "fileName": "pieces/F17.svg",
+      "label": "F17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "F16",
+        "right": "G17",
+        "bottom": "F18",
+        "left": "E17"
+      }
+    },
+    {
+      "id": "G17",
+      "gridX": 6,
+      "gridY": 16,
+      "fileName": "pieces/G17.svg",
+      "label": "G17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "G16",
+        "right": "H17",
+        "bottom": "G18",
+        "left": "F17"
+      }
+    },
+    {
+      "id": "H17",
+      "gridX": 7,
+      "gridY": 16,
+      "fileName": "pieces/H17.svg",
+      "label": "H17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "H16",
+        "right": "I17",
+        "bottom": "H18",
+        "left": "G17"
+      }
+    },
+    {
+      "id": "I17",
+      "gridX": 8,
+      "gridY": 16,
+      "fileName": "pieces/I17.svg",
+      "label": "I17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "I16",
+        "right": "J17",
+        "bottom": "I18",
+        "left": "H17"
+      }
+    },
+    {
+      "id": "J17",
+      "gridX": 9,
+      "gridY": 16,
+      "fileName": "pieces/J17.svg",
+      "label": "J17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "J16",
+        "right": "K17",
+        "bottom": "J18",
+        "left": "I17"
+      }
+    },
+    {
+      "id": "K17",
+      "gridX": 10,
+      "gridY": 16,
+      "fileName": "pieces/K17.svg",
+      "label": "K17",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 66.24
+      },
+      "connections": {
+        "top": "K16",
+        "right": null,
+        "bottom": "K18",
+        "left": "J17"
+      }
+    },
+    {
+      "id": "A18",
+      "gridX": 0,
+      "gridY": 17,
+      "fileName": "pieces/A18.svg",
+      "label": "A18",
+      "bounds": {
+        "x": 0,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "A17",
+        "right": "B18",
+        "bottom": null,
+        "left": null
+      }
+    },
+    {
+      "id": "B18",
+      "gridX": 1,
+      "gridY": 17,
+      "fileName": "pieces/B18.svg",
+      "label": "B18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "B17",
+        "right": "C18",
+        "bottom": null,
+        "left": "A18"
+      }
+    },
+    {
+      "id": "C18",
+      "gridX": 2,
+      "gridY": 17,
+      "fileName": "pieces/C18.svg",
+      "label": "C18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "C17",
+        "right": "D18",
+        "bottom": null,
+        "left": "B18"
+      }
+    },
+    {
+      "id": "D18",
+      "gridX": 3,
+      "gridY": 17,
+      "fileName": "pieces/D18.svg",
+      "label": "D18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "D17",
+        "right": "E18",
+        "bottom": null,
+        "left": "C18"
+      }
+    },
+    {
+      "id": "E18",
+      "gridX": 4,
+      "gridY": 17,
+      "fileName": "pieces/E18.svg",
+      "label": "E18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "E17",
+        "right": "F18",
+        "bottom": null,
+        "left": "D18"
+      }
+    },
+    {
+      "id": "F18",
+      "gridX": 5,
+      "gridY": 17,
+      "fileName": "pieces/F18.svg",
+      "label": "F18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "F17",
+        "right": "G18",
+        "bottom": null,
+        "left": "E18"
+      }
+    },
+    {
+      "id": "G18",
+      "gridX": 6,
+      "gridY": 17,
+      "fileName": "pieces/G18.svg",
+      "label": "G18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "G17",
+        "right": "H18",
+        "bottom": null,
+        "left": "F18"
+      }
+    },
+    {
+      "id": "H18",
+      "gridX": 7,
+      "gridY": 17,
+      "fileName": "pieces/H18.svg",
+      "label": "H18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "H17",
+        "right": "I18",
+        "bottom": null,
+        "left": "G18"
+      }
+    },
+    {
+      "id": "I18",
+      "gridX": 8,
+      "gridY": 17,
+      "fileName": "pieces/I18.svg",
+      "label": "I18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "I17",
+        "right": "J18",
+        "bottom": null,
+        "left": "H18"
+      }
+    },
+    {
+      "id": "J18",
+      "gridX": 9,
+      "gridY": 17,
+      "fileName": "pieces/J18.svg",
+      "label": "J18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 65.45,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "J17",
+        "right": "K18",
+        "bottom": null,
+        "left": "I18"
+      }
+    },
+    {
+      "id": "K18",
+      "gridX": 10,
+      "gridY": 17,
+      "fileName": "pieces/K18.svg",
+      "label": "K18",
+      "bounds": {
+        "x": -19.09,
+        "y": -19.09,
+        "width": 46.36,
+        "height": 47.15
+      },
+      "connections": {
+        "top": "K17",
+        "right": null,
+        "bottom": null,
+        "left": "J18"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1394 @@
+{
+  "created_at": "2026-03-26T16:10:09",
+  "input_svg_dir": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18",
+  "output_jpg_dir": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18",
+  "num_items": 198,
+  "items": [
+    {
+      "piece_order": 1,
+      "svg_name": "A1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A1.svg",
+      "jpg_name": "piece_001.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_001.jpg"
+    },
+    {
+      "piece_order": 2,
+      "svg_name": "A10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A10.svg",
+      "jpg_name": "piece_002.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_002.jpg"
+    },
+    {
+      "piece_order": 3,
+      "svg_name": "A11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A11.svg",
+      "jpg_name": "piece_003.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_003.jpg"
+    },
+    {
+      "piece_order": 4,
+      "svg_name": "A12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A12.svg",
+      "jpg_name": "piece_004.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_004.jpg"
+    },
+    {
+      "piece_order": 5,
+      "svg_name": "A13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A13.svg",
+      "jpg_name": "piece_005.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_005.jpg"
+    },
+    {
+      "piece_order": 6,
+      "svg_name": "A14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A14.svg",
+      "jpg_name": "piece_006.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_006.jpg"
+    },
+    {
+      "piece_order": 7,
+      "svg_name": "A15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A15.svg",
+      "jpg_name": "piece_007.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_007.jpg"
+    },
+    {
+      "piece_order": 8,
+      "svg_name": "A16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A16.svg",
+      "jpg_name": "piece_008.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_008.jpg"
+    },
+    {
+      "piece_order": 9,
+      "svg_name": "A17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A17.svg",
+      "jpg_name": "piece_009.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_009.jpg"
+    },
+    {
+      "piece_order": 10,
+      "svg_name": "A18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A18.svg",
+      "jpg_name": "piece_010.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_010.jpg"
+    },
+    {
+      "piece_order": 11,
+      "svg_name": "A2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A2.svg",
+      "jpg_name": "piece_011.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_011.jpg"
+    },
+    {
+      "piece_order": 12,
+      "svg_name": "A3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A3.svg",
+      "jpg_name": "piece_012.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_012.jpg"
+    },
+    {
+      "piece_order": 13,
+      "svg_name": "A4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A4.svg",
+      "jpg_name": "piece_013.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_013.jpg"
+    },
+    {
+      "piece_order": 14,
+      "svg_name": "A5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A5.svg",
+      "jpg_name": "piece_014.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_014.jpg"
+    },
+    {
+      "piece_order": 15,
+      "svg_name": "A6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A6.svg",
+      "jpg_name": "piece_015.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_015.jpg"
+    },
+    {
+      "piece_order": 16,
+      "svg_name": "A7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A7.svg",
+      "jpg_name": "piece_016.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_016.jpg"
+    },
+    {
+      "piece_order": 17,
+      "svg_name": "A8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A8.svg",
+      "jpg_name": "piece_017.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_017.jpg"
+    },
+    {
+      "piece_order": 18,
+      "svg_name": "A9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/A9.svg",
+      "jpg_name": "piece_018.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_018.jpg"
+    },
+    {
+      "piece_order": 19,
+      "svg_name": "B1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B1.svg",
+      "jpg_name": "piece_019.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_019.jpg"
+    },
+    {
+      "piece_order": 20,
+      "svg_name": "B10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B10.svg",
+      "jpg_name": "piece_020.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_020.jpg"
+    },
+    {
+      "piece_order": 21,
+      "svg_name": "B11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B11.svg",
+      "jpg_name": "piece_021.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_021.jpg"
+    },
+    {
+      "piece_order": 22,
+      "svg_name": "B12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B12.svg",
+      "jpg_name": "piece_022.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_022.jpg"
+    },
+    {
+      "piece_order": 23,
+      "svg_name": "B13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B13.svg",
+      "jpg_name": "piece_023.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_023.jpg"
+    },
+    {
+      "piece_order": 24,
+      "svg_name": "B14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B14.svg",
+      "jpg_name": "piece_024.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_024.jpg"
+    },
+    {
+      "piece_order": 25,
+      "svg_name": "B15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B15.svg",
+      "jpg_name": "piece_025.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_025.jpg"
+    },
+    {
+      "piece_order": 26,
+      "svg_name": "B16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B16.svg",
+      "jpg_name": "piece_026.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_026.jpg"
+    },
+    {
+      "piece_order": 27,
+      "svg_name": "B17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B17.svg",
+      "jpg_name": "piece_027.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_027.jpg"
+    },
+    {
+      "piece_order": 28,
+      "svg_name": "B18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B18.svg",
+      "jpg_name": "piece_028.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_028.jpg"
+    },
+    {
+      "piece_order": 29,
+      "svg_name": "B2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B2.svg",
+      "jpg_name": "piece_029.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_029.jpg"
+    },
+    {
+      "piece_order": 30,
+      "svg_name": "B3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B3.svg",
+      "jpg_name": "piece_030.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_030.jpg"
+    },
+    {
+      "piece_order": 31,
+      "svg_name": "B4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B4.svg",
+      "jpg_name": "piece_031.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_031.jpg"
+    },
+    {
+      "piece_order": 32,
+      "svg_name": "B5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B5.svg",
+      "jpg_name": "piece_032.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_032.jpg"
+    },
+    {
+      "piece_order": 33,
+      "svg_name": "B6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B6.svg",
+      "jpg_name": "piece_033.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_033.jpg"
+    },
+    {
+      "piece_order": 34,
+      "svg_name": "B7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B7.svg",
+      "jpg_name": "piece_034.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_034.jpg"
+    },
+    {
+      "piece_order": 35,
+      "svg_name": "B8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B8.svg",
+      "jpg_name": "piece_035.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_035.jpg"
+    },
+    {
+      "piece_order": 36,
+      "svg_name": "B9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/B9.svg",
+      "jpg_name": "piece_036.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_036.jpg"
+    },
+    {
+      "piece_order": 37,
+      "svg_name": "C1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C1.svg",
+      "jpg_name": "piece_037.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_037.jpg"
+    },
+    {
+      "piece_order": 38,
+      "svg_name": "C10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C10.svg",
+      "jpg_name": "piece_038.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_038.jpg"
+    },
+    {
+      "piece_order": 39,
+      "svg_name": "C11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C11.svg",
+      "jpg_name": "piece_039.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_039.jpg"
+    },
+    {
+      "piece_order": 40,
+      "svg_name": "C12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C12.svg",
+      "jpg_name": "piece_040.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_040.jpg"
+    },
+    {
+      "piece_order": 41,
+      "svg_name": "C13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C13.svg",
+      "jpg_name": "piece_041.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_041.jpg"
+    },
+    {
+      "piece_order": 42,
+      "svg_name": "C14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C14.svg",
+      "jpg_name": "piece_042.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_042.jpg"
+    },
+    {
+      "piece_order": 43,
+      "svg_name": "C15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C15.svg",
+      "jpg_name": "piece_043.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_043.jpg"
+    },
+    {
+      "piece_order": 44,
+      "svg_name": "C16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C16.svg",
+      "jpg_name": "piece_044.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_044.jpg"
+    },
+    {
+      "piece_order": 45,
+      "svg_name": "C17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C17.svg",
+      "jpg_name": "piece_045.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_045.jpg"
+    },
+    {
+      "piece_order": 46,
+      "svg_name": "C18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C18.svg",
+      "jpg_name": "piece_046.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_046.jpg"
+    },
+    {
+      "piece_order": 47,
+      "svg_name": "C2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C2.svg",
+      "jpg_name": "piece_047.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_047.jpg"
+    },
+    {
+      "piece_order": 48,
+      "svg_name": "C3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C3.svg",
+      "jpg_name": "piece_048.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_048.jpg"
+    },
+    {
+      "piece_order": 49,
+      "svg_name": "C4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C4.svg",
+      "jpg_name": "piece_049.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_049.jpg"
+    },
+    {
+      "piece_order": 50,
+      "svg_name": "C5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C5.svg",
+      "jpg_name": "piece_050.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_050.jpg"
+    },
+    {
+      "piece_order": 51,
+      "svg_name": "C6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C6.svg",
+      "jpg_name": "piece_051.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_051.jpg"
+    },
+    {
+      "piece_order": 52,
+      "svg_name": "C7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C7.svg",
+      "jpg_name": "piece_052.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_052.jpg"
+    },
+    {
+      "piece_order": 53,
+      "svg_name": "C8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C8.svg",
+      "jpg_name": "piece_053.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_053.jpg"
+    },
+    {
+      "piece_order": 54,
+      "svg_name": "C9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/C9.svg",
+      "jpg_name": "piece_054.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_054.jpg"
+    },
+    {
+      "piece_order": 55,
+      "svg_name": "D1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D1.svg",
+      "jpg_name": "piece_055.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_055.jpg"
+    },
+    {
+      "piece_order": 56,
+      "svg_name": "D10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D10.svg",
+      "jpg_name": "piece_056.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_056.jpg"
+    },
+    {
+      "piece_order": 57,
+      "svg_name": "D11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D11.svg",
+      "jpg_name": "piece_057.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_057.jpg"
+    },
+    {
+      "piece_order": 58,
+      "svg_name": "D12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D12.svg",
+      "jpg_name": "piece_058.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_058.jpg"
+    },
+    {
+      "piece_order": 59,
+      "svg_name": "D13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D13.svg",
+      "jpg_name": "piece_059.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_059.jpg"
+    },
+    {
+      "piece_order": 60,
+      "svg_name": "D14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D14.svg",
+      "jpg_name": "piece_060.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_060.jpg"
+    },
+    {
+      "piece_order": 61,
+      "svg_name": "D15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D15.svg",
+      "jpg_name": "piece_061.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_061.jpg"
+    },
+    {
+      "piece_order": 62,
+      "svg_name": "D16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D16.svg",
+      "jpg_name": "piece_062.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_062.jpg"
+    },
+    {
+      "piece_order": 63,
+      "svg_name": "D17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D17.svg",
+      "jpg_name": "piece_063.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_063.jpg"
+    },
+    {
+      "piece_order": 64,
+      "svg_name": "D18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D18.svg",
+      "jpg_name": "piece_064.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_064.jpg"
+    },
+    {
+      "piece_order": 65,
+      "svg_name": "D2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D2.svg",
+      "jpg_name": "piece_065.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_065.jpg"
+    },
+    {
+      "piece_order": 66,
+      "svg_name": "D3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D3.svg",
+      "jpg_name": "piece_066.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_066.jpg"
+    },
+    {
+      "piece_order": 67,
+      "svg_name": "D4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D4.svg",
+      "jpg_name": "piece_067.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_067.jpg"
+    },
+    {
+      "piece_order": 68,
+      "svg_name": "D5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D5.svg",
+      "jpg_name": "piece_068.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_068.jpg"
+    },
+    {
+      "piece_order": 69,
+      "svg_name": "D6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D6.svg",
+      "jpg_name": "piece_069.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_069.jpg"
+    },
+    {
+      "piece_order": 70,
+      "svg_name": "D7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D7.svg",
+      "jpg_name": "piece_070.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_070.jpg"
+    },
+    {
+      "piece_order": 71,
+      "svg_name": "D8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D8.svg",
+      "jpg_name": "piece_071.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_071.jpg"
+    },
+    {
+      "piece_order": 72,
+      "svg_name": "D9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/D9.svg",
+      "jpg_name": "piece_072.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_072.jpg"
+    },
+    {
+      "piece_order": 73,
+      "svg_name": "E1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E1.svg",
+      "jpg_name": "piece_073.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_073.jpg"
+    },
+    {
+      "piece_order": 74,
+      "svg_name": "E10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E10.svg",
+      "jpg_name": "piece_074.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_074.jpg"
+    },
+    {
+      "piece_order": 75,
+      "svg_name": "E11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E11.svg",
+      "jpg_name": "piece_075.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_075.jpg"
+    },
+    {
+      "piece_order": 76,
+      "svg_name": "E12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E12.svg",
+      "jpg_name": "piece_076.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_076.jpg"
+    },
+    {
+      "piece_order": 77,
+      "svg_name": "E13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E13.svg",
+      "jpg_name": "piece_077.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_077.jpg"
+    },
+    {
+      "piece_order": 78,
+      "svg_name": "E14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E14.svg",
+      "jpg_name": "piece_078.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_078.jpg"
+    },
+    {
+      "piece_order": 79,
+      "svg_name": "E15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E15.svg",
+      "jpg_name": "piece_079.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_079.jpg"
+    },
+    {
+      "piece_order": 80,
+      "svg_name": "E16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E16.svg",
+      "jpg_name": "piece_080.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_080.jpg"
+    },
+    {
+      "piece_order": 81,
+      "svg_name": "E17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E17.svg",
+      "jpg_name": "piece_081.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_081.jpg"
+    },
+    {
+      "piece_order": 82,
+      "svg_name": "E18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E18.svg",
+      "jpg_name": "piece_082.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_082.jpg"
+    },
+    {
+      "piece_order": 83,
+      "svg_name": "E2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E2.svg",
+      "jpg_name": "piece_083.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_083.jpg"
+    },
+    {
+      "piece_order": 84,
+      "svg_name": "E3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E3.svg",
+      "jpg_name": "piece_084.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_084.jpg"
+    },
+    {
+      "piece_order": 85,
+      "svg_name": "E4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E4.svg",
+      "jpg_name": "piece_085.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_085.jpg"
+    },
+    {
+      "piece_order": 86,
+      "svg_name": "E5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E5.svg",
+      "jpg_name": "piece_086.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_086.jpg"
+    },
+    {
+      "piece_order": 87,
+      "svg_name": "E6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E6.svg",
+      "jpg_name": "piece_087.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_087.jpg"
+    },
+    {
+      "piece_order": 88,
+      "svg_name": "E7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E7.svg",
+      "jpg_name": "piece_088.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_088.jpg"
+    },
+    {
+      "piece_order": 89,
+      "svg_name": "E8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E8.svg",
+      "jpg_name": "piece_089.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_089.jpg"
+    },
+    {
+      "piece_order": 90,
+      "svg_name": "E9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/E9.svg",
+      "jpg_name": "piece_090.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_090.jpg"
+    },
+    {
+      "piece_order": 91,
+      "svg_name": "F1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F1.svg",
+      "jpg_name": "piece_091.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_091.jpg"
+    },
+    {
+      "piece_order": 92,
+      "svg_name": "F10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F10.svg",
+      "jpg_name": "piece_092.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_092.jpg"
+    },
+    {
+      "piece_order": 93,
+      "svg_name": "F11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F11.svg",
+      "jpg_name": "piece_093.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_093.jpg"
+    },
+    {
+      "piece_order": 94,
+      "svg_name": "F12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F12.svg",
+      "jpg_name": "piece_094.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_094.jpg"
+    },
+    {
+      "piece_order": 95,
+      "svg_name": "F13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F13.svg",
+      "jpg_name": "piece_095.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_095.jpg"
+    },
+    {
+      "piece_order": 96,
+      "svg_name": "F14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F14.svg",
+      "jpg_name": "piece_096.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_096.jpg"
+    },
+    {
+      "piece_order": 97,
+      "svg_name": "F15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F15.svg",
+      "jpg_name": "piece_097.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_097.jpg"
+    },
+    {
+      "piece_order": 98,
+      "svg_name": "F16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F16.svg",
+      "jpg_name": "piece_098.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_098.jpg"
+    },
+    {
+      "piece_order": 99,
+      "svg_name": "F17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F17.svg",
+      "jpg_name": "piece_099.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_099.jpg"
+    },
+    {
+      "piece_order": 100,
+      "svg_name": "F18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F18.svg",
+      "jpg_name": "piece_100.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_100.jpg"
+    },
+    {
+      "piece_order": 101,
+      "svg_name": "F2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F2.svg",
+      "jpg_name": "piece_101.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_101.jpg"
+    },
+    {
+      "piece_order": 102,
+      "svg_name": "F3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F3.svg",
+      "jpg_name": "piece_102.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_102.jpg"
+    },
+    {
+      "piece_order": 103,
+      "svg_name": "F4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F4.svg",
+      "jpg_name": "piece_103.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_103.jpg"
+    },
+    {
+      "piece_order": 104,
+      "svg_name": "F5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F5.svg",
+      "jpg_name": "piece_104.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_104.jpg"
+    },
+    {
+      "piece_order": 105,
+      "svg_name": "F6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F6.svg",
+      "jpg_name": "piece_105.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_105.jpg"
+    },
+    {
+      "piece_order": 106,
+      "svg_name": "F7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F7.svg",
+      "jpg_name": "piece_106.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_106.jpg"
+    },
+    {
+      "piece_order": 107,
+      "svg_name": "F8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F8.svg",
+      "jpg_name": "piece_107.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_107.jpg"
+    },
+    {
+      "piece_order": 108,
+      "svg_name": "F9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/F9.svg",
+      "jpg_name": "piece_108.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_108.jpg"
+    },
+    {
+      "piece_order": 109,
+      "svg_name": "G1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G1.svg",
+      "jpg_name": "piece_109.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_109.jpg"
+    },
+    {
+      "piece_order": 110,
+      "svg_name": "G10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G10.svg",
+      "jpg_name": "piece_110.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_110.jpg"
+    },
+    {
+      "piece_order": 111,
+      "svg_name": "G11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G11.svg",
+      "jpg_name": "piece_111.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_111.jpg"
+    },
+    {
+      "piece_order": 112,
+      "svg_name": "G12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G12.svg",
+      "jpg_name": "piece_112.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_112.jpg"
+    },
+    {
+      "piece_order": 113,
+      "svg_name": "G13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G13.svg",
+      "jpg_name": "piece_113.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_113.jpg"
+    },
+    {
+      "piece_order": 114,
+      "svg_name": "G14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G14.svg",
+      "jpg_name": "piece_114.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_114.jpg"
+    },
+    {
+      "piece_order": 115,
+      "svg_name": "G15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G15.svg",
+      "jpg_name": "piece_115.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_115.jpg"
+    },
+    {
+      "piece_order": 116,
+      "svg_name": "G16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G16.svg",
+      "jpg_name": "piece_116.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_116.jpg"
+    },
+    {
+      "piece_order": 117,
+      "svg_name": "G17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G17.svg",
+      "jpg_name": "piece_117.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_117.jpg"
+    },
+    {
+      "piece_order": 118,
+      "svg_name": "G18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G18.svg",
+      "jpg_name": "piece_118.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_118.jpg"
+    },
+    {
+      "piece_order": 119,
+      "svg_name": "G2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G2.svg",
+      "jpg_name": "piece_119.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_119.jpg"
+    },
+    {
+      "piece_order": 120,
+      "svg_name": "G3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G3.svg",
+      "jpg_name": "piece_120.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_120.jpg"
+    },
+    {
+      "piece_order": 121,
+      "svg_name": "G4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G4.svg",
+      "jpg_name": "piece_121.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_121.jpg"
+    },
+    {
+      "piece_order": 122,
+      "svg_name": "G5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G5.svg",
+      "jpg_name": "piece_122.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_122.jpg"
+    },
+    {
+      "piece_order": 123,
+      "svg_name": "G6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G6.svg",
+      "jpg_name": "piece_123.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_123.jpg"
+    },
+    {
+      "piece_order": 124,
+      "svg_name": "G7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G7.svg",
+      "jpg_name": "piece_124.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_124.jpg"
+    },
+    {
+      "piece_order": 125,
+      "svg_name": "G8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G8.svg",
+      "jpg_name": "piece_125.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_125.jpg"
+    },
+    {
+      "piece_order": 126,
+      "svg_name": "G9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/G9.svg",
+      "jpg_name": "piece_126.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_126.jpg"
+    },
+    {
+      "piece_order": 127,
+      "svg_name": "H1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H1.svg",
+      "jpg_name": "piece_127.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_127.jpg"
+    },
+    {
+      "piece_order": 128,
+      "svg_name": "H10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H10.svg",
+      "jpg_name": "piece_128.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_128.jpg"
+    },
+    {
+      "piece_order": 129,
+      "svg_name": "H11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H11.svg",
+      "jpg_name": "piece_129.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_129.jpg"
+    },
+    {
+      "piece_order": 130,
+      "svg_name": "H12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H12.svg",
+      "jpg_name": "piece_130.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_130.jpg"
+    },
+    {
+      "piece_order": 131,
+      "svg_name": "H13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H13.svg",
+      "jpg_name": "piece_131.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_131.jpg"
+    },
+    {
+      "piece_order": 132,
+      "svg_name": "H14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H14.svg",
+      "jpg_name": "piece_132.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_132.jpg"
+    },
+    {
+      "piece_order": 133,
+      "svg_name": "H15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H15.svg",
+      "jpg_name": "piece_133.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_133.jpg"
+    },
+    {
+      "piece_order": 134,
+      "svg_name": "H16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H16.svg",
+      "jpg_name": "piece_134.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_134.jpg"
+    },
+    {
+      "piece_order": 135,
+      "svg_name": "H17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H17.svg",
+      "jpg_name": "piece_135.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_135.jpg"
+    },
+    {
+      "piece_order": 136,
+      "svg_name": "H18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H18.svg",
+      "jpg_name": "piece_136.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_136.jpg"
+    },
+    {
+      "piece_order": 137,
+      "svg_name": "H2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H2.svg",
+      "jpg_name": "piece_137.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_137.jpg"
+    },
+    {
+      "piece_order": 138,
+      "svg_name": "H3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H3.svg",
+      "jpg_name": "piece_138.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_138.jpg"
+    },
+    {
+      "piece_order": 139,
+      "svg_name": "H4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H4.svg",
+      "jpg_name": "piece_139.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_139.jpg"
+    },
+    {
+      "piece_order": 140,
+      "svg_name": "H5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H5.svg",
+      "jpg_name": "piece_140.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_140.jpg"
+    },
+    {
+      "piece_order": 141,
+      "svg_name": "H6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H6.svg",
+      "jpg_name": "piece_141.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_141.jpg"
+    },
+    {
+      "piece_order": 142,
+      "svg_name": "H7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H7.svg",
+      "jpg_name": "piece_142.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_142.jpg"
+    },
+    {
+      "piece_order": 143,
+      "svg_name": "H8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H8.svg",
+      "jpg_name": "piece_143.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_143.jpg"
+    },
+    {
+      "piece_order": 144,
+      "svg_name": "H9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/H9.svg",
+      "jpg_name": "piece_144.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_144.jpg"
+    },
+    {
+      "piece_order": 145,
+      "svg_name": "I1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I1.svg",
+      "jpg_name": "piece_145.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_145.jpg"
+    },
+    {
+      "piece_order": 146,
+      "svg_name": "I10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I10.svg",
+      "jpg_name": "piece_146.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_146.jpg"
+    },
+    {
+      "piece_order": 147,
+      "svg_name": "I11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I11.svg",
+      "jpg_name": "piece_147.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_147.jpg"
+    },
+    {
+      "piece_order": 148,
+      "svg_name": "I12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I12.svg",
+      "jpg_name": "piece_148.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_148.jpg"
+    },
+    {
+      "piece_order": 149,
+      "svg_name": "I13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I13.svg",
+      "jpg_name": "piece_149.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_149.jpg"
+    },
+    {
+      "piece_order": 150,
+      "svg_name": "I14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I14.svg",
+      "jpg_name": "piece_150.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_150.jpg"
+    },
+    {
+      "piece_order": 151,
+      "svg_name": "I15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I15.svg",
+      "jpg_name": "piece_151.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_151.jpg"
+    },
+    {
+      "piece_order": 152,
+      "svg_name": "I16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I16.svg",
+      "jpg_name": "piece_152.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_152.jpg"
+    },
+    {
+      "piece_order": 153,
+      "svg_name": "I17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I17.svg",
+      "jpg_name": "piece_153.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_153.jpg"
+    },
+    {
+      "piece_order": 154,
+      "svg_name": "I18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I18.svg",
+      "jpg_name": "piece_154.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_154.jpg"
+    },
+    {
+      "piece_order": 155,
+      "svg_name": "I2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I2.svg",
+      "jpg_name": "piece_155.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_155.jpg"
+    },
+    {
+      "piece_order": 156,
+      "svg_name": "I3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I3.svg",
+      "jpg_name": "piece_156.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_156.jpg"
+    },
+    {
+      "piece_order": 157,
+      "svg_name": "I4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I4.svg",
+      "jpg_name": "piece_157.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_157.jpg"
+    },
+    {
+      "piece_order": 158,
+      "svg_name": "I5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I5.svg",
+      "jpg_name": "piece_158.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_158.jpg"
+    },
+    {
+      "piece_order": 159,
+      "svg_name": "I6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I6.svg",
+      "jpg_name": "piece_159.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_159.jpg"
+    },
+    {
+      "piece_order": 160,
+      "svg_name": "I7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I7.svg",
+      "jpg_name": "piece_160.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_160.jpg"
+    },
+    {
+      "piece_order": 161,
+      "svg_name": "I8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I8.svg",
+      "jpg_name": "piece_161.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_161.jpg"
+    },
+    {
+      "piece_order": 162,
+      "svg_name": "I9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/I9.svg",
+      "jpg_name": "piece_162.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_162.jpg"
+    },
+    {
+      "piece_order": 163,
+      "svg_name": "J1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J1.svg",
+      "jpg_name": "piece_163.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_163.jpg"
+    },
+    {
+      "piece_order": 164,
+      "svg_name": "J10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J10.svg",
+      "jpg_name": "piece_164.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_164.jpg"
+    },
+    {
+      "piece_order": 165,
+      "svg_name": "J11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J11.svg",
+      "jpg_name": "piece_165.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_165.jpg"
+    },
+    {
+      "piece_order": 166,
+      "svg_name": "J12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J12.svg",
+      "jpg_name": "piece_166.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_166.jpg"
+    },
+    {
+      "piece_order": 167,
+      "svg_name": "J13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J13.svg",
+      "jpg_name": "piece_167.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_167.jpg"
+    },
+    {
+      "piece_order": 168,
+      "svg_name": "J14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J14.svg",
+      "jpg_name": "piece_168.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_168.jpg"
+    },
+    {
+      "piece_order": 169,
+      "svg_name": "J15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J15.svg",
+      "jpg_name": "piece_169.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_169.jpg"
+    },
+    {
+      "piece_order": 170,
+      "svg_name": "J16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J16.svg",
+      "jpg_name": "piece_170.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_170.jpg"
+    },
+    {
+      "piece_order": 171,
+      "svg_name": "J17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J17.svg",
+      "jpg_name": "piece_171.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_171.jpg"
+    },
+    {
+      "piece_order": 172,
+      "svg_name": "J18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J18.svg",
+      "jpg_name": "piece_172.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_172.jpg"
+    },
+    {
+      "piece_order": 173,
+      "svg_name": "J2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J2.svg",
+      "jpg_name": "piece_173.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_173.jpg"
+    },
+    {
+      "piece_order": 174,
+      "svg_name": "J3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J3.svg",
+      "jpg_name": "piece_174.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_174.jpg"
+    },
+    {
+      "piece_order": 175,
+      "svg_name": "J4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J4.svg",
+      "jpg_name": "piece_175.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_175.jpg"
+    },
+    {
+      "piece_order": 176,
+      "svg_name": "J5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J5.svg",
+      "jpg_name": "piece_176.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_176.jpg"
+    },
+    {
+      "piece_order": 177,
+      "svg_name": "J6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J6.svg",
+      "jpg_name": "piece_177.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_177.jpg"
+    },
+    {
+      "piece_order": 178,
+      "svg_name": "J7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J7.svg",
+      "jpg_name": "piece_178.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_178.jpg"
+    },
+    {
+      "piece_order": 179,
+      "svg_name": "J8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J8.svg",
+      "jpg_name": "piece_179.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_179.jpg"
+    },
+    {
+      "piece_order": 180,
+      "svg_name": "J9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/J9.svg",
+      "jpg_name": "piece_180.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_180.jpg"
+    },
+    {
+      "piece_order": 181,
+      "svg_name": "K1.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K1.svg",
+      "jpg_name": "piece_181.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_181.jpg"
+    },
+    {
+      "piece_order": 182,
+      "svg_name": "K10.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K10.svg",
+      "jpg_name": "piece_182.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_182.jpg"
+    },
+    {
+      "piece_order": 183,
+      "svg_name": "K11.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K11.svg",
+      "jpg_name": "piece_183.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_183.jpg"
+    },
+    {
+      "piece_order": 184,
+      "svg_name": "K12.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K12.svg",
+      "jpg_name": "piece_184.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_184.jpg"
+    },
+    {
+      "piece_order": 185,
+      "svg_name": "K13.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K13.svg",
+      "jpg_name": "piece_185.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_185.jpg"
+    },
+    {
+      "piece_order": 186,
+      "svg_name": "K14.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K14.svg",
+      "jpg_name": "piece_186.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_186.jpg"
+    },
+    {
+      "piece_order": 187,
+      "svg_name": "K15.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K15.svg",
+      "jpg_name": "piece_187.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_187.jpg"
+    },
+    {
+      "piece_order": 188,
+      "svg_name": "K16.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K16.svg",
+      "jpg_name": "piece_188.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_188.jpg"
+    },
+    {
+      "piece_order": 189,
+      "svg_name": "K17.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K17.svg",
+      "jpg_name": "piece_189.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_189.jpg"
+    },
+    {
+      "piece_order": 190,
+      "svg_name": "K18.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K18.svg",
+      "jpg_name": "piece_190.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_190.jpg"
+    },
+    {
+      "piece_order": 191,
+      "svg_name": "K2.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K2.svg",
+      "jpg_name": "piece_191.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_191.jpg"
+    },
+    {
+      "piece_order": 192,
+      "svg_name": "K3.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K3.svg",
+      "jpg_name": "piece_192.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_192.jpg"
+    },
+    {
+      "piece_order": 193,
+      "svg_name": "K4.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K4.svg",
+      "jpg_name": "piece_193.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_193.jpg"
+    },
+    {
+      "piece_order": 194,
+      "svg_name": "K5.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K5.svg",
+      "jpg_name": "piece_194.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_194.jpg"
+    },
+    {
+      "piece_order": 195,
+      "svg_name": "K6.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K6.svg",
+      "jpg_name": "piece_195.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_195.jpg"
+    },
+    {
+      "piece_order": 196,
+      "svg_name": "K7.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K7.svg",
+      "jpg_name": "piece_196.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_196.jpg"
+    },
+    {
+      "piece_order": 197,
+      "svg_name": "K8.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K8.svg",
+      "jpg_name": "piece_197.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_197.jpg"
+    },
+    {
+      "piece_order": 198,
+      "svg_name": "K9.svg",
+      "svg_path": "puzzle_sources/shuffled_svg/puzzle_pieces_experimental_set_svg_11x18/K9.svg",
+      "jpg_name": "piece_198.jpg",
+      "jpg_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_198.jpg"
+    }
+  ]
+}

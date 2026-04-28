@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-03-06T16:14:49",
+  "input_edge_json_dir": "results/puzzle_cutting/piece_edges_json",
+  "output_dir": "results/puzzle_cutting/edge_match_scores_json",
+  "num_edges": 640,
+  "num_total_pairs_considered": 204480,
+  "num_scored_pairs": 86038,
+  "skip_counts": {
+    "same_piece": 960,
+    "flat_incompatible": 31750,
+    "same_shape_incompatible": 85732
+  },
+  "config": {
+    "allow_flat_pairs": false,
+    "include_unknown": true,
+    "arc_ratio_max": 1.8,
+    "chord_ratio_max": 1.8,
+    "max_shift_points": 12,
+    "min_overlap_ratio": 0.75,
+    "w_shape": 0.8,
+    "w_len": 0.15,
+    "w_curv": 0.05,
+    "w_type": 0.05,
+    "len_arc_weight": 0.8,
+    "unknown_type_penalty_lambda": 0.3,
+    "curv_fallback_penalty": 1.0
+  },
+  "score_stats": {
+    "min": 0.016033005870923107,
+    "median": 0.030647561761031315,
+    "mean": 0.03141227204589925,
+    "p90": 0.04136708380068385,
+    "max": 0.063935248618312
+  },
+  "similarity_stats": {
+    "min": 0.938065738616928,
+    "median": 0.9698173135573998,
+    "mean": 0.9691013348196575,
+    "p90": 0.977684070834681,
+    "max": 0.9840948386120296
+  },
+  "outputs": {
+    "all_scores_json": "results/puzzle_cutting/edge_match_scores_json/edge_match_scores_all.json",
+    "topk_json": "results/puzzle_cutting/edge_match_scores_json/edge_match_scores_topk.json",
+    "summary_json": "results/puzzle_cutting/edge_match_scores_json/edge_match_scores_summary.json"
+  }
+}

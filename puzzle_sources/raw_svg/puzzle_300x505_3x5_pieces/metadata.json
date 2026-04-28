@@ -1,0 +1,298 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-03-31T05:34:48.956Z",
+  "puzzle": {
+    "width": 300,
+    "height": 505,
+    "tilesX": 3,
+    "tilesY": 5,
+    "totalPieces": 15
+  },
+  "pieces": [
+    {
+      "id": "A1",
+      "gridX": 0,
+      "gridY": 0,
+      "fileName": "pieces/A1.svg",
+      "label": "A1",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 170,
+        "height": 171
+      },
+      "connections": {
+        "top": null,
+        "right": "B1",
+        "bottom": "A2",
+        "left": null
+      }
+    },
+    {
+      "id": "B1",
+      "gridX": 1,
+      "gridY": 0,
+      "fileName": "pieces/B1.svg",
+      "label": "B1",
+      "bounds": {
+        "x": -70,
+        "y": 0,
+        "width": 240,
+        "height": 171
+      },
+      "connections": {
+        "top": null,
+        "right": "C1",
+        "bottom": "B2",
+        "left": "A1"
+      }
+    },
+    {
+      "id": "C1",
+      "gridX": 2,
+      "gridY": 0,
+      "fileName": "pieces/C1.svg",
+      "label": "C1",
+      "bounds": {
+        "x": -70,
+        "y": 0,
+        "width": 170,
+        "height": 171
+      },
+      "connections": {
+        "top": null,
+        "right": null,
+        "bottom": "C2",
+        "left": "B1"
+      }
+    },
+    {
+      "id": "A2",
+      "gridX": 0,
+      "gridY": 1,
+      "fileName": "pieces/A2.svg",
+      "label": "A2",
+      "bounds": {
+        "x": 0,
+        "y": -70,
+        "width": 170,
+        "height": 241
+      },
+      "connections": {
+        "top": "A1",
+        "right": "B2",
+        "bottom": "A3",
+        "left": null
+      }
+    },
+    {
+      "id": "B2",
+      "gridX": 1,
+      "gridY": 1,
+      "fileName": "pieces/B2.svg",
+      "label": "B2",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 240,
+        "height": 241
+      },
+      "connections": {
+        "top": "B1",
+        "right": "C2",
+        "bottom": "B3",
+        "left": "A2"
+      }
+    },
+    {
+      "id": "C2",
+      "gridX": 2,
+      "gridY": 1,
+      "fileName": "pieces/C2.svg",
+      "label": "C2",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 170,
+        "height": 241
+      },
+      "connections": {
+        "top": "C1",
+        "right": null,
+        "bottom": "C3",
+        "left": "B2"
+      }
+    },
+    {
+      "id": "A3",
+      "gridX": 0,
+      "gridY": 2,
+      "fileName": "pieces/A3.svg",
+      "label": "A3",
+      "bounds": {
+        "x": 0,
+        "y": -70,
+        "width": 170,
+        "height": 241
+      },
+      "connections": {
+        "top": "A2",
+        "right": "B3",
+        "bottom": "A4",
+        "left": null
+      }
+    },
+    {
+      "id": "B3",
+      "gridX": 1,
+      "gridY": 2,
+      "fileName": "pieces/B3.svg",
+      "label": "B3",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 240,
+        "height": 241
+      },
+      "connections": {
+        "top": "B2",
+        "right": "C3",
+        "bottom": "B4",
+        "left": "A3"
+      }
+    },
+    {
+      "id": "C3",
+      "gridX": 2,
+      "gridY": 2,
+      "fileName": "pieces/C3.svg",
+      "label": "C3",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 170,
+        "height": 241
+      },
+      "connections": {
+        "top": "C2",
+        "right": null,
+        "bottom": "C4",
+        "left": "B3"
+      }
+    },
+    {
+      "id": "A4",
+      "gridX": 0,
+      "gridY": 3,
+      "fileName": "pieces/A4.svg",
+      "label": "A4",
+      "bounds": {
+        "x": 0,
+        "y": -70,
+        "width": 170,
+        "height": 241
+      },
+      "connections": {
+        "top": "A3",
+        "right": "B4",
+        "bottom": "A5",
+        "left": null
+      }
+    },
+    {
+      "id": "B4",
+      "gridX": 1,
+      "gridY": 3,
+      "fileName": "pieces/B4.svg",
+      "label": "B4",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 240,
+        "height": 241
+      },
+      "connections": {
+        "top": "B3",
+        "right": "C4",
+        "bottom": "B5",
+        "left": "A4"
+      }
+    },
+    {
+      "id": "C4",
+      "gridX": 2,
+      "gridY": 3,
+      "fileName": "pieces/C4.svg",
+      "label": "C4",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 170,
+        "height": 241
+      },
+      "connections": {
+        "top": "C3",
+        "right": null,
+        "bottom": "C5",
+        "left": "B4"
+      }
+    },
+    {
+      "id": "A5",
+      "gridX": 0,
+      "gridY": 4,
+      "fileName": "pieces/A5.svg",
+      "label": "A5",
+      "bounds": {
+        "x": 0,
+        "y": -70,
+        "width": 170,
+        "height": 171
+      },
+      "connections": {
+        "top": "A4",
+        "right": "B5",
+        "bottom": null,
+        "left": null
+      }
+    },
+    {
+      "id": "B5",
+      "gridX": 1,
+      "gridY": 4,
+      "fileName": "pieces/B5.svg",
+      "label": "B5",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 240,
+        "height": 171
+      },
+      "connections": {
+        "top": "B4",
+        "right": "C5",
+        "bottom": null,
+        "left": "A5"
+      }
+    },
+    {
+      "id": "C5",
+      "gridX": 2,
+      "gridY": 4,
+      "fileName": "pieces/C5.svg",
+      "label": "C5",
+      "bounds": {
+        "x": -70,
+        "y": -70,
+        "width": 170,
+        "height": 171
+      },
+      "connections": {
+        "top": "C4",
+        "right": null,
+        "bottom": null,
+        "left": "B5"
+      }
+    }
+  ]
+}

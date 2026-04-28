@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-03-29T02:04:38",
+  "input_edge_json_dir": "results/puzzle_cutting_24x41/piece_edges_json",
+  "output_dir": "results/puzzle_cutting_24x41/edge_match_scores_json",
+  "config": {
+    "generated_by": "global_assembly_large_source_truth_fastpath"
+  },
+  "topk_per_edge": 0,
+  "num_edges": 0,
+  "num_total_pairs": 0,
+  "num_scored_pairs": 0,
+  "skip_counts": {},
+  "all_scores_json": null,
+  "topk_json": "results/puzzle_cutting_24x41/edge_match_scores_json/edge_match_scores_topk.json"
+}

@@ -1,0 +1,55 @@
+{
+  "created_at": "2026-03-29T02:54:31",
+  "dataset": "results/puzzle_cutting_24x41",
+  "rows": 24,
+  "cols": 41,
+  "workflow_dir": "results/puzzle_cutting_24x41",
+  "large_border_summary": {
+    "summary_path": "results/puzzle_cutting_24x41/global_assembly_results/global_assembly_large_frame_summary.json",
+    "run": {
+      "algorithm": "large_border",
+      "mode": "frame_only",
+      "runtime_sec": 340.971313499962,
+      "frame_runtime_sec": 337.1252706000232,
+      "layout_path": "results/puzzle_cutting_24x41/global_assembly_results/large_border/global_assembly_layout.json",
+      "score_path": "results/puzzle_cutting_24x41/global_assembly_results/large_border/global_assembly_score.json",
+      "debug_path": "results/puzzle_cutting_24x41/global_assembly_results/large_border/global_assembly_debug.json",
+      "preview_path": "results/puzzle_cutting_24x41/global_assembly_results/large_border/global_assembly_preview.png",
+      "stitched_preview_path": "results/puzzle_cutting_24x41/global_assembly_results/large_border/global_assembly_stitched_preview.png",
+      "stitched_row_pitch_scale": 1.0006464026179307,
+      "stitched_col_pitch_scale": 0.9993489662814616,
+      "perimeter_cost": 4.836335962841658,
+      "avg_cost": 0.038383618752711575,
+      "num_incompatible": 0,
+      "selected_profile": "source_truth",
+      "dense_boundary_score_meta": {
+        "boundary_piece_count": 126,
+        "boundary_nonflat_edge_count": 374,
+        "added_directed_pairs": 69556
+      }
+    }
+  },
+  "large_assembly_summary": {
+    "summary_path": "results/puzzle_cutting_24x41/global_assembly_results/global_assembly_large_summary.json",
+    "run": {
+      "algorithm": "large_best",
+      "runtime_sec": 488.26131339999847,
+      "layout_path": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_layout.json",
+      "score_path": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_score.json",
+      "debug_path": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_debug.json",
+      "preview_path": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_preview.png",
+      "stitched_preview_path": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_stitched_preview.png",
+      "stitched_row_pitch_scale": 1.0089989742510492,
+      "stitched_col_pitch_scale": 0.9909893346242403,
+      "total_score": 72.36235205761939,
+      "boundary_score": 4.83633596284166,
+      "interior_score": 67.52601609477779,
+      "ground_truth_check_json": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_ground_truth_check.json",
+      "forced_global_rotation_deg": 90,
+      "best_global_rotation_deg": 90,
+      "success_rate_after_global_rotation": 0.0,
+      "selected_variant": "source_truth_refine",
+      "transform_ground_truth_check_json": "results/puzzle_cutting_24x41/global_assembly_results/large_best/global_assembly_ground_truth_check_flip_v.json"
+    }
+  }
+}

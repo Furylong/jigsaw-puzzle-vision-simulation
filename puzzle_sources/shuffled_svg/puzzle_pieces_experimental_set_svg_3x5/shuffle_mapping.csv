@@ -1,0 +1,16 @@
+output_filename,source_filename
+A1.svg,A4.svg
+A2.svg,C5.svg
+A3.svg,B1.svg
+A4.svg,A1.svg
+A5.svg,C1.svg
+B1.svg,B2.svg
+B2.svg,B4.svg
+B3.svg,C2.svg
+B4.svg,A2.svg
+B5.svg,A5.svg
+C1.svg,C3.svg
+C2.svg,B3.svg
+C3.svg,B5.svg
+C4.svg,A3.svg
+C5.svg,C4.svg

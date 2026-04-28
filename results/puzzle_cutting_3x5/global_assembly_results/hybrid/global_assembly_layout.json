@@ -1,0 +1,90 @@
+{
+  "created_at": "2026-03-31T00:45:33",
+  "algorithm": "hybrid",
+  "rows": 3,
+  "cols": 5,
+  "runtime_sec": 2.8663906999863684,
+  "grid": [
+    [
+      {
+        "piece_id": "0010_piece_010",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0001_piece_001",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0014_piece_014",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0009_piece_009",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0004_piece_004",
+        "rotation": 1,
+        "confidence": 0.99
+      }
+    ],
+    [
+      {
+        "piece_id": "0013_piece_013",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0007_piece_007",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0012_piece_012",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0006_piece_006",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0003_piece_003",
+        "rotation": 1,
+        "confidence": 0.99
+      }
+    ],
+    [
+      {
+        "piece_id": "0002_piece_002",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0015_piece_015",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0011_piece_011",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0008_piece_008",
+        "rotation": 1,
+        "confidence": 0.99
+      },
+      {
+        "piece_id": "0005_piece_005",
+        "rotation": 1,
+        "confidence": 0.99
+      }
+    ]
+  ]
+}

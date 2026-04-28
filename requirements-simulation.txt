@@ -1,0 +1,8 @@
+# Additional dependencies for MuJoCo simulation scripts.
+# Install after requirements.txt, or install this file directly.
+
+-r requirements.txt
+
+imageio>=2.34
+mujoco>=3.2
+trimesh>=4.4

@@ -1,0 +1,437 @@
+[
+  {
+    "piece_id": "0010_piece_010",
+    "layout_piece_id": "0010_piece_010",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": 0.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.04468545616867205,
+      -0.08461617487780336,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      0,
+      0
+    ]
+  },
+  {
+    "piece_id": "0001_piece_001",
+    "layout_piece_id": "0001_piece_001",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": -90.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.04464495362019809,
+      -0.03874569915748532,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      0,
+      1
+    ]
+  },
+  {
+    "piece_id": "0014_piece_014",
+    "layout_piece_id": "0014_piece_014",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": 0.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.04442344349491953,
+      0.006887448646355858,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      0,
+      2
+    ]
+  },
+  {
+    "piece_id": "0009_piece_009",
+    "layout_piece_id": "0009_piece_009",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": 0.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.04441803537602028,
+      0.05215357333166196,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      0,
+      3
+    ]
+  },
+  {
+    "piece_id": "0004_piece_004",
+    "layout_piece_id": "0004_piece_004",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": -90.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.044331953271994434,
+      0.09570207137169061,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      0,
+      4
+    ]
+  },
+  {
+    "piece_id": "0013_piece_013",
+    "layout_piece_id": "0013_piece_013",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": 0.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.0030602665252172645,
+      -0.0850351716109677,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      1,
+      0
+    ]
+  },
+  {
+    "piece_id": "0007_piece_007",
+    "layout_piece_id": "0007_piece_007",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": -90.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.0014385464351534122,
+      -0.039407246597402516,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      1,
+      1
+    ]
+  },
+  {
+    "piece_id": "0012_piece_012",
+    "layout_piece_id": "0012_piece_012",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": 2.12109375,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.002925224980625432,
+      0.004416405919614323,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      1,
+      2
+    ]
+  },
+  {
+    "piece_id": "0006_piece_006",
+    "layout_piece_id": "0006_piece_006",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429262094,
+      -0.12977867540704768,
+      0.0025
+    ],
+    "yaw_deg": -36.25383758544922,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.0014883344644086305,
+      0.05027656475442983,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      1,
+      3
+    ]
+  },
+  {
+    "piece_id": "0003_piece_003",
+    "layout_piece_id": "0003_piece_003",
+    "arm": "right",
+    "world_xyz_m": [
+      0.12033035429200054,
+      -0.1309544858544756,
+      0.0025
+    ],
+    "yaw_deg": -90.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      0.0029393942899816478,
+      0.09649533033422102,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      1,
+      4
+    ]
+  },
+  {
+    "piece_id": "0002_piece_002",
+    "layout_piece_id": "0002_piece_002",
+    "arm": "left",
+    "world_xyz_m": [
+      -0.12033035441638186,
+      -0.12977867528006642,
+      0.0025
+    ],
+    "yaw_deg": -90.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      -0.038675007660314176,
+      -0.08639016199373989,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      -0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      2,
+      0
+    ]
+  },
+  {
+    "piece_id": "0015_piece_015",
+    "layout_piece_id": "0015_piece_015",
+    "arm": "left",
+    "world_xyz_m": [
+      -0.12033035441638186,
+      -0.12977867528006642,
+      0.0025
+    ],
+    "yaw_deg": 0.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      -0.041095196168725784,
+      -0.04239202500955452,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      -0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      2,
+      1
+    ]
+  },
+  {
+    "piece_id": "0011_piece_011",
+    "layout_piece_id": "0011_piece_011",
+    "arm": "left",
+    "world_xyz_m": [
+      -0.12033035441638186,
+      -0.12977867528006642,
+      0.0025
+    ],
+    "yaw_deg": -30.465543746948242,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      -0.03894332090334063,
+      0.004179880548957247,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      -0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      2,
+      2
+    ]
+  },
+  {
+    "piece_id": "0008_piece_008",
+    "layout_piece_id": "0008_piece_008",
+    "arm": "left",
+    "world_xyz_m": [
+      -0.11915639973975255,
+      -0.12977867528068582,
+      0.0025
+    ],
+    "yaw_deg": 0.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      -0.04149076145385858,
+      0.050370075369906626,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      -0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      2,
+      3
+    ]
+  },
+  {
+    "piece_id": "0005_piece_005",
+    "layout_piece_id": "0005_piece_005",
+    "arm": "left",
+    "world_xyz_m": [
+      -0.12033035441638186,
+      -0.12977867528006642,
+      0.0025
+    ],
+    "yaw_deg": -90.0,
+    "grasp_yaw_deg": 180.0,
+    "target_xyz_m": [
+      -0.038816965311639334,
+      0.09439728370858723,
+      0.0025
+    ],
+    "target_yaw_deg": 180.0,
+    "thickness_m": 0.005,
+    "feed_pose_xyz_yaw_m_deg": [
+      -0.12,
+      -0.13,
+      0.0025,
+      180.0
+    ],
+    "grid_rc": [
+      2,
+      4
+    ]
+  }
+]

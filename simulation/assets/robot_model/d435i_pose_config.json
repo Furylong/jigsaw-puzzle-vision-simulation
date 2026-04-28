@@ -1,0 +1,120 @@
+{
+  "world_frame": "simulation_world",
+  "table_plane_z_m": 0.0,
+  "camera_mount": {
+    "body_origin_world_xyz_m": [
+      0.0,
+      -0.0125,
+      1.1
+    ],
+    "body_quaternion_wxyz": [
+      0.707106781,
+      0.0,
+      0.0,
+      0.707106781
+    ],
+    "body_rotation_matrix": [
+      [
+        5.276360459660623e-10,
+        -0.999999999472364,
+        0.0
+      ],
+      [
+        0.999999999472364,
+        5.276360459660623e-10,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "modes": {
+    "color": {
+      "width_px": 1280,
+      "height_px": 720,
+      "fps": 30,
+      "hfov_deg": 69.4,
+      "vfov_deg": 42.5
+    },
+    "depth": {
+      "width_px": 848,
+      "height_px": 480,
+      "fps": 30,
+      "hfov_deg": 87.0,
+      "vfov_deg": 58.0
+    }
+  },
+  "frames": {
+    "depth_optical_world_xyz_m": [
+      0.0,
+      -0.0125,
+      1.1
+    ],
+    "rgb_optical_frame_world_xyz_m": [
+      7.914540689490934e-12,
+      0.002499999992085458,
+      1.1
+    ],
+    "rgb_lens_world_xyz_m": [
+      7.914540689490934e-12,
+      0.002499999992085458,
+      1.0917750000000002
+    ],
+    "rgb_optical_world_xyz_m": [
+      7.914540689490934e-12,
+      0.002499999992085458,
+      1.0917750000000002
+    ],
+    "optical_axis_world": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "camera_right_world": [
+      5.276360459660623e-10,
+      0.999999999472364,
+      0.0
+    ],
+    "camera_down_image_world": [
+      0.999999999472364,
+      -5.276360459660623e-10,
+      0.0
+    ]
+  },
+  "distances": {
+    "depth_optical_to_table_m": 1.1,
+    "rgb_optical_frame_to_table_m": 1.1,
+    "rgb_lens_to_table_m": 1.0917750000000002,
+    "rgb_optical_to_table_m": 1.0917750000000002
+  },
+  "robot_frames": {
+    "left_robot_base_world_xyz_m": [
+      -0.25,
+      0.0,
+      0.0
+    ],
+    "right_robot_base_world_xyz_m": [
+      0.25,
+      0.0,
+      0.0
+    ],
+    "rgb_lens_in_left_robot_world_xyz_m": [
+      0.25000000000791456,
+      0.002499999992085458,
+      1.0917750000000002
+    ],
+    "rgb_optical_in_left_robot_world_xyz_m": [
+      0.25000000000791456,
+      0.002499999992085458,
+      1.0917750000000002
+    ],
+    "depth_optical_in_left_robot_world_xyz_m": [
+      0.25,
+      -0.0125,
+      1.1
+    ]
+  }
+}

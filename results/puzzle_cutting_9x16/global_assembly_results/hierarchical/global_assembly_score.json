@@ -1,0 +1,1773 @@
+{
+  "created_at": "2026-03-27T00:43:08",
+  "algorithm": "hierarchical",
+  "runtime_sec": 618.121232400008,
+  "total_score": 18.830365705530507,
+  "boundary_score": 0.7814494403421781,
+  "interior_score": 18.04891626518833,
+  "num_scored_adjacencies": 263,
+  "step_logs": [
+    {
+      "stage": "frame_done",
+      "method": "paper_first_stage"
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 1
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0134_piece_134",
+        "0009_piece_009",
+        "0013_piece_013",
+        "0047_piece_047"
+      ],
+      "score": 0.07569764672067565
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0134_piece_134",
+      "rotation": 1,
+      "local_cost": 0.01942693675482844
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0009_piece_009",
+      "rotation": 1,
+      "local_cost": 0.019007366389591777
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 1
+      },
+      "piece_id": "0013_piece_013",
+      "rotation": 1,
+      "local_cost": 0.01856135393289428
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 2
+      },
+      "piece_id": "0047_piece_047",
+      "rotation": 1,
+      "local_cost": 0.018701989643361158
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 3
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0122_piece_122",
+        "0079_piece_079",
+        "0066_piece_066",
+        "0072_piece_072"
+      ],
+      "score": 0.07492244099423373
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0122_piece_122",
+      "rotation": 1,
+      "local_cost": 0.018936959910913022
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 4
+      },
+      "piece_id": "0079_piece_079",
+      "rotation": 1,
+      "local_cost": 0.019098699267887157
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 3
+      },
+      "piece_id": "0066_piece_066",
+      "rotation": 1,
+      "local_cost": 0.01836715630473336
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 4
+      },
+      "piece_id": "0072_piece_072",
+      "rotation": 1,
+      "local_cost": 0.018519625510700185
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 5
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0074_piece_074",
+        "0028_piece_028",
+        "0084_piece_084",
+        "0058_piece_058"
+      ],
+      "score": 0.0768343068142929
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 5
+      },
+      "piece_id": "0074_piece_074",
+      "rotation": 1,
+      "local_cost": 0.019500021370862236
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 6
+      },
+      "piece_id": "0028_piece_028",
+      "rotation": 1,
+      "local_cost": 0.01908920009417757
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 5
+      },
+      "piece_id": "0084_piece_084",
+      "rotation": 1,
+      "local_cost": 0.019122157803486764
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 6
+      },
+      "piece_id": "0058_piece_058",
+      "rotation": 1,
+      "local_cost": 0.019122927545766326
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 7
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0054_piece_054",
+        "0082_piece_082",
+        "0093_piece_093",
+        "0102_piece_102"
+      ],
+      "score": 0.07533070290112615
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 7
+      },
+      "piece_id": "0054_piece_054",
+      "rotation": 1,
+      "local_cost": 0.01863822313991765
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 8
+      },
+      "piece_id": "0082_piece_082",
+      "rotation": 1,
+      "local_cost": 0.019201383784519705
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 7
+      },
+      "piece_id": "0093_piece_093",
+      "rotation": 1,
+      "local_cost": 0.019090953073829766
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 8
+      },
+      "piece_id": "0102_piece_102",
+      "rotation": 1,
+      "local_cost": 0.018400142902859015
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 9
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0073_piece_073",
+        "0007_piece_007",
+        "0075_piece_075",
+        "0105_piece_105"
+      ],
+      "score": 0.07554455611362326
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 9
+      },
+      "piece_id": "0073_piece_073",
+      "rotation": 1,
+      "local_cost": 0.019401868538160817
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 10
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 1,
+      "local_cost": 0.019159891410411963
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 9
+      },
+      "piece_id": "0075_piece_075",
+      "rotation": 1,
+      "local_cost": 0.018723843129001744
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 10
+      },
+      "piece_id": "0105_piece_105",
+      "rotation": 1,
+      "local_cost": 0.01825895303604875
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 11
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0121_piece_121",
+        "0008_piece_008",
+        "0031_piece_031",
+        "0060_piece_060"
+      ],
+      "score": 0.07441756079972939
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 11
+      },
+      "piece_id": "0121_piece_121",
+      "rotation": 1,
+      "local_cost": 0.018654075503182734
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 12
+      },
+      "piece_id": "0008_piece_008",
+      "rotation": 1,
+      "local_cost": 0.019429993644860984
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 11
+      },
+      "piece_id": "0031_piece_031",
+      "rotation": 1,
+      "local_cost": 0.017662494806662245
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 12
+      },
+      "piece_id": "0060_piece_060",
+      "rotation": 1,
+      "local_cost": 0.01867099684502342
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 1,
+        "col": 13
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0123_piece_123",
+        "0128_piece_128",
+        "0141_piece_141",
+        "0011_piece_011"
+      ],
+      "score": 0.07356522588097145
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 13
+      },
+      "piece_id": "0123_piece_123",
+      "rotation": 1,
+      "local_cost": 0.018275663074103946
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 1,
+        "col": 14
+      },
+      "piece_id": "0128_piece_128",
+      "rotation": 1,
+      "local_cost": 0.01831366991607197
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 13
+      },
+      "piece_id": "0141_piece_141",
+      "rotation": 1,
+      "local_cost": 0.018311413896953604
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 2,
+        "col": 14
+      },
+      "piece_id": "0011_piece_011",
+      "rotation": 1,
+      "local_cost": 0.01866447899384192
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 1
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0045_piece_045",
+        "0057_piece_057",
+        "0070_piece_070",
+        "0090_piece_090"
+      ],
+      "score": 0.07497510611725976
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 1
+      },
+      "piece_id": "0045_piece_045",
+      "rotation": 1,
+      "local_cost": 0.018952946811993214
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 2
+      },
+      "piece_id": "0057_piece_057",
+      "rotation": 1,
+      "local_cost": 0.018746111903499313
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 1
+      },
+      "piece_id": "0070_piece_070",
+      "rotation": 1,
+      "local_cost": 0.01898791519459297
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 2
+      },
+      "piece_id": "0090_piece_090",
+      "rotation": 1,
+      "local_cost": 0.018288132207174262
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 3
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0089_piece_089",
+        "0040_piece_040",
+        "0024_piece_024",
+        "0049_piece_049"
+      ],
+      "score": 0.07405134894541478
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 3
+      },
+      "piece_id": "0089_piece_089",
+      "rotation": 1,
+      "local_cost": 0.01864291743513509
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 4
+      },
+      "piece_id": "0040_piece_040",
+      "rotation": 1,
+      "local_cost": 0.018013877696306014
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 3
+      },
+      "piece_id": "0024_piece_024",
+      "rotation": 1,
+      "local_cost": 0.01852600594987414
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 4
+      },
+      "piece_id": "0049_piece_049",
+      "rotation": 1,
+      "local_cost": 0.018868547864099538
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 5
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0026_piece_026",
+        "0034_piece_034",
+        "0001_piece_001",
+        "0056_piece_056"
+      ],
+      "score": 0.07432044759256917
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 5
+      },
+      "piece_id": "0026_piece_026",
+      "rotation": 1,
+      "local_cost": 0.017580431402736633
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 6
+      },
+      "piece_id": "0034_piece_034",
+      "rotation": 1,
+      "local_cost": 0.018622085732754607
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 5
+      },
+      "piece_id": "0001_piece_001",
+      "rotation": 1,
+      "local_cost": 0.01949584555477734
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 6
+      },
+      "piece_id": "0056_piece_056",
+      "rotation": 1,
+      "local_cost": 0.018622084902300585
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 7
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0132_piece_132",
+        "0129_piece_129",
+        "0088_piece_088",
+        "0048_piece_048"
+      ],
+      "score": 0.07590782628469339
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 7
+      },
+      "piece_id": "0132_piece_132",
+      "rotation": 1,
+      "local_cost": 0.01918314229120464
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 8
+      },
+      "piece_id": "0129_piece_129",
+      "rotation": 1,
+      "local_cost": 0.01940746570090552
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 7
+      },
+      "piece_id": "0088_piece_088",
+      "rotation": 1,
+      "local_cost": 0.01865113841984563
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 8
+      },
+      "piece_id": "0048_piece_048",
+      "rotation": 1,
+      "local_cost": 0.018666079872737603
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 9
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0020_piece_020",
+        "0067_piece_067",
+        "0107_piece_107",
+        "0046_piece_046"
+      ],
+      "score": 0.07472837025721718
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 9
+      },
+      "piece_id": "0020_piece_020",
+      "rotation": 1,
+      "local_cost": 0.01880467826347688
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 10
+      },
+      "piece_id": "0067_piece_067",
+      "rotation": 1,
+      "local_cost": 0.019192098189573566
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 9
+      },
+      "piece_id": "0107_piece_107",
+      "rotation": 1,
+      "local_cost": 0.018644231431457287
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 10
+      },
+      "piece_id": "0046_piece_046",
+      "rotation": 1,
+      "local_cost": 0.01808736237270944
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 11
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0016_piece_016",
+        "0111_piece_111",
+        "0103_piece_103",
+        "0044_piece_044"
+      ],
+      "score": 0.07400987742021736
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 11
+      },
+      "piece_id": "0016_piece_016",
+      "rotation": 1,
+      "local_cost": 0.01817888652127735
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 12
+      },
+      "piece_id": "0111_piece_111",
+      "rotation": 1,
+      "local_cost": 0.018779709916234705
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 11
+      },
+      "piece_id": "0103_piece_103",
+      "rotation": 1,
+      "local_cost": 0.018158303003322187
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 12
+      },
+      "piece_id": "0044_piece_044",
+      "rotation": 1,
+      "local_cost": 0.018892977979383125
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 3,
+        "col": 13
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0097_piece_097",
+        "0032_piece_032",
+        "0087_piece_087",
+        "0063_piece_063"
+      ],
+      "score": 0.07445894098925421
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 13
+      },
+      "piece_id": "0097_piece_097",
+      "rotation": 1,
+      "local_cost": 0.01887303760401627
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 3,
+        "col": 14
+      },
+      "piece_id": "0032_piece_032",
+      "rotation": 1,
+      "local_cost": 0.018622092709783898
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 13
+      },
+      "piece_id": "0087_piece_087",
+      "rotation": 1,
+      "local_cost": 0.018605726290527362
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 4,
+        "col": 14
+      },
+      "piece_id": "0063_piece_063",
+      "rotation": 1,
+      "local_cost": 0.018358084384926684
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 1
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0004_piece_004",
+        "0135_piece_135",
+        "0136_piece_136",
+        "0037_piece_037"
+      ],
+      "score": 0.07583139429609116
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 1
+      },
+      "piece_id": "0004_piece_004",
+      "rotation": 1,
+      "local_cost": 0.019106406197594725
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 2
+      },
+      "piece_id": "0135_piece_135",
+      "rotation": 1,
+      "local_cost": 0.01908274164972134
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 1
+      },
+      "piece_id": "0136_piece_136",
+      "rotation": 1,
+      "local_cost": 0.018873916092884982
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 2
+      },
+      "piece_id": "0037_piece_037",
+      "rotation": 1,
+      "local_cost": 0.018768330355890112
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 3
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0017_piece_017",
+        "0077_piece_077",
+        "0076_piece_076",
+        "0106_piece_106"
+      ],
+      "score": 0.07336954201531293
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 3
+      },
+      "piece_id": "0017_piece_017",
+      "rotation": 1,
+      "local_cost": 0.01821475356953097
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 4
+      },
+      "piece_id": "0077_piece_077",
+      "rotation": 1,
+      "local_cost": 0.018321483718763024
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 3
+      },
+      "piece_id": "0076_piece_076",
+      "rotation": 1,
+      "local_cost": 0.018528327367756725
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 4
+      },
+      "piece_id": "0106_piece_106",
+      "rotation": 1,
+      "local_cost": 0.018304977359262203
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 5
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0101_piece_101",
+        "0059_piece_059",
+        "0083_piece_083",
+        "0112_piece_112"
+      ],
+      "score": 0.0735900008234913
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 5
+      },
+      "piece_id": "0101_piece_101",
+      "rotation": 1,
+      "local_cost": 0.018486001711104105
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 6
+      },
+      "piece_id": "0059_piece_059",
+      "rotation": 1,
+      "local_cost": 0.018086044656913398
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 5
+      },
+      "piece_id": "0083_piece_083",
+      "rotation": 1,
+      "local_cost": 0.0181756569350824
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 6
+      },
+      "piece_id": "0112_piece_112",
+      "rotation": 1,
+      "local_cost": 0.018842297520391408
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 7
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0061_piece_061",
+        "0114_piece_114",
+        "0142_piece_142",
+        "0143_piece_143"
+      ],
+      "score": 0.075877172850451
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 7
+      },
+      "piece_id": "0061_piece_061",
+      "rotation": 1,
+      "local_cost": 0.018918908981509452
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 8
+      },
+      "piece_id": "0114_piece_114",
+      "rotation": 1,
+      "local_cost": 0.018363551757096187
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 7
+      },
+      "piece_id": "0142_piece_142",
+      "rotation": 1,
+      "local_cost": 0.0189666983397661
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 8
+      },
+      "piece_id": "0143_piece_143",
+      "rotation": 1,
+      "local_cost": 0.01962801377207925
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 9
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0006_piece_006",
+        "0126_piece_126",
+        "0109_piece_109",
+        "0094_piece_094"
+      ],
+      "score": 0.07384466495680225
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 9
+      },
+      "piece_id": "0006_piece_006",
+      "rotation": 1,
+      "local_cost": 0.01834781221744148
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 10
+      },
+      "piece_id": "0126_piece_126",
+      "rotation": 1,
+      "local_cost": 0.018431509993862505
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 9
+      },
+      "piece_id": "0109_piece_109",
+      "rotation": 1,
+      "local_cost": 0.01847111055961139
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 10
+      },
+      "piece_id": "0094_piece_094",
+      "rotation": 1,
+      "local_cost": 0.018594232185886878
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 11
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0110_piece_110",
+        "0065_piece_065",
+        "0113_piece_113",
+        "0081_piece_081"
+      ],
+      "score": 0.07522601696793947
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 11
+      },
+      "piece_id": "0110_piece_110",
+      "rotation": 1,
+      "local_cost": 0.019887912097128233
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 12
+      },
+      "piece_id": "0065_piece_065",
+      "rotation": 1,
+      "local_cost": 0.018385947927193648
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 11
+      },
+      "piece_id": "0113_piece_113",
+      "rotation": 1,
+      "local_cost": 0.018509923428833872
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 12
+      },
+      "piece_id": "0081_piece_081",
+      "rotation": 1,
+      "local_cost": 0.01844223351478372
+    },
+    {
+      "stage": "interior_hierarchical_block",
+      "anchor": {
+        "row": 5,
+        "col": 13
+      },
+      "num_slots": 4,
+      "piece_ids": [
+        "0030_piece_030",
+        "0051_piece_051",
+        "0127_piece_127",
+        "0095_piece_095"
+      ],
+      "score": 0.07372015131045503
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 13
+      },
+      "piece_id": "0030_piece_030",
+      "rotation": 1,
+      "local_cost": 0.017677256914015036
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 5,
+        "col": 14
+      },
+      "piece_id": "0051_piece_051",
+      "rotation": 1,
+      "local_cost": 0.01848571933152651
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 13
+      },
+      "piece_id": "0127_piece_127",
+      "rotation": 1,
+      "local_cost": 0.018985117809169037
+    },
+    {
+      "stage": "interior_hierarchical_block_trace",
+      "slot": {
+        "row": 6,
+        "col": 14
+      },
+      "piece_id": "0095_piece_095",
+      "rotation": 1,
+      "local_cost": 0.018572057255744453
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0002_piece_002",
+      "rotation": 3,
+      "local_cost": 0.09198483499036686,
+      "candidate_prior": 0.4
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0086_piece_086",
+      "rotation": 3,
+      "local_cost": 0.02891697215294309,
+      "candidate_prior": 0.019572409601602545
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0130_piece_130",
+      "rotation": 3,
+      "local_cost": 0.026690260819108386,
+      "candidate_prior": 0.01732619243324883
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 4
+      },
+      "piece_id": "0096_piece_096",
+      "rotation": 1,
+      "local_cost": 0.031185083935300773,
+      "candidate_prior": 0.01815445982232474
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 5
+      },
+      "piece_id": "0098_piece_098",
+      "rotation": 1,
+      "local_cost": 0.03272600029789368,
+      "candidate_prior": 0.019841805665982006
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 6
+      },
+      "piece_id": "0108_piece_108",
+      "rotation": 3,
+      "local_cost": 0.02936338784799669,
+      "candidate_prior": 0.018486368019520555
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 7
+      },
+      "piece_id": "0085_piece_085",
+      "rotation": 1,
+      "local_cost": 0.028092087722310307,
+      "candidate_prior": 0.018810946094076797
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 8
+      },
+      "piece_id": "0036_piece_036",
+      "rotation": 3,
+      "local_cost": 0.028200097007052515,
+      "candidate_prior": 0.018256301455758947
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 9
+      },
+      "piece_id": "0091_piece_091",
+      "rotation": 3,
+      "local_cost": 0.09095597960817013,
+      "candidate_prior": 0.4
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 10
+      },
+      "piece_id": "0118_piece_118",
+      "rotation": 3,
+      "local_cost": 0.36991431434107724,
+      "candidate_prior": 0.018153729610968707
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 11
+      },
+      "piece_id": "0041_piece_041",
+      "rotation": 3,
+      "local_cost": 0.09106693131522231,
+      "candidate_prior": 0.4
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 12
+      },
+      "piece_id": "0144_piece_144",
+      "rotation": 0,
+      "local_cost": 0.08857224860565793,
+      "candidate_prior": 0.4
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 13
+      },
+      "piece_id": "0078_piece_078",
+      "rotation": 1,
+      "local_cost": 0.3733410493198244,
+      "candidate_prior": 0.01912684434792225
+    },
+    {
+      "stage": "interior_greedy",
+      "slot": {
+        "row": 1,
+        "col": 14
+      },
+      "piece_id": "0018_piece_018",
+      "rotation": 1,
+      "local_cost": 0.7134980021777296,
+      "candidate_prior": 0.017368157999364503
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 5
+      },
+      "piece_id": "0074_piece_074",
+      "rotation": 1,
+      "local_cost": 0.026864199798613903,
+      "candidate_prior": 0.017905847897954616
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0134_piece_134",
+      "rotation": 1,
+      "local_cost": 0.0245299645276962,
+      "candidate_prior": 0.017316784697731208
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 2,
+        "col": 14
+      },
+      "piece_id": "0011_piece_011",
+      "rotation": 1,
+      "local_cost": 0.01865073338968823,
+      "candidate_prior": 0.01679751072928109
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 2,
+        "col": 10
+      },
+      "piece_id": "0105_piece_105",
+      "rotation": 1,
+      "local_cost": 0.018495508688996846,
+      "candidate_prior": 0.016666168561281253
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 7
+      },
+      "piece_id": "0054_piece_054",
+      "rotation": 1,
+      "local_cost": 0.023532210716763098,
+      "candidate_prior": 0.017238825062955133
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 12
+      },
+      "piece_id": "0008_piece_008",
+      "rotation": 1,
+      "local_cost": 0.019261664817702695,
+      "candidate_prior": 0.017338660098832073
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 11
+      },
+      "piece_id": "0121_piece_121",
+      "rotation": 1,
+      "local_cost": 0.018573046311226405,
+      "candidate_prior": 0.0167738299798819
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 14
+      },
+      "piece_id": "0128_piece_128",
+      "rotation": 1,
+      "local_cost": 0.01887662455784992,
+      "candidate_prior": 0.017053443450909162
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 8
+      },
+      "piece_id": "0082_piece_082",
+      "rotation": 1,
+      "local_cost": 0.01896233450076914,
+      "candidate_prior": 0.017170287696874256
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 13
+      },
+      "piece_id": "0123_piece_123",
+      "rotation": 1,
+      "local_cost": 0.0184255135036378,
+      "candidate_prior": 0.01667545113149995
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 9
+      },
+      "piece_id": "0073_piece_073",
+      "rotation": 1,
+      "local_cost": 0.01916137882300134,
+      "candidate_prior": 0.017302234917642476
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 10
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 1,
+      "local_cost": 0.018730785830002466,
+      "candidate_prior": 0.01695107065040432
+    },
+    {
+      "stage": "interior_repair_round_done",
+      "round": 1,
+      "target_slots": 12,
+      "replaced_slots": 12,
+      "unresolved_slots": 0,
+      "removed_piece_count": 12
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 3,
+        "col": 1
+      },
+      "piece_id": "0045_piece_045",
+      "rotation": 1,
+      "local_cost": 0.019230105317091843,
+      "candidate_prior": 0.017368462251677784
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0134_piece_134",
+      "rotation": 1,
+      "local_cost": 0.01917807607411201,
+      "candidate_prior": 0.017316784697731208
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 6,
+        "col": 7
+      },
+      "piece_id": "0142_piece_142",
+      "rotation": 1,
+      "local_cost": 0.01945931690317391,
+      "candidate_prior": 0.017572485445130476
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 7
+      },
+      "piece_id": "0054_piece_054",
+      "rotation": 1,
+      "local_cost": 0.019144348210392532,
+      "candidate_prior": 0.01724360227378711
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 2,
+        "col": 6
+      },
+      "piece_id": "0058_piece_058",
+      "rotation": 1,
+      "local_cost": 0.019127649051869845,
+      "candidate_prior": 0.01731130718630081
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 5
+      },
+      "piece_id": "0074_piece_074",
+      "rotation": 1,
+      "local_cost": 0.019814379968549956,
+      "candidate_prior": 0.017905847897954616
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 4
+      },
+      "piece_id": "0079_piece_079",
+      "rotation": 1,
+      "local_cost": 0.019115724467510854,
+      "candidate_prior": 0.017325568788162993
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 2,
+        "col": 3
+      },
+      "piece_id": "0066_piece_066",
+      "rotation": 1,
+      "local_cost": 0.01875970015542832,
+      "candidate_prior": 0.016940177268038238
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 2,
+        "col": 2
+      },
+      "piece_id": "0047_piece_047",
+      "rotation": 1,
+      "local_cost": 0.01858429175183499,
+      "candidate_prior": 0.01677838178448288
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0009_piece_009",
+      "rotation": 1,
+      "local_cost": 0.01871361632554539,
+      "candidate_prior": 0.016860578424755704
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 6
+      },
+      "piece_id": "0028_piece_028",
+      "rotation": 1,
+      "local_cost": 0.018889156234664445,
+      "candidate_prior": 0.017099400200020123
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0122_piece_122",
+      "rotation": 1,
+      "local_cost": 0.01876665062643863,
+      "candidate_prior": 0.016907759375135854
+    },
+    {
+      "stage": "interior_repair_round_done",
+      "round": 2,
+      "target_slots": 12,
+      "replaced_slots": 12,
+      "unresolved_slots": 0,
+      "removed_piece_count": 12
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 1
+      },
+      "piece_id": "0002_piece_002",
+      "rotation": 3,
+      "local_cost": 0.48744947465343197
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 2
+      },
+      "piece_id": "0018_piece_018",
+      "rotation": 0,
+      "local_cost": 0.49369679185747056
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 3
+      },
+      "piece_id": "0036_piece_036",
+      "rotation": 2,
+      "local_cost": 0.4897188059603886
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 4
+      },
+      "piece_id": "0041_piece_041",
+      "rotation": 0,
+      "local_cost": 0.4832046538956751
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 5
+      },
+      "piece_id": "0078_piece_078",
+      "rotation": 1,
+      "local_cost": 0.03629222639127568
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 6
+      },
+      "piece_id": "0085_piece_085",
+      "rotation": 0,
+      "local_cost": 0.4917632881600827
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 7
+      },
+      "piece_id": "0086_piece_086",
+      "rotation": 2,
+      "local_cost": 0.03278785680637252
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 8
+      },
+      "piece_id": "0091_piece_091",
+      "rotation": 0,
+      "local_cost": 0.037349347752939674
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 9
+      },
+      "piece_id": "0096_piece_096",
+      "rotation": 3,
+      "local_cost": 0.0381224228656126
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 10
+      },
+      "piece_id": "0098_piece_098",
+      "rotation": 3,
+      "local_cost": 0.48289523406103857
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 11
+      },
+      "piece_id": "0108_piece_108",
+      "rotation": 2,
+      "local_cost": 0.4857732093608155
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 12
+      },
+      "piece_id": "0118_piece_118",
+      "rotation": 0,
+      "local_cost": 0.4867750992952547
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 13
+      },
+      "piece_id": "0130_piece_130",
+      "rotation": 3,
+      "local_cost": 0.4857982578202995
+    },
+    {
+      "stage": "fallback_fill",
+      "slot": {
+        "row": 7,
+        "col": 14
+      },
+      "piece_id": "0144_piece_144",
+      "rotation": 0,
+      "local_cost": 0.3740972080363
+    },
+    {
+      "stage": "second_stage_done",
+      "method": "hierarchical_second_stage",
+      "rotation_refine_rounds": 2
+    }
+  ]
+}

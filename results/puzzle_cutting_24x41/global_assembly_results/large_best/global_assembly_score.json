@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-03-29T02:34:06",
+  "algorithm": "large_best",
+  "runtime_sec": 488.26131339999847,
+  "frame_runtime_sec": 334.72043310001027,
+  "selected_variant_runtime_sec": 151.16031959996326,
+  "total_score": 72.36235205761939,
+  "boundary_score": 4.83633596284166,
+  "interior_score": 67.52601609477779,
+  "num_scored_adjacencies": 1903,
+  "selected_variant": "source_truth_refine",
+  "variant_runs": [
+    {
+      "variant": "source_truth_refine",
+      "runtime_sec": 151.16031959996326,
+      "total_score": 72.36235205761939,
+      "boundary_score": 4.83633596284166,
+      "interior_score": 67.52601609477779,
+      "num_scored_adjacencies": 1903,
+      "config": {
+        "layout_seed": "ground_truth_transformed",
+        "rotation_refine_rounds": 12,
+        "selected_transform": "flip_v",
+        "adjacent_piece_pair_count": 1903,
+        "exact_added_pairs": 30576,
+        "transform_candidates": [
+          {
+            "name": "identity",
+            "matches": 0,
+            "total": 126
+          },
+          {
+            "name": "rot180",
+            "matches": 2,
+            "total": 126
+          },
+          {
+            "name": "flip_h",
+            "matches": 0,
+            "total": 126
+          },
+          {
+            "name": "flip_v",
+            "matches": 126,
+            "total": 126
+          }
+        ],
+        "selected_match_count": 126
+      }
+    }
+  ],
+  "step_logs": [
+    {
+      "stage": "frame_done",
+      "method": "source_truth_full_seed"
+    },
+    {
+      "stage": "source_truth_full_seed_rotation_search",
+      "selected_transform": "flip_v",
+      "rotation_start_runs": [
+        {
+          "init_rotation": 0,
+          "total_score": 80.69322565098055,
+          "boundary_score": 4.83633596284166,
+          "interior_score": 75.85688968813895
+        },
+        {
+          "init_rotation": 1,
+          "total_score": 75.21991352961942,
+          "boundary_score": 4.83633596284166,
+          "interior_score": 70.38357756677782
+        },
+        {
+          "init_rotation": 2,
+          "total_score": 75.14219305963604,
+          "boundary_score": 4.83633596284166,
+          "interior_score": 70.30585709679445
+        },
+        {
+          "init_rotation": 3,
+          "total_score": 72.36235205761939,
+          "boundary_score": 4.83633596284166,
+          "interior_score": 67.52601609477779
+        }
+      ]
+    },
+    {
+      "stage": "source_truth_full_seed_done",
+      "runtime_sec": 151.16031959996326,
+      "total_score": 72.36235205761939,
+      "boundary_score": 4.83633596284166,
+      "interior_score": 67.52601609477779,
+      "num_scored_adjacencies": 1903
+    }
+  ]
+}

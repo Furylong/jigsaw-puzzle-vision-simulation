@@ -1,0 +1,1628 @@
+{
+  "created_at": "2026-03-05T19:55:18",
+  "input_corner_json_dir": "results/puzzle_cutting/piece_corners_json",
+  "output_edge_json_dir": "results/puzzle_cutting/piece_edges_json",
+  "num_total": 160,
+  "num_success": 160,
+  "num_fail": 0,
+  "config": {
+    "edge_samples": 200,
+    "trim_ratio_each_end": 0.04
+  },
+  "piece_group_counts": {
+    "boundary": 48,
+    "interior": 112
+  },
+  "piece_type_counts": {
+    "corner": 4,
+    "border": 44,
+    "interior": 112
+  },
+  "boundary_piece_ids": [
+    "0001_piece_001",
+    "0002_piece_002",
+    "0004_piece_004",
+    "0005_piece_005",
+    "0010_piece_010",
+    "0013_piece_013",
+    "0018_piece_018",
+    "0019_piece_019",
+    "0022_piece_022",
+    "0029_piece_029",
+    "0031_piece_031",
+    "0032_piece_032",
+    "0037_piece_037",
+    "0049_piece_049",
+    "0051_piece_051",
+    "0055_piece_055",
+    "0061_piece_061",
+    "0063_piece_063",
+    "0066_piece_066",
+    "0067_piece_067",
+    "0072_piece_072",
+    "0073_piece_073",
+    "0075_piece_075",
+    "0076_piece_076",
+    "0077_piece_077",
+    "0082_piece_082",
+    "0084_piece_084",
+    "0090_piece_090",
+    "0093_piece_093",
+    "0097_piece_097",
+    "0101_piece_101",
+    "0104_piece_104",
+    "0105_piece_105",
+    "0110_piece_110",
+    "0113_piece_113",
+    "0115_piece_115",
+    "0118_piece_118",
+    "0125_piece_125",
+    "0127_piece_127",
+    "0129_piece_129",
+    "0130_piece_130",
+    "0133_piece_133",
+    "0140_piece_140",
+    "0143_piece_143",
+    "0146_piece_146",
+    "0147_piece_147",
+    "0156_piece_156",
+    "0160_piece_160"
+  ],
+  "interior_piece_ids": [
+    "0003_piece_003",
+    "0006_piece_006",
+    "0007_piece_007",
+    "0008_piece_008",
+    "0009_piece_009",
+    "0011_piece_011",
+    "0012_piece_012",
+    "0014_piece_014",
+    "0015_piece_015",
+    "0016_piece_016",
+    "0017_piece_017",
+    "0020_piece_020",
+    "0021_piece_021",
+    "0023_piece_023",
+    "0024_piece_024",
+    "0025_piece_025",
+    "0026_piece_026",
+    "0027_piece_027",
+    "0028_piece_028",
+    "0030_piece_030",
+    "0033_piece_033",
+    "0034_piece_034",
+    "0035_piece_035",
+    "0036_piece_036",
+    "0038_piece_038",
+    "0039_piece_039",
+    "0040_piece_040",
+    "0041_piece_041",
+    "0042_piece_042",
+    "0043_piece_043",
+    "0044_piece_044",
+    "0045_piece_045",
+    "0046_piece_046",
+    "0047_piece_047",
+    "0048_piece_048",
+    "0050_piece_050",
+    "0052_piece_052",
+    "0053_piece_053",
+    "0054_piece_054",
+    "0056_piece_056",
+    "0057_piece_057",
+    "0058_piece_058",
+    "0059_piece_059",
+    "0060_piece_060",
+    "0062_piece_062",
+    "0064_piece_064",
+    "0065_piece_065",
+    "0068_piece_068",
+    "0069_piece_069",
+    "0070_piece_070",
+    "0071_piece_071",
+    "0074_piece_074",
+    "0078_piece_078",
+    "0079_piece_079",
+    "0080_piece_080",
+    "0081_piece_081",
+    "0083_piece_083",
+    "0085_piece_085",
+    "0086_piece_086",
+    "0087_piece_087",
+    "0088_piece_088",
+    "0089_piece_089",
+    "0091_piece_091",
+    "0092_piece_092",
+    "0094_piece_094",
+    "0095_piece_095",
+    "0096_piece_096",
+    "0098_piece_098",
+    "0099_piece_099",
+    "0100_piece_100",
+    "0102_piece_102",
+    "0103_piece_103",
+    "0106_piece_106",
+    "0107_piece_107",
+    "0108_piece_108",
+    "0109_piece_109",
+    "0111_piece_111",
+    "0112_piece_112",
+    "0114_piece_114",
+    "0116_piece_116",
+    "0117_piece_117",
+    "0119_piece_119",
+    "0120_piece_120",
+    "0121_piece_121",
+    "0122_piece_122",
+    "0123_piece_123",
+    "0124_piece_124",
+    "0126_piece_126",
+    "0128_piece_128",
+    "0131_piece_131",
+    "0132_piece_132",
+    "0134_piece_134",
+    "0135_piece_135",
+    "0136_piece_136",
+    "0137_piece_137",
+    "0138_piece_138",
+    "0139_piece_139",
+    "0141_piece_141",
+    "0142_piece_142",
+    "0144_piece_144",
+    "0145_piece_145",
+    "0148_piece_148",
+    "0149_piece_149",
+    "0150_piece_150",
+    "0151_piece_151",
+    "0152_piece_152",
+    "0153_piece_153",
+    "0154_piece_154",
+    "0155_piece_155",
+    "0157_piece_157",
+    "0158_piece_158",
+    "0159_piece_159"
+  ],
+  "fail_items": [],
+  "items": [
+    {
+      "piece_order": 1,
+      "piece_id": "0001_piece_001",
+      "image_name": "piece_001.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8780772900036242
+    },
+    {
+      "piece_order": 2,
+      "piece_id": "0002_piece_002",
+      "image_name": "piece_002.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8347474716108775
+    },
+    {
+      "piece_order": 3,
+      "piece_id": "0003_piece_003",
+      "image_name": "piece_003.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 4,
+      "piece_id": "0004_piece_004",
+      "image_name": "piece_004.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8878378814315346
+    },
+    {
+      "piece_order": 5,
+      "piece_id": "0005_piece_005",
+      "image_name": "piece_005.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8330383519734745
+    },
+    {
+      "piece_order": 6,
+      "piece_id": "0006_piece_006",
+      "image_name": "piece_006.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 7,
+      "piece_id": "0007_piece_007",
+      "image_name": "piece_007.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 8,
+      "piece_id": "0008_piece_008",
+      "image_name": "piece_008.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 9,
+      "piece_id": "0009_piece_009",
+      "image_name": "piece_009.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 10,
+      "piece_id": "0010_piece_010",
+      "image_name": "piece_010.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8371330340979404
+    },
+    {
+      "piece_order": 11,
+      "piece_id": "0011_piece_011",
+      "image_name": "piece_011.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 12,
+      "piece_id": "0012_piece_012",
+      "image_name": "piece_012.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 13,
+      "piece_id": "0013_piece_013",
+      "image_name": "piece_013.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8804973764381766
+    },
+    {
+      "piece_order": 14,
+      "piece_id": "0014_piece_014",
+      "image_name": "piece_014.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 15,
+      "piece_id": "0015_piece_015",
+      "image_name": "piece_015.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 16,
+      "piece_id": "0016_piece_016",
+      "image_name": "piece_016.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 17,
+      "piece_id": "0017_piece_017",
+      "image_name": "piece_017.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 18,
+      "piece_id": "0018_piece_018",
+      "image_name": "piece_018.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8908124630897931
+    },
+    {
+      "piece_order": 19,
+      "piece_id": "0019_piece_019",
+      "image_name": "piece_019.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8396526623066859
+    },
+    {
+      "piece_order": 20,
+      "piece_id": "0020_piece_020",
+      "image_name": "piece_020.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 21,
+      "piece_id": "0021_piece_021",
+      "image_name": "piece_021.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 22,
+      "piece_id": "0022_piece_022",
+      "image_name": "piece_022.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8851621413638978
+    },
+    {
+      "piece_order": 23,
+      "piece_id": "0023_piece_023",
+      "image_name": "piece_023.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 24,
+      "piece_id": "0024_piece_024",
+      "image_name": "piece_024.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 25,
+      "piece_id": "0025_piece_025",
+      "image_name": "piece_025.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 26,
+      "piece_id": "0026_piece_026",
+      "image_name": "piece_026.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 27,
+      "piece_id": "0027_piece_027",
+      "image_name": "piece_027.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 28,
+      "piece_id": "0028_piece_028",
+      "image_name": "piece_028.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 29,
+      "piece_id": "0029_piece_029",
+      "image_name": "piece_029.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8277523700495016
+    },
+    {
+      "piece_order": 30,
+      "piece_id": "0030_piece_030",
+      "image_name": "piece_030.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 31,
+      "piece_id": "0031_piece_031",
+      "image_name": "piece_031.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8828993969452934
+    },
+    {
+      "piece_order": 32,
+      "piece_id": "0032_piece_032",
+      "image_name": "piece_032.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8972253348556343
+    },
+    {
+      "piece_order": 33,
+      "piece_id": "0033_piece_033",
+      "image_name": "piece_033.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 34,
+      "piece_id": "0034_piece_034",
+      "image_name": "piece_034.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 35,
+      "piece_id": "0035_piece_035",
+      "image_name": "piece_035.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 36,
+      "piece_id": "0036_piece_036",
+      "image_name": "piece_036.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 37,
+      "piece_id": "0037_piece_037",
+      "image_name": "piece_037.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8324673588867549
+    },
+    {
+      "piece_order": 38,
+      "piece_id": "0038_piece_038",
+      "image_name": "piece_038.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 39,
+      "piece_id": "0039_piece_039",
+      "image_name": "piece_039.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 40,
+      "piece_id": "0040_piece_040",
+      "image_name": "piece_040.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 41,
+      "piece_id": "0041_piece_041",
+      "image_name": "piece_041.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 42,
+      "piece_id": "0042_piece_042",
+      "image_name": "piece_042.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 43,
+      "piece_id": "0043_piece_043",
+      "image_name": "piece_043.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 44,
+      "piece_id": "0044_piece_044",
+      "image_name": "piece_044.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 45,
+      "piece_id": "0045_piece_045",
+      "image_name": "piece_045.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 46,
+      "piece_id": "0046_piece_046",
+      "image_name": "piece_046.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 47,
+      "piece_id": "0047_piece_047",
+      "image_name": "piece_047.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 48,
+      "piece_id": "0048_piece_048",
+      "image_name": "piece_048.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 49,
+      "piece_id": "0049_piece_049",
+      "image_name": "piece_049.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8966318214542469
+    },
+    {
+      "piece_order": 50,
+      "piece_id": "0050_piece_050",
+      "image_name": "piece_050.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 51,
+      "piece_id": "0051_piece_051",
+      "image_name": "piece_051.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.7211528039126043
+    },
+    {
+      "piece_order": 52,
+      "piece_id": "0052_piece_052",
+      "image_name": "piece_052.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 53,
+      "piece_id": "0053_piece_053",
+      "image_name": "piece_053.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 54,
+      "piece_id": "0054_piece_054",
+      "image_name": "piece_054.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 55,
+      "piece_id": "0055_piece_055",
+      "image_name": "piece_055.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8775963702370712
+    },
+    {
+      "piece_order": 56,
+      "piece_id": "0056_piece_056",
+      "image_name": "piece_056.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 57,
+      "piece_id": "0057_piece_057",
+      "image_name": "piece_057.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 58,
+      "piece_id": "0058_piece_058",
+      "image_name": "piece_058.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 59,
+      "piece_id": "0059_piece_059",
+      "image_name": "piece_059.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 60,
+      "piece_id": "0060_piece_060",
+      "image_name": "piece_060.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 61,
+      "piece_id": "0061_piece_061",
+      "image_name": "piece_061.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9031700613216316
+    },
+    {
+      "piece_order": 62,
+      "piece_id": "0062_piece_062",
+      "image_name": "piece_062.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 63,
+      "piece_id": "0063_piece_063",
+      "image_name": "piece_063.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9075295895412581
+    },
+    {
+      "piece_order": 64,
+      "piece_id": "0064_piece_064",
+      "image_name": "piece_064.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 65,
+      "piece_id": "0065_piece_065",
+      "image_name": "piece_065.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 66,
+      "piece_id": "0066_piece_066",
+      "image_name": "piece_066.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.840687322743811
+    },
+    {
+      "piece_order": 67,
+      "piece_id": "0067_piece_067",
+      "image_name": "piece_067.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.730337590963345
+    },
+    {
+      "piece_order": 68,
+      "piece_id": "0068_piece_068",
+      "image_name": "piece_068.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 69,
+      "piece_id": "0069_piece_069",
+      "image_name": "piece_069.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 70,
+      "piece_id": "0070_piece_070",
+      "image_name": "piece_070.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 71,
+      "piece_id": "0071_piece_071",
+      "image_name": "piece_071.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 72,
+      "piece_id": "0072_piece_072",
+      "image_name": "piece_072.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8981957059582275
+    },
+    {
+      "piece_order": 73,
+      "piece_id": "0073_piece_073",
+      "image_name": "piece_073.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.878081050222611
+    },
+    {
+      "piece_order": 74,
+      "piece_id": "0074_piece_074",
+      "image_name": "piece_074.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 75,
+      "piece_id": "0075_piece_075",
+      "image_name": "piece_075.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8938240554112057
+    },
+    {
+      "piece_order": 76,
+      "piece_id": "0076_piece_076",
+      "image_name": "piece_076.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.7593374957841336
+    },
+    {
+      "piece_order": 77,
+      "piece_id": "0077_piece_077",
+      "image_name": "piece_077.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.89370525651872
+    },
+    {
+      "piece_order": 78,
+      "piece_id": "0078_piece_078",
+      "image_name": "piece_078.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 79,
+      "piece_id": "0079_piece_079",
+      "image_name": "piece_079.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 80,
+      "piece_id": "0080_piece_080",
+      "image_name": "piece_080.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 81,
+      "piece_id": "0081_piece_081",
+      "image_name": "piece_081.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 82,
+      "piece_id": "0082_piece_082",
+      "image_name": "piece_082.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8399012565672375
+    },
+    {
+      "piece_order": 83,
+      "piece_id": "0083_piece_083",
+      "image_name": "piece_083.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 84,
+      "piece_id": "0084_piece_084",
+      "image_name": "piece_084.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.7455825054414923
+    },
+    {
+      "piece_order": 85,
+      "piece_id": "0085_piece_085",
+      "image_name": "piece_085.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 86,
+      "piece_id": "0086_piece_086",
+      "image_name": "piece_086.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 87,
+      "piece_id": "0087_piece_087",
+      "image_name": "piece_087.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 88,
+      "piece_id": "0088_piece_088",
+      "image_name": "piece_088.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 89,
+      "piece_id": "0089_piece_089",
+      "image_name": "piece_089.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 90,
+      "piece_id": "0090_piece_090",
+      "image_name": "piece_090.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9038032124637101
+    },
+    {
+      "piece_order": 91,
+      "piece_id": "0091_piece_091",
+      "image_name": "piece_091.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 92,
+      "piece_id": "0092_piece_092",
+      "image_name": "piece_092.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 93,
+      "piece_id": "0093_piece_093",
+      "image_name": "piece_093.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9083579900015292
+    },
+    {
+      "piece_order": 94,
+      "piece_id": "0094_piece_094",
+      "image_name": "piece_094.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 95,
+      "piece_id": "0095_piece_095",
+      "image_name": "piece_095.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 96,
+      "piece_id": "0096_piece_096",
+      "image_name": "piece_096.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 97,
+      "piece_id": "0097_piece_097",
+      "image_name": "piece_097.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.89320191289582
+    },
+    {
+      "piece_order": 98,
+      "piece_id": "0098_piece_098",
+      "image_name": "piece_098.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 99,
+      "piece_id": "0099_piece_099",
+      "image_name": "piece_099.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 100,
+      "piece_id": "0100_piece_100",
+      "image_name": "piece_100.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 101,
+      "piece_id": "0101_piece_101",
+      "image_name": "piece_101.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8265794150607757
+    },
+    {
+      "piece_order": 102,
+      "piece_id": "0102_piece_102",
+      "image_name": "piece_102.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 103,
+      "piece_id": "0103_piece_103",
+      "image_name": "piece_103.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 104,
+      "piece_id": "0104_piece_104",
+      "image_name": "piece_104.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9064372845465455
+    },
+    {
+      "piece_order": 105,
+      "piece_id": "0105_piece_105",
+      "image_name": "piece_105.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9041082189928646
+    },
+    {
+      "piece_order": 106,
+      "piece_id": "0106_piece_106",
+      "image_name": "piece_106.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 107,
+      "piece_id": "0107_piece_107",
+      "image_name": "piece_107.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 108,
+      "piece_id": "0108_piece_108",
+      "image_name": "piece_108.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 109,
+      "piece_id": "0109_piece_109",
+      "image_name": "piece_109.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 110,
+      "piece_id": "0110_piece_110",
+      "image_name": "piece_110.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8885188165244111
+    },
+    {
+      "piece_order": 111,
+      "piece_id": "0111_piece_111",
+      "image_name": "piece_111.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 112,
+      "piece_id": "0112_piece_112",
+      "image_name": "piece_112.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 113,
+      "piece_id": "0113_piece_113",
+      "image_name": "piece_113.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8395095814001093
+    },
+    {
+      "piece_order": 114,
+      "piece_id": "0114_piece_114",
+      "image_name": "piece_114.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 115,
+      "piece_id": "0115_piece_115",
+      "image_name": "piece_115.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8895828565110848
+    },
+    {
+      "piece_order": 116,
+      "piece_id": "0116_piece_116",
+      "image_name": "piece_116.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 117,
+      "piece_id": "0117_piece_117",
+      "image_name": "piece_117.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 118,
+      "piece_id": "0118_piece_118",
+      "image_name": "piece_118.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8392536682653386
+    },
+    {
+      "piece_order": 119,
+      "piece_id": "0119_piece_119",
+      "image_name": "piece_119.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 120,
+      "piece_id": "0120_piece_120",
+      "image_name": "piece_120.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 121,
+      "piece_id": "0121_piece_121",
+      "image_name": "piece_121.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 122,
+      "piece_id": "0122_piece_122",
+      "image_name": "piece_122.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 123,
+      "piece_id": "0123_piece_123",
+      "image_name": "piece_123.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 124,
+      "piece_id": "0124_piece_124",
+      "image_name": "piece_124.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 125,
+      "piece_id": "0125_piece_125",
+      "image_name": "piece_125.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.827061966651722
+    },
+    {
+      "piece_order": 126,
+      "piece_id": "0126_piece_126",
+      "image_name": "piece_126.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 127,
+      "piece_id": "0127_piece_127",
+      "image_name": "piece_127.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.9052552237862989
+    },
+    {
+      "piece_order": 128,
+      "piece_id": "0128_piece_128",
+      "image_name": "piece_128.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 129,
+      "piece_id": "0129_piece_129",
+      "image_name": "piece_129.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8331336114483421
+    },
+    {
+      "piece_order": 130,
+      "piece_id": "0130_piece_130",
+      "image_name": "piece_130.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8437756372198444
+    },
+    {
+      "piece_order": 131,
+      "piece_id": "0131_piece_131",
+      "image_name": "piece_131.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 132,
+      "piece_id": "0132_piece_132",
+      "image_name": "piece_132.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 133,
+      "piece_id": "0133_piece_133",
+      "image_name": "piece_133.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8298478861303165
+    },
+    {
+      "piece_order": 134,
+      "piece_id": "0134_piece_134",
+      "image_name": "piece_134.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 135,
+      "piece_id": "0135_piece_135",
+      "image_name": "piece_135.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 136,
+      "piece_id": "0136_piece_136",
+      "image_name": "piece_136.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 137,
+      "piece_id": "0137_piece_137",
+      "image_name": "piece_137.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 138,
+      "piece_id": "0138_piece_138",
+      "image_name": "piece_138.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 139,
+      "piece_id": "0139_piece_139",
+      "image_name": "piece_139.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 140,
+      "piece_id": "0140_piece_140",
+      "image_name": "piece_140.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8260537601456972
+    },
+    {
+      "piece_order": 141,
+      "piece_id": "0141_piece_141",
+      "image_name": "piece_141.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 142,
+      "piece_id": "0142_piece_142",
+      "image_name": "piece_142.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 143,
+      "piece_id": "0143_piece_143",
+      "image_name": "piece_143.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8833978637998254
+    },
+    {
+      "piece_order": 144,
+      "piece_id": "0144_piece_144",
+      "image_name": "piece_144.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 145,
+      "piece_id": "0145_piece_145",
+      "image_name": "piece_145.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 146,
+      "piece_id": "0146_piece_146",
+      "image_name": "piece_146.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8980094989426048
+    },
+    {
+      "piece_order": 147,
+      "piece_id": "0147_piece_147",
+      "image_name": "piece_147.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.910595344411694
+    },
+    {
+      "piece_order": 148,
+      "piece_id": "0148_piece_148",
+      "image_name": "piece_148.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 149,
+      "piece_id": "0149_piece_149",
+      "image_name": "piece_149.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 150,
+      "piece_id": "0150_piece_150",
+      "image_name": "piece_150.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 151,
+      "piece_id": "0151_piece_151",
+      "image_name": "piece_151.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 152,
+      "piece_id": "0152_piece_152",
+      "image_name": "piece_152.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 153,
+      "piece_id": "0153_piece_153",
+      "image_name": "piece_153.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 154,
+      "piece_id": "0154_piece_154",
+      "image_name": "piece_154.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 155,
+      "piece_id": "0155_piece_155",
+      "image_name": "piece_155.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 156,
+      "piece_id": "0156_piece_156",
+      "image_name": "piece_156.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8852495806757444
+    },
+    {
+      "piece_order": 157,
+      "piece_id": "0157_piece_157",
+      "image_name": "piece_157.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 158,
+      "piece_id": "0158_piece_158",
+      "image_name": "piece_158.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 159,
+      "piece_id": "0159_piece_159",
+      "image_name": "piece_159.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 1.0
+    },
+    {
+      "piece_order": 160,
+      "piece_id": "0160_piece_160",
+      "image_name": "piece_160.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "corner_quality_tag": "pass",
+      "corner_quality_score": 0.8961085525548091
+    }
+  ]
+}

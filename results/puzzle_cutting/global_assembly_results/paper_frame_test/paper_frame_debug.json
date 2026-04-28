@@ -1,0 +1,313 @@
+{
+  "created_at": "2026-03-06T23:41:07",
+  "algorithm": "paper_frame_only",
+  "runtime_sec": 735.9689935000206,
+  "rows": 10,
+  "cols": 16,
+  "frame_piece_count": 48,
+  "frame_debug": {
+    "method": "paper_iterative_matrix_update_rowcol_exclusion",
+    "boundary_piece_count": 48,
+    "corner_piece_count": 4,
+    "best_iter": 1,
+    "best_mode": "kbest_tsp_matrix_relaxed_slot",
+    "best_obj": {
+      "num_incorrect": 10,
+      "perimeter_cost": 9.261466397256632
+    },
+    "perimeter_cost_before_refine": 9.261466397256632,
+    "perimeter_assignment_cost": 9.261466397256632,
+    "perimeter_num_incorrect_final": 10,
+    "perimeter_num_strong_type_bad_final": 5,
+    "refine_keep_policy": "paper_no_post_refine",
+    "best_cycle_head12": [
+      "0084_piece_084",
+      "0002_piece_002",
+      "0029_piece_029",
+      "0066_piece_066",
+      "0019_piece_019",
+      "0072_piece_072",
+      "0105_piece_105",
+      "0075_piece_075",
+      "0055_piece_055",
+      "0076_piece_076",
+      "0130_piece_130",
+      "0113_piece_113"
+    ],
+    "iteration_logs": [
+      {
+        "iter": 1,
+        "status": "ok",
+        "tsp_cycle_length": 0.5549161390608921,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 6.0,
+        "alignment_shift": 42,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 9.261466397256632,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 5,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010856371274626377,
+          "lock_threshold": 0.010775199702287666,
+          "incorrect_threshold": 0.018828437173661918
+        },
+        "updates": {
+          "changed_to_zero": 10,
+          "changed_to_inf": 460
+        }
+      },
+      {
+        "iter": 2,
+        "status": "ok",
+        "tsp_cycle_length": 2000000.484568298,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 6.0,
+        "alignment_shift": 40,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 14.892343954311261,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 8,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010988513602479811,
+          "lock_threshold": 0.010786011706903773,
+          "incorrect_threshold": 0.03770038050444713
+        },
+        "updates": {
+          "changed_to_zero": 2,
+          "changed_to_inf": 99
+        }
+      },
+      {
+        "iter": 3,
+        "status": "ok",
+        "tsp_cycle_length": 0.4750717674353873,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 9.0,
+        "alignment_shift": 18,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 12.688096283310237,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 6,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010923238726866236,
+          "lock_threshold": 0.010775199702287666,
+          "incorrect_threshold": 0.027899594114187985
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 19
+        }
+      },
+      {
+        "iter": 4,
+        "status": "ok",
+        "tsp_cycle_length": 4000000.5275113755,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 6.0,
+        "alignment_shift": 20,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 12.211229117293016,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 7,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.011304809641094517,
+          "lock_threshold": 0.010822942229480855,
+          "incorrect_threshold": 0.03599432013678239
+        },
+        "updates": {
+          "changed_to_zero": 3,
+          "changed_to_inf": 98
+        }
+      },
+      {
+        "iter": 5,
+        "status": "ok",
+        "tsp_cycle_length": 0.394594176386354,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 9.0,
+        "alignment_shift": 45,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 15.443982304490007,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 9,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010856371274626377,
+          "lock_threshold": 0.010775199702287666,
+          "incorrect_threshold": 0.02875519176901829
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 19
+        }
+      },
+      {
+        "iter": 6,
+        "status": "ok",
+        "tsp_cycle_length": 3000000.445471493,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 3.0,
+        "alignment_shift": 0,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 11.425143100632607,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 7,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010923238726866236,
+          "lock_threshold": 0.010787332321573287,
+          "incorrect_threshold": 0.03446456757071294
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 95
+        }
+      },
+      {
+        "iter": 7,
+        "status": "ok",
+        "tsp_cycle_length": 0.45537238643069583,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 9.0,
+        "alignment_shift": 24,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 12.716204203513442,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 6,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010856371274626377,
+          "lock_threshold": 0.010775199702287666,
+          "incorrect_threshold": 0.02469922340430109
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 19
+        }
+      },
+      {
+        "iter": 8,
+        "status": "ok",
+        "tsp_cycle_length": 0.41396335044336474,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 6.0,
+        "alignment_shift": 18,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 11.671286116359408,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 6,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010856371274626377,
+          "lock_threshold": 0.010775199702287666,
+          "incorrect_threshold": 0.02093385810395017
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 19
+        }
+      },
+      {
+        "iter": 9,
+        "status": "ok",
+        "tsp_cycle_length": 1000000.4611634889,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 6.0,
+        "alignment_shift": 9,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 10.687668511185695,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 6,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010923238726866236,
+          "lock_threshold": 0.010775199702287666,
+          "incorrect_threshold": 0.027689408284579296
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 18
+        }
+      },
+      {
+        "iter": 10,
+        "status": "ok",
+        "tsp_cycle_length": 3000000.4895900707,
+        "num_cycle_candidates": 220,
+        "alignment_mismatch": 6.0,
+        "alignment_shift": 0,
+        "alignment_reverse": false,
+        "seam_mode_used": "kbest_tsp_matrix_relaxed_slot",
+        "perimeter_cost": 12.140935000110854,
+        "num_incorrect": 10,
+        "num_strong_type_bad": 7,
+        "feedback_counts": {
+          "correct": 10,
+          "incorrect": 10,
+          "undecidable": 28
+        },
+        "thresholds": {
+          "correct_threshold": 0.010991413664230773,
+          "lock_threshold": 0.010787332321573287,
+          "incorrect_threshold": 0.032916633689192815
+        },
+        "updates": {
+          "changed_to_zero": 1,
+          "changed_to_inf": 18
+        }
+      }
+    ],
+    "low_confidence_local_refine": {
+      "enabled": false
+    }
+  }
+}

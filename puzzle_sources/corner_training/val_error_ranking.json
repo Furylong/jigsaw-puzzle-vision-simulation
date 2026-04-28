@@ -1,0 +1,2183 @@
+﻿{
+  "created_at": "2026-03-05T14:21:22",
+  "num_validation_images": 128,
+  "sorted_by": "max_error_px_desc",
+  "items": [
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_282.jpg",
+      "mean_error_px": 1.6770509831248424,
+      "max_error_px": 6.708203932499369,
+      "gt_indices": [
+        1048,
+        2424,
+        3743,
+        5101
+      ],
+      "pred_indices": [
+        1048,
+        2424,
+        3743,
+        5107
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_494.jpg",
+      "mean_error_px": 1.6770509831248424,
+      "max_error_px": 4.47213595499958,
+      "gt_indices": [
+        1033,
+        2387,
+        3720,
+        4694
+      ],
+      "pred_indices": [
+        1033,
+        2387,
+        3724,
+        4692
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_052.jpg",
+      "mean_error_px": 0.9013878188659973,
+      "max_error_px": 3.605551275463989,
+      "gt_indices": [
+        1043,
+        2421,
+        3761,
+        5118
+      ],
+      "pred_indices": [
+        1046,
+        2421,
+        3761,
+        5118
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_261.jpg",
+      "mean_error_px": 0.9013878188659973,
+      "max_error_px": 3.605551275463989,
+      "gt_indices": [
+        680,
+        2053,
+        3398,
+        4746
+      ],
+      "pred_indices": [
+        680,
+        2056,
+        3398,
+        4746
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_339.jpg",
+      "mean_error_px": 1.8139582038342184,
+      "max_error_px": 3.605551275463989,
+      "gt_indices": [
+        1083,
+        2435,
+        3777,
+        5135
+      ],
+      "pred_indices": [
+        1082,
+        2437,
+        3777,
+        5138
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_481.jpg",
+      "mean_error_px": 0.9013878188659973,
+      "max_error_px": 3.605551275463989,
+      "gt_indices": [
+        911,
+        2254,
+        3566,
+        4525
+      ],
+      "pred_indices": [
+        911,
+        2257,
+        3566,
+        4525
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_507.jpg",
+      "mean_error_px": 1.2549412094592711,
+      "max_error_px": 3.605551275463989,
+      "gt_indices": [
+        1157,
+        2524,
+        3851,
+        5201
+      ],
+      "pred_indices": [
+        1154,
+        2524,
+        3851,
+        5202
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_579.jpg",
+      "mean_error_px": 0.9013878188659973,
+      "max_error_px": 3.605551275463989,
+      "gt_indices": [
+        632,
+        1989,
+        3338,
+        4713
+      ],
+      "pred_indices": [
+        629,
+        1989,
+        3338,
+        4713
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_037.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        659,
+        2019,
+        3378,
+        4742
+      ],
+      "pred_indices": [
+        661,
+        2019,
+        3378,
+        4742
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_056.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        701,
+        2049,
+        2970,
+        4334
+      ],
+      "pred_indices": [
+        703,
+        2049,
+        2970,
+        4334
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_061.jpg",
+      "mean_error_px": 0.8090169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        994,
+        2371,
+        3725,
+        5089
+      ],
+      "pred_indices": [
+        996,
+        2370,
+        3725,
+        5089
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_078.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1077,
+        2428,
+        3754,
+        5133
+      ],
+      "pred_indices": [
+        1079,
+        2428,
+        3754,
+        5133
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_101.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        715,
+        2085,
+        3409,
+        4764
+      ],
+      "pred_indices": [
+        717,
+        2085,
+        3408,
+        4764
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_108.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1019,
+        2373,
+        3730,
+        5080
+      ],
+      "pred_indices": [
+        1021,
+        2373,
+        3729,
+        5080
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_125.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        294,
+        1667,
+        3008,
+        4354
+      ],
+      "pred_indices": [
+        294,
+        1665,
+        3009,
+        4354
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_133.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        301,
+        1661,
+        2995,
+        4364
+      ],
+      "pred_indices": [
+        303,
+        1661,
+        2995,
+        4364
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_141.jpg",
+      "mean_error_px": 1.4715873793431686,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        0,
+        1362,
+        2699,
+        4071
+      ],
+      "pred_indices": [
+        2,
+        1363,
+        2699,
+        4069
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_153.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        297,
+        1267,
+        2611,
+        3973
+      ],
+      "pred_indices": [
+        297,
+        1265,
+        2610,
+        3973
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_173.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        354,
+        1720,
+        3041,
+        4007
+      ],
+      "pred_indices": [
+        356,
+        1720,
+        3040,
+        4007
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_203.jpg",
+      "mean_error_px": 1.4715873793431686,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        694,
+        2066,
+        3393,
+        4743
+      ],
+      "pred_indices": [
+        696,
+        2068,
+        3392,
+        4743
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_205.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        638,
+        2010,
+        3327,
+        4675
+      ],
+      "pred_indices": [
+        638,
+        2012,
+        3327,
+        4675
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_253.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        299,
+        1665,
+        2998,
+        4347
+      ],
+      "pred_indices": [
+        299,
+        1663,
+        2998,
+        4347
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_260.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        726,
+        2101,
+        3427,
+        4793
+      ],
+      "pred_indices": [
+        726,
+        2101,
+        3425,
+        4793
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_352.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        271,
+        1647,
+        2995,
+        4362
+      ],
+      "pred_indices": [
+        271,
+        1645,
+        2995,
+        4362
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_400.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        261,
+        1629,
+        2990,
+        4351
+      ],
+      "pred_indices": [
+        261,
+        1631,
+        2990,
+        4351
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_407.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1031,
+        2395,
+        3722,
+        5098
+      ],
+      "pred_indices": [
+        1031,
+        2393,
+        3722,
+        5098
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_461.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1336,
+        2696,
+        4035,
+        5386
+      ],
+      "pred_indices": [
+        1334,
+        2697,
+        4035,
+        5386
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_464.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1174,
+        2553,
+        3905,
+        5265
+      ],
+      "pred_indices": [
+        1176,
+        2553,
+        3905,
+        5265
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_499.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        677,
+        2035,
+        3382,
+        4738
+      ],
+      "pred_indices": [
+        675,
+        2035,
+        3382,
+        4738
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_537.jpg",
+      "mean_error_px": 1.118033988749895,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        693,
+        2050,
+        3388,
+        4746
+      ],
+      "pred_indices": [
+        695,
+        2048,
+        3388,
+        4746
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_558.jpg",
+      "mean_error_px": 1.118033988749895,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1095,
+        2457,
+        3814,
+        5179
+      ],
+      "pred_indices": [
+        1095,
+        2455,
+        3814,
+        5181
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_605.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        657,
+        2028,
+        3364,
+        4726
+      ],
+      "pred_indices": [
+        657,
+        2028,
+        3364,
+        4728
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_627.jpg",
+      "mean_error_px": 0.9125703849682212,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        1012,
+        1980,
+        3301,
+        4649
+      ],
+      "pred_indices": [
+        1012,
+        1978,
+        3300,
+        4649
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_629.jpg",
+      "mean_error_px": 0.5590169943749475,
+      "max_error_px": 2.23606797749979,
+      "gt_indices": [
+        281,
+        1250,
+        2577,
+        3951
+      ],
+      "pred_indices": [
+        281,
+        1248,
+        2577,
+        3951
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_031.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        983,
+        2364,
+        3691,
+        5061
+      ],
+      "pred_indices": [
+        983,
+        2364,
+        3690,
+        5061
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_047.jpg",
+      "mean_error_px": 0.7071067811865476,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        682,
+        2056,
+        3408,
+        4785
+      ],
+      "pred_indices": [
+        682,
+        2056,
+        3407,
+        4786
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_129.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        917,
+        2268,
+        3609,
+        4962
+      ],
+      "pred_indices": [
+        917,
+        2269,
+        3609,
+        4962
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_132.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        691,
+        2050,
+        3393,
+        4746
+      ],
+      "pred_indices": [
+        691,
+        2050,
+        3393,
+        4747
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_148.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        709,
+        1675,
+        3027,
+        4389
+      ],
+      "pred_indices": [
+        709,
+        1676,
+        3027,
+        4389
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_165.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        712,
+        2067,
+        3406,
+        4373
+      ],
+      "pred_indices": [
+        712,
+        2067,
+        3406,
+        4374
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_185.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        276,
+        1627,
+        2950,
+        4310
+      ],
+      "pred_indices": [
+        276,
+        1627,
+        2949,
+        4310
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_231.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        652,
+        2009,
+        3335,
+        4707
+      ],
+      "pred_indices": [
+        652,
+        2009,
+        3334,
+        4707
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_279.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1081,
+        2447,
+        3783,
+        5156
+      ],
+      "pred_indices": [
+        1081,
+        2448,
+        3783,
+        5156
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_283.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1025,
+        2390,
+        3717,
+        5070
+      ],
+      "pred_indices": [
+        1025,
+        2390,
+        3716,
+        5070
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_285.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        644,
+        2028,
+        3374,
+        4728
+      ],
+      "pred_indices": [
+        644,
+        2028,
+        3374,
+        4729
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_307.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1045,
+        2012,
+        3364,
+        4708
+      ],
+      "pred_indices": [
+        1045,
+        2012,
+        3364,
+        4709
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_328.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1193,
+        2555,
+        3469,
+        4428
+      ],
+      "pred_indices": [
+        1193,
+        2555,
+        3469,
+        4429
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_354.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        683,
+        2037,
+        3374,
+        4750
+      ],
+      "pred_indices": [
+        683,
+        2037,
+        3373,
+        4750
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_369.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        919,
+        2272,
+        3593,
+        4953
+      ],
+      "pred_indices": [
+        919,
+        2271,
+        3593,
+        4953
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_372.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1148,
+        2507,
+        3841,
+        5200
+      ],
+      "pred_indices": [
+        1148,
+        2507,
+        3841,
+        5201
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_379.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        686,
+        2050,
+        3380,
+        4771
+      ],
+      "pred_indices": [
+        686,
+        2050,
+        3381,
+        4771
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_396.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        651,
+        2025,
+        3354,
+        4703
+      ],
+      "pred_indices": [
+        651,
+        2025,
+        3354,
+        4704
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_403.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        687,
+        2038,
+        3364,
+        4739
+      ],
+      "pred_indices": [
+        687,
+        2038,
+        3363,
+        4739
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_413.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1042,
+        2398,
+        3752,
+        5107
+      ],
+      "pred_indices": [
+        1042,
+        2398,
+        3751,
+        5107
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_415.jpg",
+      "mean_error_px": 0.7071067811865476,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1104,
+        2474,
+        3794,
+        5148
+      ],
+      "pred_indices": [
+        1104,
+        2474,
+        3793,
+        5149
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_447.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1009,
+        2380,
+        3722,
+        5076
+      ],
+      "pred_indices": [
+        1009,
+        2380,
+        3721,
+        5076
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_450.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        698,
+        2077,
+        3405,
+        4755
+      ],
+      "pred_indices": [
+        698,
+        2077,
+        3404,
+        4755
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_463.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1151,
+        2502,
+        3862,
+        5234
+      ],
+      "pred_indices": [
+        1151,
+        2503,
+        3862,
+        5234
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_480.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1051,
+        2017,
+        3353,
+        4732
+      ],
+      "pred_indices": [
+        1051,
+        2017,
+        3353,
+        4733
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_488.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        671,
+        2011,
+        2925,
+        3884
+      ],
+      "pred_indices": [
+        671,
+        2011,
+        2925,
+        3885
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_514.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        238,
+        1601,
+        2924,
+        4287
+      ],
+      "pred_indices": [
+        238,
+        1602,
+        2924,
+        4287
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_531.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        1142,
+        2516,
+        3867,
+        5229
+      ],
+      "pred_indices": [
+        1141,
+        2516,
+        3867,
+        5229
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_533.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        321,
+        1689,
+        3016,
+        4385
+      ],
+      "pred_indices": [
+        321,
+        1690,
+        3016,
+        4385
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_545.jpg",
+      "mean_error_px": 0.7071067811865476,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        919,
+        2288,
+        3644,
+        4985
+      ],
+      "pred_indices": [
+        919,
+        2289,
+        3643,
+        4985
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_598.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        719,
+        2094,
+        3437,
+        4791
+      ],
+      "pred_indices": [
+        719,
+        2094,
+        3437,
+        4792
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_601.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        657,
+        2024,
+        3358,
+        4715
+      ],
+      "pred_indices": [
+        657,
+        2025,
+        3358,
+        4715
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_623.jpg",
+      "mean_error_px": 0.3535533905932738,
+      "max_error_px": 1.4142135623730951,
+      "gt_indices": [
+        726,
+        2101,
+        3448,
+        4810
+      ],
+      "pred_indices": [
+        726,
+        2101,
+        3447,
+        4810
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_041.jpg",
+      "mean_error_px": 0.25,
+      "max_error_px": 1.0,
+      "gt_indices": [
+        644,
+        2012,
+        3351,
+        4700
+      ],
+      "pred_indices": [
+        643,
+        2012,
+        3351,
+        4700
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_381.jpg",
+      "mean_error_px": 0.25,
+      "max_error_px": 1.0,
+      "gt_indices": [
+        1102,
+        2494,
+        3838,
+        5211
+      ],
+      "pred_indices": [
+        1102,
+        2494,
+        3839,
+        5211
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_007.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        697,
+        2057,
+        3383,
+        4349
+      ],
+      "pred_indices": [
+        697,
+        2057,
+        3383,
+        4349
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_015.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        307,
+        1678,
+        3013,
+        3980
+      ],
+      "pred_indices": [
+        307,
+        1678,
+        3013,
+        3980
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_021.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1016,
+        2384,
+        3718,
+        5071
+      ],
+      "pred_indices": [
+        1016,
+        2384,
+        3718,
+        5071
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_029.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        363,
+        1712,
+        3051,
+        4417
+      ],
+      "pred_indices": [
+        363,
+        1712,
+        3051,
+        4417
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_030.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        700,
+        2057,
+        3373,
+        4726
+      ],
+      "pred_indices": [
+        700,
+        2057,
+        3373,
+        4726
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_062.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        706,
+        2086,
+        3420,
+        4785
+      ],
+      "pred_indices": [
+        706,
+        2086,
+        3420,
+        4785
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_065.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        918,
+        2280,
+        3627,
+        4989
+      ],
+      "pred_indices": [
+        918,
+        2280,
+        3627,
+        4989
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_072.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        310,
+        1678,
+        2600,
+        3946
+      ],
+      "pred_indices": [
+        310,
+        1678,
+        2600,
+        3946
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_084.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        664,
+        2014,
+        3344,
+        4715
+      ],
+      "pred_indices": [
+        664,
+        2014,
+        3344,
+        4715
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_087.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        336,
+        1687,
+        3036,
+        4398
+      ],
+      "pred_indices": [
+        336,
+        1687,
+        3036,
+        4398
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_092.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        689,
+        2041,
+        3384,
+        4740
+      ],
+      "pred_indices": [
+        689,
+        2041,
+        3384,
+        4740
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_097.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        918,
+        2277,
+        3602,
+        4963
+      ],
+      "pred_indices": [
+        918,
+        2277,
+        3602,
+        4963
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_099.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        635,
+        1995,
+        3325,
+        4679
+      ],
+      "pred_indices": [
+        635,
+        1995,
+        3325,
+        4679
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_116.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        999,
+        2357,
+        3704,
+        5076
+      ],
+      "pred_indices": [
+        999,
+        2357,
+        3704,
+        5076
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_117.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1120,
+        2492,
+        3813,
+        5178
+      ],
+      "pred_indices": [
+        1120,
+        2492,
+        3813,
+        5178
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_121.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        679,
+        2046,
+        3408,
+        4764
+      ],
+      "pred_indices": [
+        679,
+        2046,
+        3408,
+        4764
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_136.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        253,
+        1591,
+        2513,
+        3861
+      ],
+      "pred_indices": [
+        253,
+        1591,
+        2513,
+        3861
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_139.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1034,
+        2399,
+        3744,
+        5120
+      ],
+      "pred_indices": [
+        1034,
+        2399,
+        3744,
+        5120
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_160.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1336,
+        2303,
+        3627,
+        4986
+      ],
+      "pred_indices": [
+        1336,
+        2303,
+        3627,
+        4986
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_169.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1075,
+        2439,
+        3762,
+        4729
+      ],
+      "pred_indices": [
+        1075,
+        2439,
+        3762,
+        4729
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_172.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1145,
+        2508,
+        3825,
+        4794
+      ],
+      "pred_indices": [
+        1145,
+        2508,
+        3825,
+        4794
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_175.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        345,
+        1703,
+        3026,
+        3993
+      ],
+      "pred_indices": [
+        345,
+        1703,
+        3026,
+        3993
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_180.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1335,
+        2688,
+        4029,
+        5395
+      ],
+      "pred_indices": [
+        1335,
+        2688,
+        4029,
+        5395
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_181.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        694,
+        2038,
+        3381,
+        4739
+      ],
+      "pred_indices": [
+        694,
+        2038,
+        3381,
+        4739
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_194.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1113,
+        2464,
+        3799,
+        5167
+      ],
+      "pred_indices": [
+        1113,
+        2464,
+        3799,
+        5167
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_195.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        663,
+        2013,
+        3355,
+        4724
+      ],
+      "pred_indices": [
+        663,
+        2013,
+        3355,
+        4724
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_209.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        917,
+        2287,
+        3628,
+        4991
+      ],
+      "pred_indices": [
+        917,
+        2287,
+        3628,
+        4991
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_214.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        712,
+        2092,
+        3437,
+        4812
+      ],
+      "pred_indices": [
+        712,
+        2092,
+        3437,
+        4812
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_226.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        295,
+        1672,
+        3000,
+        4349
+      ],
+      "pred_indices": [
+        295,
+        1672,
+        3000,
+        4349
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_232.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        654,
+        2025,
+        2947,
+        4304
+      ],
+      "pred_indices": [
+        654,
+        2025,
+        2947,
+        4304
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_236.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1118,
+        2493,
+        3841,
+        5206
+      ],
+      "pred_indices": [
+        1118,
+        2493,
+        3841,
+        5206
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_237.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        231,
+        1579,
+        2906,
+        4273
+      ],
+      "pred_indices": [
+        231,
+        1579,
+        2906,
+        4273
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_238.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        673,
+        2036,
+        3366,
+        4728
+      ],
+      "pred_indices": [
+        673,
+        2036,
+        3366,
+        4728
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_290.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        682,
+        2051,
+        3409,
+        4762
+      ],
+      "pred_indices": [
+        682,
+        2051,
+        3409,
+        4762
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_303.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1026,
+        2389,
+        3716,
+        5078
+      ],
+      "pred_indices": [
+        1026,
+        2389,
+        3716,
+        5078
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_308.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        216,
+        1183,
+        2532,
+        3884
+      ],
+      "pred_indices": [
+        216,
+        1183,
+        2532,
+        3884
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_322.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        641,
+        2011,
+        3366,
+        4334
+      ],
+      "pred_indices": [
+        641,
+        2011,
+        3366,
+        4334
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_329.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        656,
+        2015,
+        3348,
+        4314
+      ],
+      "pred_indices": [
+        656,
+        2015,
+        3348,
+        4314
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_380.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1027,
+        2373,
+        3716,
+        5078
+      ],
+      "pred_indices": [
+        1027,
+        2373,
+        3716,
+        5078
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_384.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        262,
+        1621,
+        2933,
+        4288
+      ],
+      "pred_indices": [
+        262,
+        1621,
+        2933,
+        4288
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_394.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1140,
+        2492,
+        3822,
+        5194
+      ],
+      "pred_indices": [
+        1140,
+        2492,
+        3822,
+        5194
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_395.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1033,
+        2385,
+        3708,
+        5070
+      ],
+      "pred_indices": [
+        1033,
+        2385,
+        3708,
+        5070
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_420.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        650,
+        2021,
+        3348,
+        4699
+      ],
+      "pred_indices": [
+        650,
+        2021,
+        3348,
+        4699
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_422.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        313,
+        1660,
+        2997,
+        4360
+      ],
+      "pred_indices": [
+        313,
+        1660,
+        2997,
+        4360
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_427.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        694,
+        2050,
+        3379,
+        4729
+      ],
+      "pred_indices": [
+        694,
+        2050,
+        3379,
+        4729
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_449.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        919,
+        2275,
+        3609,
+        4971
+      ],
+      "pred_indices": [
+        919,
+        2275,
+        3609,
+        4971
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_458.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        678,
+        2064,
+        3413,
+        4768
+      ],
+      "pred_indices": [
+        678,
+        2064,
+        3413,
+        4768
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_462.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        728,
+        2095,
+        3445,
+        4829
+      ],
+      "pred_indices": [
+        728,
+        2095,
+        3445,
+        4829
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_475.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        667,
+        1634,
+        2942,
+        4303
+      ],
+      "pred_indices": [
+        667,
+        1634,
+        2942,
+        4303
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_490.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        650,
+        2022,
+        3373,
+        4340
+      ],
+      "pred_indices": [
+        650,
+        2022,
+        3373,
+        4340
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_508.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        342,
+        1711,
+        3045,
+        4404
+      ],
+      "pred_indices": [
+        342,
+        1711,
+        3045,
+        4404
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_510.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1184,
+        2534,
+        3853,
+        5204
+      ],
+      "pred_indices": [
+        1184,
+        2534,
+        3853,
+        5204
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_525.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        712,
+        2056,
+        3379,
+        4740
+      ],
+      "pred_indices": [
+        712,
+        2056,
+        3379,
+        4740
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_567.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1059,
+        2427,
+        3784,
+        5127
+      ],
+      "pred_indices": [
+        1059,
+        2427,
+        3784,
+        5127
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_572.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        300,
+        1673,
+        3030,
+        4388
+      ],
+      "pred_indices": [
+        300,
+        1673,
+        3030,
+        4388
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_576.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        310,
+        1667,
+        2986,
+        4353
+      ],
+      "pred_indices": [
+        310,
+        1667,
+        2986,
+        4353
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_585.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        249,
+        1607,
+        2947,
+        4311
+      ],
+      "pred_indices": [
+        249,
+        1607,
+        2947,
+        4311
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_638.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        1048,
+        2014,
+        3342,
+        4717
+      ],
+      "pred_indices": [
+        1048,
+        2014,
+        3342,
+        4717
+      ]
+    },
+    {
+      "image_path": "puzzle_sources/corner_training/puzzle_pieces_training_set/piece_639.jpg",
+      "mean_error_px": 0.0,
+      "max_error_px": 0.0,
+      "gt_indices": [
+        643,
+        1610,
+        2941,
+        4313
+      ],
+      "pred_indices": [
+        643,
+        1610,
+        2941,
+        4313
+      ]
+    }
+  ]
+}

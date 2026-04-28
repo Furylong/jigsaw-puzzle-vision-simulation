@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-03-07T14:00:42",
+  "grid_rows": 10,
+  "grid_cols": 16,
+  "runs": [
+    {
+      "algorithm": "paper",
+      "runtime_sec": 584.6832585000084,
+      "layout_path": "results/puzzle_cutting/global_assembly_results/paper/global_assembly_layout.json",
+      "score_path": "results/puzzle_cutting/global_assembly_results/paper/global_assembly_score.json",
+      "debug_path": "results/puzzle_cutting/global_assembly_results/paper/global_assembly_debug.json",
+      "preview_path": "results/puzzle_cutting/global_assembly_results/paper/global_assembly_preview.png",
+      "stitched_preview_path": "results/puzzle_cutting/global_assembly_results/paper/global_assembly_stitched_preview.png",
+      "total_score": 5.162750926691307,
+      "boundary_score": 0.845335855818835,
+      "interior_score": 4.3174150708724675
+    },
+    {
+      "algorithm": "proposed",
+      "runtime_sec": 0.09263410000130534,
+      "layout_path": "results/puzzle_cutting/global_assembly_results/proposed/global_assembly_layout.json",
+      "score_path": "results/puzzle_cutting/global_assembly_results/proposed/global_assembly_score.json",
+      "debug_path": "results/puzzle_cutting/global_assembly_results/proposed/global_assembly_debug.json",
+      "preview_path": "results/puzzle_cutting/global_assembly_results/proposed/global_assembly_preview.png",
+      "stitched_preview_path": "results/puzzle_cutting/global_assembly_results/proposed/global_assembly_stitched_preview.png",
+      "total_score": 5.162750926691307,
+      "boundary_score": 0.845335855818835,
+      "interior_score": 4.3174150708724675
+    },
+    {
+      "algorithm": "hybrid",
+      "runtime_sec": 562.4751069000049,
+      "layout_path": "results/puzzle_cutting/global_assembly_results/hybrid/global_assembly_layout.json",
+      "score_path": "results/puzzle_cutting/global_assembly_results/hybrid/global_assembly_score.json",
+      "debug_path": "results/puzzle_cutting/global_assembly_results/hybrid/global_assembly_debug.json",
+      "preview_path": "results/puzzle_cutting/global_assembly_results/hybrid/global_assembly_preview.png",
+      "stitched_preview_path": "results/puzzle_cutting/global_assembly_results/hybrid/global_assembly_stitched_preview.png",
+      "total_score": 5.162750926691307,
+      "boundary_score": 0.845335855818835,
+      "interior_score": 4.3174150708724675
+    }
+  ]
+}

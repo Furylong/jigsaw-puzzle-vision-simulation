@@ -1,0 +1,4977 @@
+{
+  "created_at": "2026-03-29T02:11:50",
+  "algorithm": "large_border",
+  "rows": 24,
+  "cols": 41,
+  "runtime_sec": 340.971313499962,
+  "grid": [
+    [
+      {
+        "piece_id": "0389_piece_389",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0883_piece_883",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0181_piece_181",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0840_piece_840",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0280_piece_280",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0636_piece_636",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0518_piece_518",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0794_piece_794",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0778_piece_778",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0481_piece_481",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0199_piece_199",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0652_piece_652",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0074_piece_074",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0939_piece_939",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0594_piece_594",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0673_piece_673",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0718_piece_718",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0608_piece_608",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0301_piece_301",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0733_piece_733",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0643_piece_643",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0775_piece_775",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0837_piece_837",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0201_piece_201",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0504_piece_504",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0557_piece_557",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0898_piece_898",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0458_piece_458",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0659_piece_659",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0858_piece_858",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0941_piece_941",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0419_piece_419",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0410_piece_410",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0954_piece_954",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0286_piece_286",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0043_piece_043",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0195_piece_195",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0934_piece_934",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0123_piece_123",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0329_piece_329",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0874_piece_874",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0365_piece_365",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0564_piece_564",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0282_piece_282",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0441_piece_441",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0349_piece_349",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0604_piece_604",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0115_piece_115",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0671_piece_671",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0803_piece_803",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0823_piece_823",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0696_piece_696",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0540_piece_540",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0796_piece_796",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0361_piece_361",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0173_piece_173",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0892_piece_892",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0959_piece_959",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0619_piece_619",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0451_piece_451",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0054_piece_054",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0654_piece_654",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0415_piece_415",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0251_piece_251",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0748_piece_748",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0855_piece_855",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0792_piece_792",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0082_piece_082",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0330_piece_330",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0480_piece_480",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0887_piece_887",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0127_piece_127",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0849_piece_849",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0759_piece_759",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0980_piece_980",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0738_piece_738",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0617_piece_617",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0396_piece_396",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0293_piece_293",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0728_piece_728",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0640_piece_640",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0622_piece_622",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0802_piece_802",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0310_piece_310",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": null,
+        "rotation": null,
+        "confidence": 0.0
+      },
+      {
+        "piece_id": "0025_piece_025",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ],
+    [
+      {
+        "piece_id": "0769_piece_769",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0805_piece_805",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0450_piece_450",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0018_piece_018",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0538_piece_538",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0366_piece_366",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0068_piece_068",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0317_piece_317",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0610_piece_610",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0067_piece_067",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0648_piece_648",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0789_piece_789",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0241_piece_241",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0225_piece_225",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0946_piece_946",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0717_piece_717",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0572_piece_572",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0592_piece_592",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0292_piece_292",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0491_piece_491",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0269_piece_269",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0473_piece_473",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0660_piece_660",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0066_piece_066",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0234_piece_234",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0060_piece_060",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0765_piece_765",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0243_piece_243",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0723_piece_723",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0370_piece_370",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0086_piece_086",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0982_piece_982",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0186_piece_186",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0960_piece_960",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0110_piece_110",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0218_piece_218",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0966_piece_966",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0296_piece_296",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0967_piece_967",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0091_piece_091",
+        "rotation": 3,
+        "confidence": 0.999
+      },
+      {
+        "piece_id": "0484_piece_484",
+        "rotation": 3,
+        "confidence": 0.999
+      }
+    ]
+  ]
+}

@@ -1,0 +1,4482 @@
+[
+  {
+    "piece_id": "piece_001",
+    "path": "puzzle_pieces_output3\\piece_001.jpg",
+    "score_global": 2.8968767358805123,
+    "score_final": 2.8968767358805123,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      94,
+      247,
+      398,
+      496
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_002",
+    "path": "puzzle_pieces_output3\\piece_002.jpg",
+    "score_global": 4.532527266610007,
+    "score_final": 4.532527266610007,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      120,
+      258,
+      394,
+      484
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_003",
+    "path": "puzzle_pieces_output3\\piece_003.jpg",
+    "score_global": 5.708212405152198,
+    "score_final": 5.708212405152198,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      110,
+      170,
+      310,
+      343
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_004",
+    "path": "puzzle_pieces_output3\\piece_004.jpg",
+    "score_global": 3.657306954171952,
+    "score_final": 3.657306954171952,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      114,
+      254,
+      389,
+      479
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_005",
+    "path": "puzzle_pieces_output3\\piece_005.jpg",
+    "score_global": 4.105691362494817,
+    "score_final": 4.105691362494817,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      9,
+      114,
+      252,
+      388
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_006",
+    "path": "puzzle_pieces_output3\\piece_006.jpg",
+    "score_global": 5.381982755002021,
+    "score_final": 5.381982755002021,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      26,
+      61,
+      164,
+      268
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_007",
+    "path": "puzzle_pieces_output3\\piece_007.jpg",
+    "score_global": 4.690585521996777,
+    "score_final": 4.690585521996777,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      11,
+      113,
+      252,
+      387
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_008",
+    "path": "puzzle_pieces_output3\\piece_008.jpg",
+    "score_global": 4.154691901275669,
+    "score_final": 4.154691901275669,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      73,
+      189,
+      226,
+      321
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_009",
+    "path": "puzzle_pieces_output3\\piece_009.jpg",
+    "score_global": 5.9237991528629195,
+    "score_final": 5.1624015830675924,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9346602265628691,
+      "tab_notch_dev_quantile": 0.6650337349526286,
+      "tab_notch_endpoint_guard_ratio": 0.14849060099270617,
+      "tab_notch_expand_ratio": 0.17318576057806978,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 35,
+      "local_refine_proj_w": 56,
+      "coarse_turn_w": 43,
+      "smooth_sigma": 5.194704931353037,
+      "proj_w": 54,
+      "ransac_distance_threshold": 3.999976681963751,
+      "ransac_min_inlier_ratio": 0.7897463718929096
+    },
+    "corner_idx": [
+      68,
+      173,
+      274,
+      398
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_010",
+    "path": "puzzle_pieces_output3\\piece_010.jpg",
+    "score_global": 5.023639413887414,
+    "score_final": 5.023639413887414,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      71,
+      170,
+      211,
+      311
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_011",
+    "path": "puzzle_pieces_output3\\piece_011.jpg",
+    "score_global": 5.412776783150555,
+    "score_final": 5.412776783150555,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      26,
+      62,
+      164,
+      261
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_012",
+    "path": "puzzle_pieces_output3\\piece_012.jpg",
+    "score_global": 4.6145114115559815,
+    "score_final": 4.6145114115559815,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      6,
+      104,
+      240,
+      377
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_013",
+    "path": "puzzle_pieces_output3\\piece_013.jpg",
+    "score_global": 5.64126135636364,
+    "score_final": 5.64126135636364,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      69,
+      171,
+      312,
+      343
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_014",
+    "path": "puzzle_pieces_output3\\piece_014.jpg",
+    "score_global": 5.125520084239227,
+    "score_final": 5.125520084239227,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      71,
+      108,
+      315,
+      347
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_015",
+    "path": "puzzle_pieces_output3\\piece_015.jpg",
+    "score_global": 4.872074458486393,
+    "score_final": 4.872074458486393,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      72,
+      108,
+      209,
+      308
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_016",
+    "path": "puzzle_pieces_output3\\piece_016.jpg",
+    "score_global": 4.795062526974454,
+    "score_final": 4.795062526974454,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      7,
+      106,
+      243,
+      380
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_017",
+    "path": "puzzle_pieces_output3\\piece_017.jpg",
+    "score_global": 6.10497013805783,
+    "score_final": 3.974829949995655,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6429404630791903,
+      "tab_notch_endpoint_guard_ratio": 0.22100973672387814,
+      "tab_notch_expand_ratio": 0.35744751128670615,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 29,
+      "local_refine_proj_w": 54,
+      "coarse_turn_w": 32,
+      "smooth_sigma": 4.851715831517302,
+      "proj_w": 56,
+      "ransac_distance_threshold": 4.58841433796701,
+      "ransac_min_inlier_ratio": 0.7438391957874887
+    },
+    "corner_idx": [
+      85,
+      225,
+      362,
+      499
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_018",
+    "path": "puzzle_pieces_output3\\piece_018.jpg",
+    "score_global": 5.051933778999324,
+    "score_final": 5.051933778999324,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      7,
+      97,
+      222,
+      254
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_019",
+    "path": "puzzle_pieces_output3\\piece_019.jpg",
+    "score_global": 4.657487738784298,
+    "score_final": 4.657487738784298,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      28,
+      154,
+      277,
+      368
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_020",
+    "path": "puzzle_pieces_output3\\piece_020.jpg",
+    "score_global": 5.465933459054009,
+    "score_final": 5.465933459054009,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      11,
+      99,
+      226,
+      349
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_021",
+    "path": "puzzle_pieces_output3\\piece_021.jpg",
+    "score_global": 4.843129518447588,
+    "score_final": 4.843129518447588,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      63,
+      154,
+      190,
+      282
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_022",
+    "path": "puzzle_pieces_output3\\piece_022.jpg",
+    "score_global": 5.506890882265154,
+    "score_final": 5.506890882265154,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      3,
+      95,
+      189,
+      220
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_023",
+    "path": "puzzle_pieces_output3\\piece_023.jpg",
+    "score_global": 6.410316571648132,
+    "score_final": 5.449369282390411,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9915135213636791,
+      "tab_notch_dev_quantile": 0.6712580000624566,
+      "tab_notch_endpoint_guard_ratio": 0.18187303386215115,
+      "tab_notch_expand_ratio": 0.3610044303100493,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 47,
+      "coarse_turn_w": 29,
+      "smooth_sigma": 5.101453637731769,
+      "proj_w": 66,
+      "ransac_distance_threshold": 3.3917827024621534,
+      "ransac_min_inlier_ratio": 0.7301572635814513
+    },
+    "corner_idx": [
+      93,
+      154,
+      276,
+      469
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_024",
+    "path": "puzzle_pieces_output3\\piece_024.jpg",
+    "score_global": 5.501937002928163,
+    "score_final": 5.501937002928163,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      69,
+      111,
+      208,
+      470
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_025",
+    "path": "puzzle_pieces_output3\\piece_025.jpg",
+    "score_global": 5.452363176579079,
+    "score_final": 5.452363176579079,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      149,
+      212,
+      268,
+      404
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_026",
+    "path": "puzzle_pieces_output3\\piece_026.jpg",
+    "score_global": 5.127370069791007,
+    "score_final": 5.127370069791007,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      30,
+      152,
+      217,
+      308
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_027",
+    "path": "puzzle_pieces_output3\\piece_027.jpg",
+    "score_global": 5.290900637251094,
+    "score_final": 5.290900637251094,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      26,
+      153,
+      248,
+      277
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_028",
+    "path": "puzzle_pieces_output3\\piece_028.jpg",
+    "score_global": 5.566726762130372,
+    "score_final": 5.566726762130372,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      6,
+      99,
+      132,
+      228
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_029",
+    "path": "puzzle_pieces_output3\\piece_029.jpg",
+    "score_global": 6.00091462992652,
+    "score_final": 5.170532069691173,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9652806005236955,
+      "tab_notch_dev_quantile": 0.7408218881500241,
+      "tab_notch_endpoint_guard_ratio": 0.1648178498651797,
+      "tab_notch_expand_ratio": 0.31604919155692146,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 32,
+      "local_refine_proj_w": 63,
+      "coarse_turn_w": 45,
+      "smooth_sigma": 4.500078138078201,
+      "proj_w": 75,
+      "ransac_distance_threshold": 3.1639737050577774,
+      "ransac_min_inlier_ratio": 0.7079574101762021
+    },
+    "corner_idx": [
+      100,
+      226,
+      350,
+      476
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_030",
+    "path": "puzzle_pieces_output3\\piece_030.jpg",
+    "score_global": 6.620605914240433,
+    "score_final": 5.322278948072067,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9428110160758814,
+      "tab_notch_dev_quantile": 0.5824054627403663,
+      "tab_notch_endpoint_guard_ratio": 0.15805303229091144,
+      "tab_notch_expand_ratio": 0.30254437202448636,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 40,
+      "local_refine_proj_w": 41,
+      "coarse_turn_w": 45,
+      "smooth_sigma": 3.578741348219885,
+      "proj_w": 81,
+      "ransac_distance_threshold": 4.5312530328554645,
+      "ransac_min_inlier_ratio": 0.7474103661728542
+    },
+    "corner_idx": [
+      39,
+      63,
+      188,
+      274
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_031",
+    "path": "puzzle_pieces_output3\\piece_031.jpg",
+    "score_global": 5.467054824790477,
+    "score_final": 5.467054824790477,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      95,
+      184,
+      280,
+      348
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_032",
+    "path": "puzzle_pieces_output3\\piece_032.jpg",
+    "score_global": 4.581924125373712,
+    "score_final": 4.581924125373712,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      14,
+      108,
+      234,
+      357
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_033",
+    "path": "puzzle_pieces_output3\\piece_033.jpg",
+    "score_global": 5.367610094008827,
+    "score_final": 5.367610094008827,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      84,
+      117,
+      222,
+      326
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_034",
+    "path": "puzzle_pieces_output3\\piece_034.jpg",
+    "score_global": 5.237848919484675,
+    "score_final": 5.237848919484675,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      65,
+      102,
+      191,
+      286
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_035",
+    "path": "puzzle_pieces_output3\\piece_035.jpg",
+    "score_global": 5.485216459213462,
+    "score_final": 5.485216459213462,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      24,
+      116,
+      150,
+      276
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_036",
+    "path": "puzzle_pieces_output3\\piece_036.jpg",
+    "score_global": 5.447851004362667,
+    "score_final": 5.447851004362667,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      31,
+      90,
+      219,
+      275
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_037",
+    "path": "puzzle_pieces_output3\\piece_037.jpg",
+    "score_global": 6.236715887872525,
+    "score_final": 5.186668133622921,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9859277034188673,
+      "tab_notch_dev_quantile": 0.6613507528882953,
+      "tab_notch_endpoint_guard_ratio": 0.16561326132358734,
+      "tab_notch_expand_ratio": 0.269812848954079,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 38,
+      "coarse_turn_w": 45,
+      "smooth_sigma": 5.596539549171404,
+      "proj_w": 82,
+      "ransac_distance_threshold": 3.3825723857007133,
+      "ransac_min_inlier_ratio": 0.7415229463363417
+    },
+    "corner_idx": [
+      0,
+      62,
+      188,
+      338
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_038",
+    "path": "puzzle_pieces_output3\\piece_038.jpg",
+    "score_global": 4.4520896770580105,
+    "score_final": 4.4520896770580105,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      30,
+      153,
+      189,
+      285
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_039",
+    "path": "puzzle_pieces_output3\\piece_039.jpg",
+    "score_global": 6.312194407640639,
+    "score_final": 4.995258930637198,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9418797053290155,
+      "tab_notch_dev_quantile": 0.6609955957673505,
+      "tab_notch_endpoint_guard_ratio": 0.18288468530244686,
+      "tab_notch_expand_ratio": 0.302455664469429,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 38,
+      "local_refine_proj_w": 62,
+      "coarse_turn_w": 31,
+      "smooth_sigma": 2.942312304849439,
+      "proj_w": 64,
+      "ransac_distance_threshold": 3.602404560345139,
+      "ransac_min_inlier_ratio": 0.7555718199380568
+    },
+    "corner_idx": [
+      106,
+      233,
+      357,
+      483
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_040",
+    "path": "puzzle_pieces_output3\\piece_040.jpg",
+    "score_global": 5.635628699778731,
+    "score_final": 5.635628699778731,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      35,
+      71,
+      109,
+      209
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_041",
+    "path": "puzzle_pieces_output3\\piece_041.jpg",
+    "score_global": 6.7303486765621,
+    "score_final": 5.232656472044477,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9934394578946099,
+      "tab_notch_dev_quantile": 0.648439681920138,
+      "tab_notch_endpoint_guard_ratio": 0.18223008189196752,
+      "tab_notch_expand_ratio": 0.3049023057283479,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 62,
+      "coarse_turn_w": 43,
+      "smooth_sigma": 3.581214856340506,
+      "proj_w": 50,
+      "ransac_distance_threshold": 3.171531682899579,
+      "ransac_min_inlier_ratio": 0.8
+    },
+    "corner_idx": [
+      65,
+      191,
+      316,
+      416
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_042",
+    "path": "puzzle_pieces_output3\\piece_042.jpg",
+    "score_global": 5.263026381771023,
+    "score_final": 5.263026381771023,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      62,
+      154,
+      218,
+      344
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_043",
+    "path": "puzzle_pieces_output3\\piece_043.jpg",
+    "score_global": 4.30184209472647,
+    "score_final": 4.30184209472647,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      24,
+      151,
+      274,
+      401
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_044",
+    "path": "puzzle_pieces_output3\\piece_044.jpg",
+    "score_global": 4.45602433590253,
+    "score_final": 4.45602433590253,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      30,
+      155,
+      280,
+      375
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_045",
+    "path": "puzzle_pieces_output3\\piece_045.jpg",
+    "score_global": 5.6560193621017145,
+    "score_final": 5.6560193621017145,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      28,
+      152,
+      214,
+      271
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_046",
+    "path": "puzzle_pieces_output3\\piece_046.jpg",
+    "score_global": 5.4535729097123,
+    "score_final": 5.4535729097123,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      100,
+      154,
+      221,
+      472
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_047",
+    "path": "puzzle_pieces_output3\\piece_047.jpg",
+    "score_global": 5.233687109707793,
+    "score_final": 5.233687109707793,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      123,
+      249,
+      373,
+      499
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_048",
+    "path": "puzzle_pieces_output3\\piece_048.jpg",
+    "score_global": 5.307220718652528,
+    "score_final": 5.307220718652528,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      64,
+      99,
+      225,
+      281
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_049",
+    "path": "puzzle_pieces_output3\\piece_049.jpg",
+    "score_global": 5.354199964949513,
+    "score_final": 5.354199964949513,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      85,
+      181,
+      224,
+      258
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_050",
+    "path": "puzzle_pieces_output3\\piece_050.jpg",
+    "score_global": 5.956955021987318,
+    "score_final": 4.694194591662246,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6309880617204393,
+      "tab_notch_endpoint_guard_ratio": 0.24007372580745906,
+      "tab_notch_expand_ratio": 0.2833423055388982,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 43,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 4.103217276908475,
+      "proj_w": 69,
+      "ransac_distance_threshold": 3.00614198890274,
+      "ransac_min_inlier_ratio": 0.7464301135905592
+    },
+    "corner_idx": [
+      62,
+      161,
+      249,
+      375
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_051",
+    "path": "puzzle_pieces_output3\\piece_051.jpg",
+    "score_global": 4.819450798615562,
+    "score_final": 4.819450798615562,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      22,
+      149,
+      272,
+      398
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_052",
+    "path": "puzzle_pieces_output3\\piece_052.jpg",
+    "score_global": 5.554664572329628,
+    "score_final": 5.554664572329628,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      63,
+      99,
+      221,
+      278
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_053",
+    "path": "puzzle_pieces_output3\\piece_053.jpg",
+    "score_global": 5.780772038573274,
+    "score_final": 5.780772038573274,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      98,
+      152,
+      214,
+      311
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_054",
+    "path": "puzzle_pieces_output3\\piece_054.jpg",
+    "score_global": 5.130460295317988,
+    "score_final": 5.130460295317988,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      22,
+      147,
+      180,
+      270
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_055",
+    "path": "puzzle_pieces_output3\\piece_055.jpg",
+    "score_global": 5.201173522270847,
+    "score_final": 5.201173522270847,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      69,
+      103,
+      229,
+      352
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_056",
+    "path": "puzzle_pieces_output3\\piece_056.jpg",
+    "score_global": 3.9483830096271078,
+    "score_final": 3.9483830096271078,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      69,
+      172,
+      207,
+      293
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_057",
+    "path": "puzzle_pieces_output3\\piece_057.jpg",
+    "score_global": 6.198257273720905,
+    "score_final": 4.799217372769797,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9429910472988258,
+      "tab_notch_dev_quantile": 0.6539012123596522,
+      "tab_notch_endpoint_guard_ratio": 0.2637971054547045,
+      "tab_notch_expand_ratio": 0.3249157424410011,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 28,
+      "local_refine_proj_w": 58,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 4.017992383805902,
+      "proj_w": 66,
+      "ransac_distance_threshold": 3.2059949791776705,
+      "ransac_min_inlier_ratio": 0.6597595313624218
+    },
+    "corner_idx": [
+      94,
+      221,
+      346,
+      382
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_058",
+    "path": "puzzle_pieces_output3\\piece_058.jpg",
+    "score_global": 4.612540160106931,
+    "score_final": 4.612540160106931,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      152,
+      212,
+      311,
+      471
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_059",
+    "path": "puzzle_pieces_output3\\piece_059.jpg",
+    "score_global": 4.997349629135508,
+    "score_final": 4.997349629135508,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      18,
+      144,
+      266,
+      358
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_060",
+    "path": "puzzle_pieces_output3\\piece_060.jpg",
+    "score_global": 4.955483873869967,
+    "score_final": 4.955483873869967,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      147,
+      185,
+      274,
+      400
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_061",
+    "path": "puzzle_pieces_output3\\piece_061.jpg",
+    "score_global": 5.785051717258005,
+    "score_final": 5.785051717258005,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      15,
+      102,
+      231,
+      354
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_062",
+    "path": "puzzle_pieces_output3\\piece_062.jpg",
+    "score_global": 6.2651980615813345,
+    "score_final": 5.027380742308816,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9418917320255941,
+      "tab_notch_dev_quantile": 0.6414549960883605,
+      "tab_notch_endpoint_guard_ratio": 0.17335788801804797,
+      "tab_notch_expand_ratio": 0.21570371676703548,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 28,
+      "local_refine_proj_w": 47,
+      "coarse_turn_w": 30,
+      "smooth_sigma": 4.973715522416404,
+      "proj_w": 49,
+      "ransac_distance_threshold": 3.8072424976810897,
+      "ransac_min_inlier_ratio": 0.6943746369146131
+    },
+    "corner_idx": [
+      95,
+      221,
+      402,
+      439
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_063",
+    "path": "puzzle_pieces_output3\\piece_063.jpg",
+    "score_global": 5.3860450309253345,
+    "score_final": 5.3860450309253345,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      61,
+      98,
+      225,
+      279
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_064",
+    "path": "puzzle_pieces_output3\\piece_064.jpg",
+    "score_global": 6.717548819305282,
+    "score_final": 5.741590840325359,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9864377724368849,
+      "tab_notch_dev_quantile": 0.6605021702915598,
+      "tab_notch_endpoint_guard_ratio": 0.2004840318573917,
+      "tab_notch_expand_ratio": 0.2110746667881095,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 39,
+      "local_refine_proj_w": 61,
+      "coarse_turn_w": 34,
+      "smooth_sigma": 4.329591794583845,
+      "proj_w": 68,
+      "ransac_distance_threshold": 4.200309614958732,
+      "ransac_min_inlier_ratio": 0.6927205073785038
+    },
+    "corner_idx": [
+      63,
+      100,
+      227,
+      414
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_065",
+    "path": "puzzle_pieces_output3\\piece_065.jpg",
+    "score_global": 5.575801831230528,
+    "score_final": 5.575801831230528,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      85,
+      185,
+      224,
+      322
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_066",
+    "path": "puzzle_pieces_output3\\piece_066.jpg",
+    "score_global": 5.492704207418484,
+    "score_final": 5.492704207418484,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      28,
+      58,
+      156,
+      247
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_067",
+    "path": "puzzle_pieces_output3\\piece_067.jpg",
+    "score_global": 6.0133865124281005,
+    "score_final": 4.887721920719933,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.7607673203542862,
+      "tab_notch_endpoint_guard_ratio": 0.19802875683037938,
+      "tab_notch_expand_ratio": 0.24443823769619477,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 29,
+      "local_refine_proj_w": 40,
+      "coarse_turn_w": 29,
+      "smooth_sigma": 4.638906604968931,
+      "proj_w": 77,
+      "ransac_distance_threshold": 3.9745020935460853,
+      "ransac_min_inlier_ratio": 0.7881774873603262
+    },
+    "corner_idx": [
+      25,
+      151,
+      276,
+      403
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_068",
+    "path": "puzzle_pieces_output3\\piece_068.jpg",
+    "score_global": 6.924401894117445,
+    "score_final": 5.932405737919807,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9237209126458884,
+      "tab_notch_dev_quantile": 0.6924914871962667,
+      "tab_notch_endpoint_guard_ratio": 0.2271264922990845,
+      "tab_notch_expand_ratio": 0.31255284514842063,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 31,
+      "local_refine_proj_w": 42,
+      "coarse_turn_w": 32,
+      "smooth_sigma": 3.911653936491378,
+      "proj_w": 60,
+      "ransac_distance_threshold": 4.095959662796844,
+      "ransac_min_inlier_ratio": 0.5561193651771635
+    },
+    "corner_idx": [
+      59,
+      94,
+      277,
+      397
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_069",
+    "path": "puzzle_pieces_output3\\piece_069.jpg",
+    "score_global": 5.832385333874129,
+    "score_final": 5.832385333874129,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      152,
+      188,
+      218,
+      315
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_070",
+    "path": "puzzle_pieces_output3\\piece_070.jpg",
+    "score_global": 4.56121192819553,
+    "score_final": 4.56121192819553,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      33,
+      152,
+      187,
+      281
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_071",
+    "path": "puzzle_pieces_output3\\piece_071.jpg",
+    "score_global": 4.989791878190962,
+    "score_final": 4.989791878190962,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      7,
+      100,
+      226,
+      261
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_072",
+    "path": "puzzle_pieces_output3\\piece_072.jpg",
+    "score_global": 4.388551323765184,
+    "score_final": 4.388551323765184,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      31,
+      64,
+      169,
+      256
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_073",
+    "path": "puzzle_pieces_output3\\piece_073.jpg",
+    "score_global": 5.814135916662728,
+    "score_final": 5.814135916662728,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      96,
+      151,
+      218,
+      309
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_074",
+    "path": "puzzle_pieces_output3\\piece_074.jpg",
+    "score_global": 5.400868070211997,
+    "score_final": 5.400868070211997,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      98,
+      129,
+      222,
+      348
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_075",
+    "path": "puzzle_pieces_output3\\piece_075.jpg",
+    "score_global": 5.680900820108073,
+    "score_final": 5.680900820108073,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      99,
+      221,
+      277,
+      407
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_076",
+    "path": "puzzle_pieces_output3\\piece_076.jpg",
+    "score_global": 5.9027271628504066,
+    "score_final": 4.812206943489094,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.643286766310776,
+      "tab_notch_endpoint_guard_ratio": 0.2387146201962413,
+      "tab_notch_expand_ratio": 0.40418036485207764,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 47,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 3.6271318930947456,
+      "proj_w": 63,
+      "ransac_distance_threshold": 2.8002071641619524,
+      "ransac_min_inlier_ratio": 0.7403762162307239
+    },
+    "corner_idx": [
+      0,
+      159,
+      185,
+      337
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_077",
+    "path": "puzzle_pieces_output3\\piece_077.jpg",
+    "score_global": 5.050101941430416,
+    "score_final": 5.050101941430416,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      62,
+      97,
+      221,
+      310
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_078",
+    "path": "puzzle_pieces_output3\\piece_078.jpg",
+    "score_global": 5.849821024668024,
+    "score_final": 5.849821024668024,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      64,
+      156,
+      222,
+      277
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_079",
+    "path": "puzzle_pieces_output3\\piece_079.jpg",
+    "score_global": 5.2591555695662855,
+    "score_final": 5.2591555695662855,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      60,
+      157,
+      220,
+      343
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_080",
+    "path": "puzzle_pieces_output3\\piece_080.jpg",
+    "score_global": 4.357012368042398,
+    "score_final": 4.357012368042398,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      24,
+      150,
+      273,
+      399
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_081",
+    "path": "puzzle_pieces_output3\\piece_081.jpg",
+    "score_global": 6.229808894728274,
+    "score_final": 5.402732025661234,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9530307584641786,
+      "tab_notch_dev_quantile": 0.6111209094610509,
+      "tab_notch_endpoint_guard_ratio": 0.17129471148590678,
+      "tab_notch_expand_ratio": 0.33757016288060454,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 28,
+      "local_refine_proj_w": 58,
+      "coarse_turn_w": 30,
+      "smooth_sigma": 4.219853711637993,
+      "proj_w": 82,
+      "ransac_distance_threshold": 3.968802681540424,
+      "ransac_min_inlier_ratio": 0.783559026847518
+    },
+    "corner_idx": [
+      105,
+      223,
+      361,
+      499
+    ],
+    "run_total": 5
+  },
+  {
+    "piece_id": "piece_082",
+    "path": "puzzle_pieces_output3\\piece_082.jpg",
+    "score_global": 4.827642624918591,
+    "score_final": 4.827642624918591,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      6,
+      94,
+      220,
+      344
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_083",
+    "path": "puzzle_pieces_output3\\piece_083.jpg",
+    "score_global": 5.181397627968922,
+    "score_final": 5.181397627968922,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      89,
+      216,
+      310,
+      347
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_084",
+    "path": "puzzle_pieces_output3\\piece_084.jpg",
+    "score_global": 5.07060237276339,
+    "score_final": 5.07060237276339,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      89,
+      215,
+      308,
+      400
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_085",
+    "path": "puzzle_pieces_output3\\piece_085.jpg",
+    "score_global": 4.925874435705641,
+    "score_final": 4.925874435705641,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      15,
+      102,
+      230,
+      353
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_086",
+    "path": "puzzle_pieces_output3\\piece_086.jpg",
+    "score_global": 5.295907324926629,
+    "score_final": 5.295907324926629,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      31,
+      63,
+      159,
+      222
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_087",
+    "path": "puzzle_pieces_output3\\piece_087.jpg",
+    "score_global": 5.531268028546163,
+    "score_final": 5.531268028546163,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      99,
+      155,
+      219,
+      399
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_088",
+    "path": "puzzle_pieces_output3\\piece_088.jpg",
+    "score_global": 5.978731665611209,
+    "score_final": 4.08571976325858,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6186182112537807,
+      "tab_notch_endpoint_guard_ratio": 0.16583087295560897,
+      "tab_notch_expand_ratio": 0.307973953277216,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 40,
+      "local_refine_proj_w": 56,
+      "coarse_turn_w": 30,
+      "smooth_sigma": 4.8099128675289355,
+      "proj_w": 70,
+      "ransac_distance_threshold": 4.034225427913103,
+      "ransac_min_inlier_ratio": 0.62181558503276
+    },
+    "corner_idx": [
+      109,
+      248,
+      334,
+      473
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_089",
+    "path": "puzzle_pieces_output3\\piece_089.jpg",
+    "score_global": 5.030789446604354,
+    "score_final": 5.030789446604354,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      65,
+      153,
+      190,
+      219
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_090",
+    "path": "puzzle_pieces_output3\\piece_090.jpg",
+    "score_global": 6.160049487490176,
+    "score_final": 5.098514406931255,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9911295520107384,
+      "tab_notch_dev_quantile": 0.5761056558879294,
+      "tab_notch_endpoint_guard_ratio": 0.2299980506715988,
+      "tab_notch_expand_ratio": 0.3251903601981813,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 39,
+      "local_refine_proj_w": 64,
+      "coarse_turn_w": 42,
+      "smooth_sigma": 5.388721858035714,
+      "proj_w": 71,
+      "ransac_distance_threshold": 3.6746057596895323,
+      "ransac_min_inlier_ratio": 0.7766925758911267
+    },
+    "corner_idx": [
+      94,
+      220,
+      345,
+      471
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_091",
+    "path": "puzzle_pieces_output3\\piece_091.jpg",
+    "score_global": 4.9565839388457755,
+    "score_final": 4.9565839388457755,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      94,
+      190,
+      282,
+      314
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_092",
+    "path": "puzzle_pieces_output3\\piece_092.jpg",
+    "score_global": 4.332619560982395,
+    "score_final": 4.332619560982395,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      23,
+      150,
+      274,
+      399
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_093",
+    "path": "puzzle_pieces_output3\\piece_093.jpg",
+    "score_global": 5.205253448050049,
+    "score_final": 5.205253448050049,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      13,
+      102,
+      229,
+      321
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_094",
+    "path": "puzzle_pieces_output3\\piece_094.jpg",
+    "score_global": 5.303631839083707,
+    "score_final": 5.303631839083707,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      12,
+      103,
+      139,
+      228
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_095",
+    "path": "puzzle_pieces_output3\\piece_095.jpg",
+    "score_global": 5.426277395263374,
+    "score_final": 5.426277395263374,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      5,
+      99,
+      225,
+      349
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_096",
+    "path": "puzzle_pieces_output3\\piece_096.jpg",
+    "score_global": 5.18800159537493,
+    "score_final": 5.18800159537493,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      65,
+      156,
+      191,
+      282
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_097",
+    "path": "puzzle_pieces_output3\\piece_097.jpg",
+    "score_global": 5.51313398880231,
+    "score_final": 5.51313398880231,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      116,
+      121,
+      223,
+      360
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_098",
+    "path": "puzzle_pieces_output3\\piece_098.jpg",
+    "score_global": 5.108173970993573,
+    "score_final": 5.108173970993573,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      21,
+      53,
+      148,
+      272
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_099",
+    "path": "puzzle_pieces_output3\\piece_099.jpg",
+    "score_global": 5.9449216343512195,
+    "score_final": 4.630906834581066,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.694886764130351,
+      "tab_notch_endpoint_guard_ratio": 0.18229959788381064,
+      "tab_notch_expand_ratio": 0.1741003502538107,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 41,
+      "local_refine_proj_w": 40,
+      "coarse_turn_w": 29,
+      "smooth_sigma": 3.5944332179561598,
+      "proj_w": 71,
+      "ransac_distance_threshold": 3.759503134149092,
+      "ransac_min_inlier_ratio": 0.6260131157144065
+    },
+    "corner_idx": [
+      100,
+      221,
+      314,
+      468
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_100",
+    "path": "puzzle_pieces_output3\\piece_100.jpg",
+    "score_global": 4.315379398221041,
+    "score_final": 4.315379398221041,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      20,
+      145,
+      270,
+      397
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_101",
+    "path": "puzzle_pieces_output3\\piece_101.jpg",
+    "score_global": 4.551388690782807,
+    "score_final": 4.551388690782807,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      95,
+      221,
+      343,
+      471
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_102",
+    "path": "puzzle_pieces_output3\\piece_102.jpg",
+    "score_global": 5.692300547101673,
+    "score_final": 5.692300547101673,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      58,
+      127,
+      218,
+      342
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_103",
+    "path": "puzzle_pieces_output3\\piece_103.jpg",
+    "score_global": 4.7897797855812,
+    "score_final": 4.7897797855812,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      60,
+      151,
+      187,
+      282
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_104",
+    "path": "puzzle_pieces_output3\\piece_104.jpg",
+    "score_global": 6.054567140839235,
+    "score_final": 3.9947267863698013,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9606617128992069,
+      "tab_notch_dev_quantile": 0.7287360586783743,
+      "tab_notch_endpoint_guard_ratio": 0.15841250648718422,
+      "tab_notch_expand_ratio": 0.33866940451801625,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 32,
+      "local_refine_proj_w": 53,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 4.122342720719023,
+      "proj_w": 54,
+      "ransac_distance_threshold": 3.768830254729072,
+      "ransac_min_inlier_ratio": 0.6288614351909501
+    },
+    "corner_idx": [
+      5,
+      110,
+      250,
+      336
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_105",
+    "path": "puzzle_pieces_output3\\piece_105.jpg",
+    "score_global": 4.923615514034008,
+    "score_final": 4.923615514034008,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      8,
+      101,
+      228,
+      351
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_106",
+    "path": "puzzle_pieces_output3\\piece_106.jpg",
+    "score_global": 5.283695868662081,
+    "score_final": 5.283695868662081,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      7,
+      99,
+      187,
+      253
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_107",
+    "path": "puzzle_pieces_output3\\piece_107.jpg",
+    "score_global": 5.9788912166262556,
+    "score_final": 5.265875829062072,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9299099819797855,
+      "tab_notch_dev_quantile": 0.7084150787808582,
+      "tab_notch_endpoint_guard_ratio": 0.198712221565915,
+      "tab_notch_expand_ratio": 0.34851376218128544,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 55,
+      "coarse_turn_w": 32,
+      "smooth_sigma": 4.661859380435833,
+      "proj_w": 56,
+      "ransac_distance_threshold": 3.3926406800235562,
+      "ransac_min_inlier_ratio": 0.8
+    },
+    "corner_idx": [
+      20,
+      145,
+      269,
+      396
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_108",
+    "path": "puzzle_pieces_output3\\piece_108.jpg",
+    "score_global": 6.2506720988806395,
+    "score_final": 5.204370196456221,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6695014612179824,
+      "tab_notch_endpoint_guard_ratio": 0.2313701418497176,
+      "tab_notch_expand_ratio": 0.3158733625397906,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 40,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 4.78046922171965,
+      "proj_w": 64,
+      "ransac_distance_threshold": 3.1734443625766264,
+      "ransac_min_inlier_ratio": 0.6458340817805537
+    },
+    "corner_idx": [
+      89,
+      190,
+      314,
+      494
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_109",
+    "path": "puzzle_pieces_output3\\piece_109.jpg",
+    "score_global": 6.426252626472952,
+    "score_final": 4.956949462653784,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9963157957206218,
+      "tab_notch_dev_quantile": 0.7430713821375572,
+      "tab_notch_endpoint_guard_ratio": 0.20109227005977973,
+      "tab_notch_expand_ratio": 0.23858027551917854,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 30,
+      "local_refine_proj_w": 37,
+      "coarse_turn_w": 29,
+      "smooth_sigma": 5.0524649788574845,
+      "proj_w": 64,
+      "ransac_distance_threshold": 3.5049605587348003,
+      "ransac_min_inlier_ratio": 0.5179475048454255
+    },
+    "corner_idx": [
+      30,
+      147,
+      278,
+      406
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_110",
+    "path": "puzzle_pieces_output3\\piece_110.jpg",
+    "score_global": 6.4135267024200076,
+    "score_final": 6.021367556512545,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.933636640130719,
+      "tab_notch_dev_quantile": 0.7437876158379575,
+      "tab_notch_endpoint_guard_ratio": 0.1408218937082397,
+      "tab_notch_expand_ratio": 0.2658111998794944,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 40,
+      "local_refine_proj_w": 66,
+      "coarse_turn_w": 40,
+      "smooth_sigma": 5.184722188443108,
+      "proj_w": 74,
+      "ransac_distance_threshold": 3.277400811006005,
+      "ransac_min_inlier_ratio": 0.7172118859216525
+    },
+    "corner_idx": [
+      90,
+      158,
+      290,
+      414
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_111",
+    "path": "puzzle_pieces_output3\\piece_111.jpg",
+    "score_global": 5.011162590247073,
+    "score_final": 5.011162590247073,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      95,
+      222,
+      276,
+      407
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_112",
+    "path": "puzzle_pieces_output3\\piece_112.jpg",
+    "score_global": 4.92751542519193,
+    "score_final": 4.92751542519193,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      96,
+      185,
+      218,
+      311
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_113",
+    "path": "puzzle_pieces_output3\\piece_113.jpg",
+    "score_global": 3.831085523381398,
+    "score_final": 3.831085523381398,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      85,
+      189,
+      221,
+      499
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_114",
+    "path": "puzzle_pieces_output3\\piece_114.jpg",
+    "score_global": 6.491223236913727,
+    "score_final": 5.015145952525703,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6511395883435137,
+      "tab_notch_endpoint_guard_ratio": 0.1963052622273265,
+      "tab_notch_expand_ratio": 0.2995320008793956,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 27,
+      "local_refine_proj_w": 44,
+      "coarse_turn_w": 31,
+      "smooth_sigma": 4.912863817578367,
+      "proj_w": 84,
+      "ransac_distance_threshold": 3.66793651546596,
+      "ransac_min_inlier_ratio": 0.8
+    },
+    "corner_idx": [
+      59,
+      151,
+      184,
+      218
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_115",
+    "path": "puzzle_pieces_output3\\piece_115.jpg",
+    "score_global": 4.914617164565017,
+    "score_final": 4.914617164565017,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      28,
+      153,
+      277,
+      369
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_116",
+    "path": "puzzle_pieces_output3\\piece_116.jpg",
+    "score_global": 5.103088643591016,
+    "score_final": 5.103088643591016,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      94,
+      221,
+      277,
+      405
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_117",
+    "path": "puzzle_pieces_output3\\piece_117.jpg",
+    "score_global": 5.403848443691746,
+    "score_final": 5.403848443691746,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      91,
+      225,
+      279,
+      348
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_118",
+    "path": "puzzle_pieces_output3\\piece_118.jpg",
+    "score_global": 4.877638417961391,
+    "score_final": 4.877638417961391,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      64,
+      158,
+      191,
+      283
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_119",
+    "path": "puzzle_pieces_output3\\piece_119.jpg",
+    "score_global": 4.856435192300742,
+    "score_final": 4.856435192300742,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      7,
+      97,
+      225,
+      261
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_120",
+    "path": "puzzle_pieces_output3\\piece_120.jpg",
+    "score_global": 4.15096820916166,
+    "score_final": 4.15096820916166,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      34,
+      73,
+      174,
+      259
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_121",
+    "path": "puzzle_pieces_output3\\piece_121.jpg",
+    "score_global": 4.9773555947362205,
+    "score_final": 4.9773555947362205,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      74,
+      109,
+      234,
+      357
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_122",
+    "path": "puzzle_pieces_output3\\piece_122.jpg",
+    "score_global": 5.097479359037335,
+    "score_final": 5.097479359037335,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      16,
+      104,
+      231,
+      353
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_123",
+    "path": "puzzle_pieces_output3\\piece_123.jpg",
+    "score_global": 4.652204317424747,
+    "score_final": 4.652204317424747,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      25,
+      58,
+      153,
+      275
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_124",
+    "path": "puzzle_pieces_output3\\piece_124.jpg",
+    "score_global": 5.087289558148139,
+    "score_final": 5.087289558148139,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      28,
+      154,
+      250,
+      309
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_125",
+    "path": "puzzle_pieces_output3\\piece_125.jpg",
+    "score_global": 4.539053816389076,
+    "score_final": 4.539053816389076,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      8,
+      103,
+      231,
+      355
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_126",
+    "path": "puzzle_pieces_output3\\piece_126.jpg",
+    "score_global": 5.276999510846842,
+    "score_final": 5.276999510846842,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      92,
+      218,
+      274,
+      402
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_127",
+    "path": "puzzle_pieces_output3\\piece_127.jpg",
+    "score_global": 5.227097341325358,
+    "score_final": 5.227097341325358,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      61,
+      156,
+      276,
+      348
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_128",
+    "path": "puzzle_pieces_output3\\piece_128.jpg",
+    "score_global": 5.776788539004173,
+    "score_final": 5.776788539004173,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      94,
+      162,
+      218,
+      343
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_129",
+    "path": "puzzle_pieces_output3\\piece_129.jpg",
+    "score_global": 6.172160592438832,
+    "score_final": 4.1656229395897615,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6448906420481831,
+      "tab_notch_endpoint_guard_ratio": 0.2362981739553203,
+      "tab_notch_expand_ratio": 0.26811301925949443,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 29,
+      "local_refine_proj_w": 41,
+      "coarse_turn_w": 29,
+      "smooth_sigma": 4.354831677219648,
+      "proj_w": 76,
+      "ransac_distance_threshold": 3.1586643682277646,
+      "ransac_min_inlier_ratio": 0.5786265284709537
+    },
+    "corner_idx": [
+      85,
+      225,
+      361,
+      499
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_130",
+    "path": "puzzle_pieces_output3\\piece_130.jpg",
+    "score_global": 6.0184237054158665,
+    "score_final": 4.222685052704366,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9685756657484328,
+      "tab_notch_dev_quantile": 0.6232663730698667,
+      "tab_notch_endpoint_guard_ratio": 0.18757397518017543,
+      "tab_notch_expand_ratio": 0.3959303170111365,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 38,
+      "local_refine_proj_w": 67,
+      "coarse_turn_w": 33,
+      "smooth_sigma": 4.469815249455671,
+      "proj_w": 49,
+      "ransac_distance_threshold": 4.114719896131359,
+      "ransac_min_inlier_ratio": 0.7984214729381122
+    },
+    "corner_idx": [
+      123,
+      251,
+      373,
+      498
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_131",
+    "path": "puzzle_pieces_output3\\piece_131.jpg",
+    "score_global": 5.169088947195764,
+    "score_final": 5.169088947195764,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      27,
+      153,
+      185,
+      278
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_132",
+    "path": "puzzle_pieces_output3\\piece_132.jpg",
+    "score_global": 5.746164565286684,
+    "score_final": 5.746164565286684,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      95,
+      225,
+      280,
+      405
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_133",
+    "path": "puzzle_pieces_output3\\piece_133.jpg",
+    "score_global": 6.465475366995345,
+    "score_final": 5.403126932316232,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6873656882746925,
+      "tab_notch_endpoint_guard_ratio": 0.20900380535470545,
+      "tab_notch_expand_ratio": 0.3112033989435594,
+      "tab_notch_max_runs_per_seg": 2,
+      "local_refine_w": 41,
+      "local_refine_proj_w": 66,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 3.674505794258341,
+      "proj_w": 82,
+      "ransac_distance_threshold": 3.526963782696391,
+      "ransac_min_inlier_ratio": 0.7078713756991182
+    },
+    "corner_idx": [
+      90,
+      190,
+      289,
+      441
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_134",
+    "path": "puzzle_pieces_output3\\piece_134.jpg",
+    "score_global": 5.996908015597629,
+    "score_final": 5.122856979290405,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.6531479101491748,
+      "tab_notch_endpoint_guard_ratio": 0.16672760693389235,
+      "tab_notch_expand_ratio": 0.188049869887282,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 26,
+      "local_refine_proj_w": 40,
+      "coarse_turn_w": 33,
+      "smooth_sigma": 4.807814037638037,
+      "proj_w": 82,
+      "ransac_distance_threshold": 2.937273297877941,
+      "ransac_min_inlier_ratio": 0.7633046151612728
+    },
+    "corner_idx": [
+      61,
+      97,
+      188,
+      281
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_135",
+    "path": "puzzle_pieces_output3\\piece_135.jpg",
+    "score_global": 4.704960656896091,
+    "score_final": 4.704960656896091,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      16,
+      109,
+      235,
+      357
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_136",
+    "path": "puzzle_pieces_output3\\piece_136.jpg",
+    "score_global": 6.351696451143738,
+    "score_final": 4.387271673410289,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9952705572566826,
+      "tab_notch_dev_quantile": 0.6721614363250886,
+      "tab_notch_endpoint_guard_ratio": 0.19057902735210344,
+      "tab_notch_expand_ratio": 0.35297896415007424,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 36,
+      "local_refine_proj_w": 46,
+      "coarse_turn_w": 31,
+      "smooth_sigma": 4.379415456142841,
+      "proj_w": 72,
+      "ransac_distance_threshold": 4.418673449787762,
+      "ransac_min_inlier_ratio": 0.5617096999287685
+    },
+    "corner_idx": [
+      112,
+      252,
+      338,
+      478
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_137",
+    "path": "puzzle_pieces_output3\\piece_137.jpg",
+    "score_global": 6.570367502350243,
+    "score_final": 3.964438163904476,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9929296270958992,
+      "tab_notch_dev_quantile": 0.6409150649011087,
+      "tab_notch_endpoint_guard_ratio": 0.20473016350029388,
+      "tab_notch_expand_ratio": 0.34601056763511545,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 29,
+      "local_refine_proj_w": 62,
+      "coarse_turn_w": 45,
+      "smooth_sigma": 2.440006098267617,
+      "proj_w": 68,
+      "ransac_distance_threshold": 3.9013035557409252,
+      "ransac_min_inlier_ratio": 0.6035741529720122
+    },
+    "corner_idx": [
+      60,
+      188,
+      310,
+      437
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_138",
+    "path": "puzzle_pieces_output3\\piece_138.jpg",
+    "score_global": 5.434555512335517,
+    "score_final": 5.434555512335517,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      63,
+      96,
+      221,
+      313
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_139",
+    "path": "puzzle_pieces_output3\\piece_139.jpg",
+    "score_global": 4.6471242878035275,
+    "score_final": 4.6471242878035275,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      105,
+      230,
+      354,
+      481
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_140",
+    "path": "puzzle_pieces_output3\\piece_140.jpg",
+    "score_global": 5.889112558171113,
+    "score_final": 4.569763974481154,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9940950671186652,
+      "tab_notch_dev_quantile": 0.6911121440345731,
+      "tab_notch_endpoint_guard_ratio": 0.17987830228103263,
+      "tab_notch_expand_ratio": 0.3392885784602851,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 40,
+      "local_refine_proj_w": 45,
+      "coarse_turn_w": 44,
+      "smooth_sigma": 4.15047345042408,
+      "proj_w": 55,
+      "ransac_distance_threshold": 3.4973529633036144,
+      "ransac_min_inlier_ratio": 0.6558093424609494
+    },
+    "corner_idx": [
+      32,
+      160,
+      280,
+      405
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_141",
+    "path": "puzzle_pieces_output3\\piece_141.jpg",
+    "score_global": 6.728555534065605,
+    "score_final": 4.985237229135644,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.7083625189498993,
+      "tab_notch_endpoint_guard_ratio": 0.26290212491909687,
+      "tab_notch_expand_ratio": 0.3262667441859153,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 30,
+      "local_refine_proj_w": 47,
+      "coarse_turn_w": 29,
+      "smooth_sigma": 6.0661171780034575,
+      "proj_w": 74,
+      "ransac_distance_threshold": 3.646652041963338,
+      "ransac_min_inlier_ratio": 0.6051393770208655
+    },
+    "corner_idx": [
+      61,
+      152,
+      187,
+      218
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_142",
+    "path": "puzzle_pieces_output3\\piece_142.jpg",
+    "score_global": 5.030631815720888,
+    "score_final": 5.030631815720888,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      10,
+      99,
+      225,
+      320
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_143",
+    "path": "puzzle_pieces_output3\\piece_143.jpg",
+    "score_global": 4.994401003007895,
+    "score_final": 4.994401003007895,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      8,
+      103,
+      227,
+      351
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_144",
+    "path": "puzzle_pieces_output3\\piece_144.jpg",
+    "score_global": 6.587897169047367,
+    "score_final": 5.455110386794321,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9854828550948906,
+      "tab_notch_dev_quantile": 0.6083778176582543,
+      "tab_notch_endpoint_guard_ratio": 0.2684319117353784,
+      "tab_notch_expand_ratio": 0.32780401127638387,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 42,
+      "local_refine_proj_w": 48,
+      "coarse_turn_w": 45,
+      "smooth_sigma": 5.063819318284826,
+      "proj_w": 79,
+      "ransac_distance_threshold": 3.3562702774999793,
+      "ransac_min_inlier_ratio": 0.6899731840501089
+    },
+    "corner_idx": [
+      0,
+      87,
+      188,
+      311
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_145",
+    "path": "puzzle_pieces_output3\\piece_145.jpg",
+    "score_global": 4.182275758623808,
+    "score_final": 4.182275758623808,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      94,
+      193,
+      232,
+      345
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_146",
+    "path": "puzzle_pieces_output3\\piece_146.jpg",
+    "score_global": 3.639650370937168,
+    "score_final": 3.639650370937168,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      134,
+      225,
+      359,
+      499
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_147",
+    "path": "puzzle_pieces_output3\\piece_147.jpg",
+    "score_global": 5.785117606383189,
+    "score_final": 5.785117606383189,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      7,
+      108,
+      230,
+      291
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_148",
+    "path": "puzzle_pieces_output3\\piece_148.jpg",
+    "score_global": 4.523056042639412,
+    "score_final": 4.523056042639412,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      64,
+      155,
+      253,
+      332
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_149",
+    "path": "puzzle_pieces_output3\\piece_149.jpg",
+    "score_global": 4.633232802210529,
+    "score_final": 4.633232802210529,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      33,
+      123,
+      161,
+      260
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_150",
+    "path": "puzzle_pieces_output3\\piece_150.jpg",
+    "score_global": 4.161972083417981,
+    "score_final": 4.161972083417981,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      68,
+      158,
+      262,
+      395
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_151",
+    "path": "puzzle_pieces_output3\\piece_151.jpg",
+    "score_global": 4.455855163138029,
+    "score_final": 4.455855163138029,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      71,
+      161,
+      260,
+      330
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_152",
+    "path": "puzzle_pieces_output3\\piece_152.jpg",
+    "score_global": 2.978588771981287,
+    "score_final": 2.978588771981287,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      38,
+      77,
+      175,
+      269
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_153",
+    "path": "puzzle_pieces_output3\\piece_153.jpg",
+    "score_global": 3.826728849276226,
+    "score_final": 3.826728849276226,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      27,
+      117,
+      252,
+      391
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_154",
+    "path": "puzzle_pieces_output3\\piece_154.jpg",
+    "score_global": 5.530544333905085,
+    "score_final": 5.530544333905085,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      151,
+      252,
+      290,
+      391
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_155",
+    "path": "puzzle_pieces_output3\\piece_155.jpg",
+    "score_global": 4.4021874845750455,
+    "score_final": 4.4021874845750455,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      20,
+      110,
+      244,
+      382
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_156",
+    "path": "puzzle_pieces_output3\\piece_156.jpg",
+    "score_global": 4.149923756232059,
+    "score_final": 4.149923756232059,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      67,
+      158,
+      191,
+      292
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_157",
+    "path": "puzzle_pieces_output3\\piece_157.jpg",
+    "score_global": 5.976445367060352,
+    "score_final": 4.742566509350705,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 1.0,
+      "tab_notch_dev_quantile": 0.685833056791157,
+      "tab_notch_endpoint_guard_ratio": 0.19910532416964172,
+      "tab_notch_expand_ratio": 0.28521753985561743,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 30,
+      "local_refine_proj_w": 67,
+      "coarse_turn_w": 35,
+      "smooth_sigma": 2.9563672569561525,
+      "proj_w": 49,
+      "ransac_distance_threshold": 3.1816888885593047,
+      "ransac_min_inlier_ratio": 0.7203008510519906
+    },
+    "corner_idx": [
+      68,
+      103,
+      193,
+      230
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_158",
+    "path": "puzzle_pieces_output3\\piece_158.jpg",
+    "score_global": 4.2813571906460615,
+    "score_final": 4.2813571906460615,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      69,
+      159,
+      196,
+      295
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_159",
+    "path": "puzzle_pieces_output3\\piece_159.jpg",
+    "score_global": 5.5793868168218745,
+    "score_final": 5.5793868168218745,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      32,
+      67,
+      200,
+      263
+    ],
+    "run_total": 4
+  },
+  {
+    "piece_id": "piece_160",
+    "path": "puzzle_pieces_output3\\piece_160.jpg",
+    "score_global": 3.747861031028718,
+    "score_final": 3.747861031028718,
+    "params_final": {
+      "enable_tab_notch_flatten": true,
+      "tab_notch_strength": 0.9860906945040685,
+      "tab_notch_dev_quantile": 0.658992804030022,
+      "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+      "tab_notch_expand_ratio": 0.3103214382936021,
+      "tab_notch_max_runs_per_seg": 1,
+      "local_refine_w": 34,
+      "local_refine_proj_w": 51,
+      "coarse_turn_w": 37,
+      "smooth_sigma": 4.457197448125843,
+      "proj_w": 67,
+      "ransac_distance_threshold": 3.6174155144560505,
+      "ransac_min_inlier_ratio": 0.7193140447937424
+    },
+    "corner_idx": [
+      72,
+      162,
+      259,
+      396
+    ],
+    "run_total": 4
+  }
+]

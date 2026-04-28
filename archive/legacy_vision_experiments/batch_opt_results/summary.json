@@ -1,0 +1,37 @@
+{
+  "input_dir": "puzzle_pieces_output3",
+  "n_pieces": 160,
+  "global_trials": 220,
+  "local_trials_bad_piece": 90,
+  "sample_size_for_global": 24,
+  "global_best_score_on_sample": 4.879814813034891,
+  "global_best_params": {
+    "enable_tab_notch_flatten": true,
+    "tab_notch_strength": 0.9860906945040685,
+    "tab_notch_dev_quantile": 0.658992804030022,
+    "tab_notch_endpoint_guard_ratio": 0.19646934200825183,
+    "tab_notch_expand_ratio": 0.3103214382936021,
+    "tab_notch_max_runs_per_seg": 1,
+    "local_refine_w": 34,
+    "local_refine_proj_w": 51,
+    "coarse_turn_w": 37,
+    "smooth_sigma": 4.457197448125843,
+    "proj_w": 67,
+    "ransac_distance_threshold": 3.6174155144560505,
+    "ransac_min_inlier_ratio": 0.7193140447937424
+  },
+  "score_stats_final": {
+    "mean": 4.969089622377791,
+    "median": 5.05101786021487,
+    "p90": 5.636191965437222,
+    "max": 6.021367556512545,
+    "min": 2.8968767358805123
+  },
+  "n_local_refined": 35,
+  "elapsed_sec": 1329.7698848247528,
+  "outputs": {
+    "overlay_dir": "batch_opt_results\\corner_overlays",
+    "edge_json_dir": "batch_opt_results\\edge_json",
+    "per_piece_json": "batch_opt_results\\per_piece_results.json"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-03-06T14:04:25",
+  "input": {
+    "edge_json_dir": "results/puzzle_cutting/piece_edges_json",
+    "topk_json_path": "results/puzzle_cutting/edge_match_scores_json/edge_match_scores_topk.json",
+    "layout_json_path": "results/puzzle_cutting/global_assembly_results/paper/global_assembly_layout.json"
+  },
+  "output": {
+    "edge_table_csv": "results/puzzle_cutting/edge_quality_audit/edge_table_sorted_by_conf.csv",
+    "suspicious_pieces_json": "results/puzzle_cutting/edge_quality_audit/suspicious_pieces.json",
+    "confidence_bucket_stats_json": "results/puzzle_cutting/edge_quality_audit/edge_confidence_bucket_stats.json",
+    "layout_seam_conflict_json": "results/puzzle_cutting/edge_quality_audit/layout_seam_conflict_ranking.json"
+  },
+  "quick_stats": {
+    "num_pieces": 160,
+    "num_edges": 640,
+    "num_suspicious_pieces": 0,
+    "num_layout_seams": 294,
+    "num_incompatible_type_seams": 12
+  }
+}

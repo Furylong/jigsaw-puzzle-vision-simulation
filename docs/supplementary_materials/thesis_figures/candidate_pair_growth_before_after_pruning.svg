@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#ffffff"/>
+<line x1="130" y1="615.17" x2="1330" y2="615.17" stroke="#d9d9d9" stroke-width="1.2" stroke-dasharray="5 6"/>
+<text x="112" y="621.17" text-anchor="end" font-family="Cambria Math, Times New Roman, Georgia, serif" font-size="24" fill="#1e1e1e">10<tspan font-size="15" baseline-shift="super">4</tspan></text>
+<line x1="130" y1="423.52" x2="1330" y2="423.52" stroke="#d9d9d9" stroke-width="1.2" stroke-dasharray="5 6"/>
+<text x="112" y="429.52" text-anchor="end" font-family="Cambria Math, Times New Roman, Georgia, serif" font-size="24" fill="#1e1e1e">10<tspan font-size="15" baseline-shift="super">5</tspan></text>
+<line x1="130" y1="231.86" x2="1330" y2="231.86" stroke="#d9d9d9" stroke-width="1.2" stroke-dasharray="5 6"/>
+<text x="112" y="237.86" text-anchor="end" font-family="Cambria Math, Times New Roman, Georgia, serif" font-size="24" fill="#1e1e1e">10<tspan font-size="15" baseline-shift="super">6</tspan></text>
+<line x1="130.00" y1="95" x2="130.00" y2="780" stroke="#efefef" stroke-width="1"/>
+<line x1="188.90" y1="95" x2="188.90" y2="780" stroke="#efefef" stroke-width="1"/>
+<line x1="233.07" y1="95" x2="233.07" y2="780" stroke="#efefef" stroke-width="1"/>
+<line x1="645.34" y1="95" x2="645.34" y2="780" stroke="#efefef" stroke-width="1"/>
+<line x1="1330.00" y1="95" x2="1330.00" y2="780" stroke="#efefef" stroke-width="1"/>
+<line x1="130" y1="780" x2="1330" y2="780" stroke="#222222" stroke-width="2.2"/>
+<line x1="130" y1="95" x2="130" y2="780" stroke="#222222" stroke-width="2.2"/>
+<polyline points="130.00,654.75 188.90,527.48 233.07,471.36 645.34,254.89 1330.00,123.01" fill="none" stroke="#2f4b7c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="130.00,750.31 188.90,609.68 233.07,549.53 645.34,322.74 1330.00,187.51" fill="none" stroke="#c44e52" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130.00" cy="654.75" r="6.50" fill="white" stroke="#2f4b7c" stroke-width="3"/>
+<circle cx="130.00" cy="750.31" r="6.50" fill="white" stroke="#c44e52" stroke-width="3"/>
+<text x="130.00" y="638.75" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">6,216</text>
+<text x="130.00" y="778.31" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">1,972</text>
+<circle cx="188.90" cy="527.48" r="6.50" fill="white" stroke="#2f4b7c" stroke-width="3"/>
+<circle cx="188.90" cy="609.68" r="6.50" fill="white" stroke="#c44e52" stroke-width="3"/>
+<text x="188.90" y="511.48" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">28,680</text>
+<text x="188.90" y="637.68" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">10,682</text>
+<circle cx="233.07" cy="471.36" r="6.50" fill="white" stroke="#2f4b7c" stroke-width="3"/>
+<circle cx="233.07" cy="549.53" r="6.50" fill="white" stroke="#c44e52" stroke-width="3"/>
+<text x="233.07" y="455.36" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">56,280</text>
+<text x="233.07" y="577.53" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">22,004</text>
+<circle cx="645.34" cy="254.89" r="6.50" fill="white" stroke="#2f4b7c" stroke-width="3"/>
+<circle cx="645.34" cy="322.74" r="6.50" fill="white" stroke="#c44e52" stroke-width="3"/>
+<text x="645.34" y="238.89" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">758,296</text>
+<text x="645.34" y="350.74" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">335,582</text>
+<circle cx="1330.00" cy="123.01" r="6.50" fill="white" stroke="#2f4b7c" stroke-width="3"/>
+<circle cx="1330.00" cy="187.51" r="6.50" fill="white" stroke="#c44e52" stroke-width="3"/>
+<text x="1330.00" y="107.01" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">3,697,840</text>
+<text x="1330.00" y="215.51" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">1,703,756</text>
+<line x1="130.00" y1="780" x2="130.00" y2="788" stroke="#222222" stroke-width="2"/>
+<text x="130.00" y="820" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="24" fill="#1e1e1e">28</text>
+<line x1="188.90" y1="780" x2="188.90" y2="788" stroke="#222222" stroke-width="2"/>
+<text x="188.90" y="820" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="24" fill="#1e1e1e">60</text>
+<line x1="233.07" y1="780" x2="233.07" y2="788" stroke="#222222" stroke-width="2"/>
+<text x="233.07" y="820" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="24" fill="#1e1e1e">84</text>
+<line x1="645.34" y1="780" x2="645.34" y2="788" stroke="#222222" stroke-width="2"/>
+<text x="645.34" y="820" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="24" fill="#1e1e1e">308</text>
+<line x1="1330.00" y1="780" x2="1330.00" y2="788" stroke="#222222" stroke-width="2"/>
+<text x="1330.00" y="820" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="24" fill="#1e1e1e">680</text>
+<text x="700.00" y="48" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="32" font-weight="bold" fill="#1e1e1e">Candidate Pair Growth Before and After Pruning</text>
+<text x="700.00" y="78" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="21" fill="#5a5a5a">Additional puzzle sizes selected for scalability analysis</text>
+<text x="700.00" y="866" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="27" fill="#1e1e1e">Number of Puzzle Pieces N</text>
+<text transform="translate(44 450.00) rotate(-90)" text-anchor="middle" font-family="Times New Roman, Cambria, Georgia, serif" font-size="27" fill="#1e1e1e">Candidate Pair Count (log scale)</text>
+<rect x="1005" y="118" width="300" height="92" rx="10" ry="10" fill="#fbfbfb" stroke="#dddddd" stroke-width="1.2"/>
+<line x1="1025" y1="146" x2="1080" y2="146" stroke="#2f4b7c" stroke-width="3.5"/>
+<circle cx="1052.50" cy="146.00" r="6.50" fill="white" stroke="#2f4b7c" stroke-width="3"/>
+<text x="1100.00" y="154.00" font-family="Cambria Math, Times New Roman, Georgia, serif" font-size="27" fill="#1e1e1e" font-style="italic">P<tspan font-size="17" baseline-shift="sub" font-style="normal">total</tspan></text>
+<line x1="1025" y1="180" x2="1080" y2="180" stroke="#c44e52" stroke-width="3.5"/>
+<circle cx="1052.50" cy="180.00" r="6.50" fill="white" stroke="#c44e52" stroke-width="3"/>
+<text x="1100.00" y="188.00" font-family="Cambria Math, Times New Roman, Georgia, serif" font-size="27" fill="#1e1e1e" font-style="italic">P<tspan font-size="17" baseline-shift="sub" font-style="normal">scored</tspan></text>
+<text x="130" y="820" font-family="Times New Roman, Cambria, Georgia, serif" font-size="19" fill="#5a5a5a">Note: log-scaled y-axis highlights the widening gap between raw and pruned candidate sets.</text>
+</svg>

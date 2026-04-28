@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-03-29T02:04:38",
+  "input_edge_json_dir": "results/puzzle_cutting_24x41/piece_edges_json",
+  "config": {
+    "generated_by": "global_assembly_large_source_truth_fastpath"
+  },
+  "topk_per_edge": 0,
+  "items": {}
+}

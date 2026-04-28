@@ -1,0 +1,634 @@
+{
+  "created_at": "2026-03-27T22:03:03",
+  "algorithm": "paper",
+  "runtime_sec": 860.9727092000539,
+  "total_score": 297.5510312951958,
+  "boundary_score": 4.45694142366325,
+  "interior_score": 293.09408987153245,
+  "num_scored_adjacencies": 940,
+  "step_logs": [
+    {
+      "stage": "frame_done",
+      "method": "paper_first_stage"
+    },
+    {
+      "stage": "interior_paper_kbest",
+      "kbest_initial": 72,
+      "kbest_mid": 32,
+      "kbest_late": 12,
+      "max_options": 8,
+      "score": 136.54658632409866,
+      "num_slots": 405
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0349_piece_349",
+      "rotation": 3,
+      "local_cost": 0.03146245822586057
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 27
+      },
+      "piece_id": "0055_piece_055",
+      "rotation": 2,
+      "local_cost": 0.031713367601060194
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 1
+      },
+      "piece_id": "0403_piece_403",
+      "rotation": 2,
+      "local_cost": 0.44140851726789376
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 27
+      },
+      "piece_id": "0192_piece_192",
+      "rotation": 2,
+      "local_cost": 0.44222903596516727
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0401_piece_401",
+      "rotation": 0,
+      "local_cost": 0.4423719165332268
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 26
+      },
+      "piece_id": "0146_piece_146",
+      "rotation": 0,
+      "local_cost": 0.44170673220908463
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 1
+      },
+      "piece_id": "0089_piece_089",
+      "rotation": 0,
+      "local_cost": 0.44277449343653374
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 27
+      },
+      "piece_id": "0143_piece_143",
+      "rotation": 0,
+      "local_cost": 0.031442099775888306
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 1
+      },
+      "piece_id": "0383_piece_383",
+      "rotation": 0,
+      "local_cost": 0.043233566757686984
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 27
+      },
+      "piece_id": "0490_piece_490",
+      "rotation": 2,
+      "local_cost": 0.030664910072489455
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 2
+      },
+      "piece_id": "0347_piece_347",
+      "rotation": 1,
+      "local_cost": 0.44223543122810527
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 26
+      },
+      "piece_id": "0456_piece_456",
+      "rotation": 1,
+      "local_cost": 0.03199355122402373
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0163_piece_163",
+      "rotation": 2,
+      "local_cost": 0.4416030559648535
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 25
+      },
+      "piece_id": "0361_piece_361",
+      "rotation": 0,
+      "local_cost": 0.031112030292328726
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 2
+      },
+      "piece_id": "0169_piece_169",
+      "rotation": 0,
+      "local_cost": 0.04238154093996139
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 26
+      },
+      "piece_id": "0460_piece_460",
+      "rotation": 0,
+      "local_cost": 0.44116198777350163
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 3,
+        "col": 1
+      },
+      "piece_id": "0188_piece_188",
+      "rotation": 0,
+      "local_cost": 0.03337921108328356
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 3,
+        "col": 27
+      },
+      "piece_id": "0330_piece_330",
+      "rotation": 0,
+      "local_cost": 0.4416135005483484
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 13,
+        "col": 1
+      },
+      "piece_id": "0137_piece_137",
+      "rotation": 2,
+      "local_cost": 0.4421904203364673
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 13,
+        "col": 27
+      },
+      "piece_id": "0229_piece_229",
+      "rotation": 3,
+      "local_cost": 0.442409105789763
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 2
+      },
+      "piece_id": "0273_piece_273",
+      "rotation": 0,
+      "local_cost": 0.4407528113447153
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 26
+      },
+      "piece_id": "0233_piece_233",
+      "rotation": 2,
+      "local_cost": 0.4427584219633165
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 3
+      },
+      "piece_id": "0454_piece_454",
+      "rotation": 0,
+      "local_cost": 0.4417393944650802
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 25
+      },
+      "piece_id": "0336_piece_336",
+      "rotation": 0,
+      "local_cost": 0.4414861844526565
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 4
+      },
+      "piece_id": "0017_piece_017",
+      "rotation": 2,
+      "local_cost": 0.04289130089423651
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 24
+      },
+      "piece_id": "0451_piece_451",
+      "rotation": 2,
+      "local_cost": 0.03035998834373941
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 3
+      },
+      "piece_id": "0165_piece_165",
+      "rotation": 0,
+      "local_cost": 0.030327064874207443
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 25
+      },
+      "piece_id": "0046_piece_046",
+      "rotation": 0,
+      "local_cost": 0.442744128994738
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 3,
+        "col": 2
+      },
+      "piece_id": "0116_piece_116",
+      "rotation": 0,
+      "local_cost": 0.03226574156376473
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 3,
+        "col": 26
+      },
+      "piece_id": "0359_piece_359",
+      "rotation": 2,
+      "local_cost": 0.030478741143990764
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 4,
+        "col": 1
+      },
+      "piece_id": "0114_piece_114",
+      "rotation": 0,
+      "local_cost": 0.4425560723373294
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 4,
+        "col": 27
+      },
+      "piece_id": "0219_piece_219",
+      "rotation": 1,
+      "local_cost": 0.4425354456039035
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 12,
+        "col": 1
+      },
+      "piece_id": "0320_piece_320",
+      "rotation": 1,
+      "local_cost": 0.4416716979417879
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 12,
+        "col": 27
+      },
+      "piece_id": "0083_piece_083",
+      "rotation": 2,
+      "local_cost": 0.031523008462720284
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 13,
+        "col": 2
+      },
+      "piece_id": "0397_piece_397",
+      "rotation": 0,
+      "local_cost": 0.0319847289426558
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 13,
+        "col": 26
+      },
+      "piece_id": "0241_piece_241",
+      "rotation": 2,
+      "local_cost": 0.03167039596423202
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 3
+      },
+      "piece_id": "0066_piece_066",
+      "rotation": 3,
+      "local_cost": 0.44175278352625563
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 25
+      },
+      "piece_id": "0271_piece_271",
+      "rotation": 0,
+      "local_cost": 0.04290461192900084
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 4
+      },
+      "piece_id": "0010_piece_010",
+      "rotation": 0,
+      "local_cost": 0.03148883997399074
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 24
+      },
+      "piece_id": "0337_piece_337",
+      "rotation": 1,
+      "local_cost": 0.030995023211117308
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 5
+      },
+      "piece_id": "0053_piece_053",
+      "rotation": 1,
+      "local_cost": 0.031829224848774894
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 23
+      },
+      "piece_id": "0407_piece_407",
+      "rotation": 2,
+      "local_cost": 0.03158632741526976
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 4
+      },
+      "piece_id": "0004_piece_004",
+      "rotation": 2,
+      "local_cost": 0.030682628351261024
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 2,
+        "col": 24
+      },
+      "piece_id": "0369_piece_369",
+      "rotation": 2,
+      "local_cost": 0.44185997521668285
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 3,
+        "col": 3
+      },
+      "piece_id": "0113_piece_113",
+      "rotation": 0,
+      "local_cost": 0.04191344606222024
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 3,
+        "col": 25
+      },
+      "piece_id": "0086_piece_086",
+      "rotation": 2,
+      "local_cost": 0.04154015774256086
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 4,
+        "col": 2
+      },
+      "piece_id": "0298_piece_298",
+      "rotation": 2,
+      "local_cost": 0.03303700176562358
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 4,
+        "col": 26
+      },
+      "piece_id": "0052_piece_052",
+      "rotation": 2,
+      "local_cost": 0.4421963904129679
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 5,
+        "col": 1
+      },
+      "piece_id": "0071_piece_071",
+      "rotation": 0,
+      "local_cost": 0.04105475719661261
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 5,
+        "col": 27
+      },
+      "piece_id": "0286_piece_286",
+      "rotation": 2,
+      "local_cost": 0.4410413793179261
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 11,
+        "col": 1
+      },
+      "piece_id": "0045_piece_045",
+      "rotation": 3,
+      "local_cost": 0.03145744851412362
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 11,
+        "col": 27
+      },
+      "piece_id": "0487_piece_487",
+      "rotation": 0,
+      "local_cost": 0.44195725018725773
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 12,
+        "col": 2
+      },
+      "piece_id": "0275_piece_275",
+      "rotation": 1,
+      "local_cost": 0.441002555618931
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 12,
+        "col": 26
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 3,
+      "local_cost": 0.4412572861435503
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 13,
+        "col": 3
+      },
+      "piece_id": "0338_piece_338",
+      "rotation": 3,
+      "local_cost": 0.4423864093158844
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 13,
+        "col": 25
+      },
+      "piece_id": "0224_piece_224",
+      "rotation": 2,
+      "local_cost": 0.03064180088758666
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 4
+      },
+      "piece_id": "0488_piece_488",
+      "rotation": 1,
+      "local_cost": 0.03247066282846352
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 14,
+        "col": 24
+      },
+      "piece_id": "0183_piece_183",
+      "rotation": 0,
+      "local_cost": 0.44158024411057734
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 5
+      },
+      "piece_id": "0375_piece_375",
+      "rotation": 0,
+      "local_cost": 0.441652140428189
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 15,
+        "col": 23
+      },
+      "piece_id": "0463_piece_463",
+      "rotation": 0,
+      "local_cost": 0.04138524913240376
+    },
+    {
+      "stage": "second_stage_done",
+      "method": "paper_second_stage",
+      "budget": {
+        "kbest_initial": 72,
+        "kbest_mid": 32,
+        "kbest_late": 12,
+        "max_options": 8
+      }
+    }
+  ]
+}

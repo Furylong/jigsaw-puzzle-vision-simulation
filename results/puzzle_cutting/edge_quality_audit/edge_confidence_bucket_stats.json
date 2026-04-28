@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "bucket": "<0.6",
+      "count": 0,
+      "mean_conf": 0.0,
+      "type_distribution": {}
+    },
+    {
+      "bucket": "0.6-0.8",
+      "count": 0,
+      "mean_conf": 0.0,
+      "type_distribution": {}
+    },
+    {
+      "bucket": "0.8-0.9",
+      "count": 0,
+      "mean_conf": 0.0,
+      "type_distribution": {}
+    },
+    {
+      "bucket": ">=0.9",
+      "count": 640,
+      "mean_conf": 0.997915,
+      "type_distribution": {
+        "flat": 52,
+        "tab": 294,
+        "blank": 294
+      }
+    }
+  ],
+  "global_conf_stats": {
+    "min": 0.9452954047622923,
+    "max": 1.0,
+    "mean": 0.9979152216108076,
+    "median": 1.0
+  }
+}

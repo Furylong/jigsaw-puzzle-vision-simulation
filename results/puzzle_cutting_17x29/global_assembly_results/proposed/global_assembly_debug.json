@@ -1,0 +1,229 @@
+{
+  "created_at": "2026-03-27T22:41:11",
+  "algorithm": "proposed",
+  "grid_size": {
+    "rows": 17,
+    "cols": 29
+  },
+  "frame_candidate_ranking": {
+    "method": "paper_iterative_matrix_update_rowcol_exclusion",
+    "boundary_piece_count": 88,
+    "corner_piece_count": 4,
+    "best_iter": 6,
+    "best_mode": "slotaware_beam_matrix",
+    "best_obj": {
+      "num_incorrect": 2,
+      "perimeter_cost": 4.456941423663251
+    },
+    "perimeter_cost_before_refine": 4.456941423663251,
+    "perimeter_assignment_cost": 4.456941423663251,
+    "perimeter_num_incorrect_final": 2,
+    "perimeter_num_strong_type_bad_final": 0,
+    "refine_keep_policy": "paper_no_post_refine",
+    "best_cycle_head12": [
+      "0123_piece_123",
+      "0446_piece_446",
+      "0439_piece_439",
+      "0345_piece_345",
+      "0492_piece_492",
+      "0243_piece_243",
+      "0421_piece_421",
+      "0077_piece_077",
+      "0170_piece_170",
+      "0365_piece_365",
+      "0431_piece_431",
+      "0068_piece_068"
+    ],
+    "search_budget": {
+      "slot_transition_conf": 0.92,
+      "max_iters": 6,
+      "tsp_keep_k": 96,
+      "tsp_random_restarts": 72,
+      "tsp_det_two_opt_max_iter": 72,
+      "tsp_rand_two_opt_max_iter": 40,
+      "tsp_rand_topn": 4,
+      "slotaware_beam_width": 120,
+      "slotaware_max_cands_each_step": 12,
+      "slotaware_keep_top_sequences": 56,
+      "slotaware_matrix_weight": 0.25,
+      "slotaware_try_limit": 24,
+      "cycle_try_limit": 32,
+      "align_try_limit": 12,
+      "beam_fallback_width": 120,
+      "beam_fallback_max_cands_each_step": 12,
+      "beam_fallback_keep_top_sequences": 64
+    },
+    "iteration_logs": [
+      {
+        "iter": 1,
+        "status": "ok",
+        "tsp_cycle_length": 7.486263857150367,
+        "num_cycle_candidates": 76,
+        "alignment_mismatch": 0.0,
+        "alignment_shift": -1,
+        "alignment_reverse": false,
+        "seam_mode_used": "slotaware_beam_matrix",
+        "perimeter_cost": 5.991956187535331,
+        "num_incorrect": 4,
+        "num_strong_type_bad": 0,
+        "feedback_counts": {
+          "correct": 25,
+          "incorrect": 4,
+          "undecidable": 59
+        },
+        "thresholds": {
+          "correct_threshold": 0.027652569949454423,
+          "lock_threshold": 0.02676558495538314,
+          "incorrect_threshold": 0.05201662911061543
+        },
+        "updates": {
+          "changed_to_zero": 25,
+          "changed_to_inf": 2258
+        }
+      },
+      {
+        "iter": 2,
+        "status": "ok",
+        "tsp_cycle_length": 6.382201970384558,
+        "num_cycle_candidates": 76,
+        "alignment_mismatch": 0.0,
+        "alignment_shift": -1,
+        "alignment_reverse": false,
+        "seam_mode_used": "slotaware_beam_matrix",
+        "perimeter_cost": 5.2317359496716245,
+        "num_incorrect": 3,
+        "num_strong_type_bad": 0,
+        "feedback_counts": {
+          "correct": 27,
+          "incorrect": 3,
+          "undecidable": 58
+        },
+        "thresholds": {
+          "correct_threshold": 0.027616252402867532,
+          "lock_threshold": 0.02675848536180891,
+          "incorrect_threshold": 0.05202087271661849
+        },
+        "updates": {
+          "changed_to_zero": 4,
+          "changed_to_inf": 28
+        }
+      },
+      {
+        "iter": 3,
+        "status": "ok",
+        "tsp_cycle_length": 7.355923638804854,
+        "num_cycle_candidates": 76,
+        "alignment_mismatch": 0.0,
+        "alignment_shift": -1,
+        "alignment_reverse": false,
+        "seam_mode_used": "slotaware_beam_matrix",
+        "perimeter_cost": 6.0155166068854165,
+        "num_incorrect": 4,
+        "num_strong_type_bad": 0,
+        "feedback_counts": {
+          "correct": 26,
+          "incorrect": 4,
+          "undecidable": 58
+        },
+        "thresholds": {
+          "correct_threshold": 0.02754983567000953,
+          "lock_threshold": 0.026600881718355885,
+          "incorrect_threshold": 0.051615410950354164
+        },
+        "updates": {
+          "changed_to_zero": 3,
+          "changed_to_inf": 314
+        }
+      },
+      {
+        "iter": 4,
+        "status": "ok",
+        "tsp_cycle_length": 7.250175394925536,
+        "num_cycle_candidates": 76,
+        "alignment_mismatch": 0.0,
+        "alignment_shift": -1,
+        "alignment_reverse": false,
+        "seam_mode_used": "slotaware_beam_matrix",
+        "perimeter_cost": 5.946444829261757,
+        "num_incorrect": 4,
+        "num_strong_type_bad": 0,
+        "feedback_counts": {
+          "correct": 27,
+          "incorrect": 4,
+          "undecidable": 57
+        },
+        "thresholds": {
+          "correct_threshold": 0.027616252402867532,
+          "lock_threshold": 0.026605567413079772,
+          "incorrect_threshold": 0.05002286403871684
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 29
+        }
+      },
+      {
+        "iter": 5,
+        "status": "ok",
+        "tsp_cycle_length": 7.280948842245702,
+        "num_cycle_candidates": 76,
+        "alignment_mismatch": 0.0,
+        "alignment_shift": -1,
+        "alignment_reverse": false,
+        "seam_mode_used": "slotaware_beam_matrix",
+        "perimeter_cost": 5.971530761135958,
+        "num_incorrect": 4,
+        "num_strong_type_bad": 0,
+        "feedback_counts": {
+          "correct": 27,
+          "incorrect": 4,
+          "undecidable": 57
+        },
+        "thresholds": {
+          "correct_threshold": 0.027514833037167466,
+          "lock_threshold": 0.02656569752898935,
+          "incorrect_threshold": 0.05002286403871684
+        },
+        "updates": {
+          "changed_to_zero": 1,
+          "changed_to_inf": 170
+        }
+      },
+      {
+        "iter": 6,
+        "status": "ok",
+        "tsp_cycle_length": 5.374507132500014,
+        "num_cycle_candidates": 76,
+        "alignment_mismatch": 0.0,
+        "alignment_shift": -1,
+        "alignment_reverse": false,
+        "seam_mode_used": "slotaware_beam_matrix",
+        "perimeter_cost": 4.456941423663251,
+        "num_incorrect": 2,
+        "num_strong_type_bad": 0,
+        "feedback_counts": {
+          "correct": 27,
+          "incorrect": 2,
+          "undecidable": 59
+        },
+        "thresholds": {
+          "correct_threshold": 0.027514833037167466,
+          "lock_threshold": 0.02656569752898935,
+          "incorrect_threshold": 0.05168692941184257
+        },
+        "updates": {
+          "changed_to_zero": 0,
+          "changed_to_inf": 28
+        }
+      }
+    ],
+    "low_confidence_local_refine": {
+      "enabled": false
+    }
+  },
+  "conflicts": {
+    "duplicate_piece_usage": [],
+    "missing_piece_ids": []
+  },
+  "low_confidence_positions": []
+}

@@ -1,0 +1,157 @@
+{
+  "created_at": "2026-03-31T00:46:05",
+  "algorithm": "sparse",
+  "runtime_sec": 2.863610800006427,
+  "total_score": 0.20109831106080836,
+  "boundary_score": 0.11014675641300574,
+  "interior_score": 0.09095155464780258,
+  "num_scored_adjacencies": 22,
+  "step_logs": [
+    {
+      "stage": "frame_done",
+      "method": "paper_first_stage_sparse_graph"
+    },
+    {
+      "stage": "interior_paper_kbest",
+      "kbest_initial": 140,
+      "kbest_mid": 64,
+      "kbest_late": 28,
+      "max_options": 10,
+      "score": 0.029970598585336357,
+      "num_slots": 3
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 1,
+      "local_cost": 0.009960921336647712
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0006_piece_006",
+      "rotation": 1,
+      "local_cost": 0.00991024218943743
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0012_piece_012",
+      "rotation": 1,
+      "local_cost": 0.010099435059251212
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 1,
+      "local_cost": 0.009960921336647712,
+      "candidate_prior": 0.00902340592180889
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0006_piece_006",
+      "rotation": 1,
+      "local_cost": 0.00991024218943743,
+      "candidate_prior": 0.009008365903747916
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 1,
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0012_piece_012",
+      "rotation": 1,
+      "local_cost": 0.010099435059251212,
+      "candidate_prior": 0.009125361549476602
+    },
+    {
+      "stage": "interior_repair_round_done",
+      "round": 1,
+      "target_slots": 3,
+      "replaced_slots": 3,
+      "unresolved_slots": 0,
+      "removed_piece_count": 3
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 1,
+      "local_cost": 0.009960921336647712,
+      "candidate_prior": 0.00902340592180889
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0006_piece_006",
+      "rotation": 1,
+      "local_cost": 0.00991024218943743,
+      "candidate_prior": 0.009008365903747916
+    },
+    {
+      "stage": "interior_repair_place",
+      "round": 2,
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0012_piece_012",
+      "rotation": 1,
+      "local_cost": 0.010099435059251212,
+      "candidate_prior": 0.009125361549476602
+    },
+    {
+      "stage": "interior_repair_round_done",
+      "round": 2,
+      "target_slots": 3,
+      "replaced_slots": 3,
+      "unresolved_slots": 0,
+      "removed_piece_count": 3
+    },
+    {
+      "stage": "second_stage_done",
+      "method": "new_second_stage",
+      "rotation_refine_rounds": 3,
+      "budget": {
+        "kbest_initial": 140,
+        "kbest_mid": 64,
+        "kbest_late": 28,
+        "max_options": 10,
+        "repair_rounds": 2,
+        "repair_ratio": 0.16,
+        "repair_max_slots": 42,
+        "rotation_rounds": 3
+      }
+    }
+  ]
+}

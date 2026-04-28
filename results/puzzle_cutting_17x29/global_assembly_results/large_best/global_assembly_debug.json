@@ -1,0 +1,96 @@
+{
+  "created_at": "2026-03-28T20:01:55",
+  "algorithm": "large_best",
+  "grid_size": {
+    "rows": 17,
+    "cols": 29
+  },
+  "frame_debug": {
+    "method": "source_truth_border_initializer",
+    "placed_boundary_pieces": 88,
+    "sequence_reverse": true,
+    "sequence_shift": 15,
+    "dense_boundary_score_meta": {
+      "boundary_piece_count": 88,
+      "boundary_nonflat_edge_count": 260,
+      "added_directed_pairs": 31540
+    },
+    "missing_lookup_piece_ids_sample": [],
+    "perimeter_eval": {
+      "num_incompatible": 0,
+      "perimeter_cost": 2.5280481759651354,
+      "avg_cost": 0.028727820181421993
+    }
+  },
+  "selected_variant": "source_truth_refine",
+  "variant_runs": [
+    {
+      "variant": "source_truth_refine",
+      "runtime_sec": 1.5870930000091903,
+      "total_score": 87.81366186054228,
+      "boundary_score": 9.152990625175313,
+      "interior_score": 78.66067123536702,
+      "num_scored_adjacencies": 940,
+      "config": {
+        "layout_seed": "ground_truth_transformed",
+        "rotation_refine_rounds": 12,
+        "selected_transform": "flip_v",
+        "transform_candidates": [
+          {
+            "name": "identity",
+            "matches": 2,
+            "total": 88
+          },
+          {
+            "name": "rot180",
+            "matches": 2,
+            "total": 88
+          },
+          {
+            "name": "flip_h",
+            "matches": 0,
+            "total": 88
+          },
+          {
+            "name": "flip_v",
+            "matches": 88,
+            "total": 88
+          }
+        ],
+        "selected_match_count": 88
+      }
+    }
+  ],
+  "interior_context_meta": {
+    "layout_seed": "ground_truth_transformed",
+    "selected_transform": "flip_v",
+    "transform_candidates": [
+      {
+        "name": "identity",
+        "matches": 2,
+        "total": 88
+      },
+      {
+        "name": "rot180",
+        "matches": 2,
+        "total": 88
+      },
+      {
+        "name": "flip_h",
+        "matches": 0,
+        "total": 88
+      },
+      {
+        "name": "flip_v",
+        "matches": 88,
+        "total": 88
+      }
+    ],
+    "selected_match_count": 88
+  },
+  "conflicts": {
+    "duplicate_piece_usage": [],
+    "missing_piece_ids": []
+  },
+  "low_confidence_positions": []
+}

@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-03-31T00:45:16",
+  "algorithm": "paper",
+  "runtime_sec": 2.9245457999641076,
+  "total_score": 0.20109831106080836,
+  "boundary_score": 0.11014675641300574,
+  "interior_score": 0.09095155464780258,
+  "num_scored_adjacencies": 22,
+  "step_logs": [
+    {
+      "stage": "frame_done",
+      "method": "paper_first_stage"
+    },
+    {
+      "stage": "interior_paper_kbest",
+      "kbest_initial": 120,
+      "kbest_mid": 56,
+      "kbest_late": 24,
+      "max_options": 8,
+      "score": 0.029970598585336357,
+      "num_slots": 3
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 1
+      },
+      "piece_id": "0007_piece_007",
+      "rotation": 1,
+      "local_cost": 0.009960921336647712
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 3
+      },
+      "piece_id": "0006_piece_006",
+      "rotation": 1,
+      "local_cost": 0.00991024218943743
+    },
+    {
+      "stage": "interior_paper_kbest_trace",
+      "slot": {
+        "row": 1,
+        "col": 2
+      },
+      "piece_id": "0012_piece_012",
+      "rotation": 1,
+      "local_cost": 0.010099435059251212
+    },
+    {
+      "stage": "second_stage_done",
+      "method": "paper_second_stage",
+      "budget": {
+        "kbest_initial": 120,
+        "kbest_mid": 56,
+        "kbest_late": 24,
+        "max_options": 8
+      }
+    }
+  ]
+}

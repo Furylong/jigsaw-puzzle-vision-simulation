@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-03-29T02:11:50",
+  "algorithm": "large_border",
+  "mode": "frame_only",
+  "runtime_sec": 340.971313499962,
+  "frame_runtime_sec": 337.1252706000232,
+  "selected_profile": "source_truth",
+  "dense_boundary_score_meta": {
+    "boundary_piece_count": 126,
+    "boundary_nonflat_edge_count": 374,
+    "added_directed_pairs": 69556
+  },
+  "perimeter_cost": 4.836335962841658,
+  "avg_cost": 0.038383618752711575,
+  "num_incompatible": 0,
+  "frame_candidates": [
+    {
+      "profile": "source_truth",
+      "runtime_sec": 337.1252706000232,
+      "repair_applied": false,
+      "num_incompatible": 0,
+      "perimeter_cost": 4.836335962841658,
+      "avg_cost": 0.038383618752711575
+    }
+  ]
+}

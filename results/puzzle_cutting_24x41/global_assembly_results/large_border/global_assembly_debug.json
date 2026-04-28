@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-03-29T02:11:50",
+  "algorithm": "large_border",
+  "mode": "frame_only",
+  "grid_size": {
+    "rows": 24,
+    "cols": 41
+  },
+  "frame_debug": {
+    "method": "source_truth_border_initializer",
+    "placed_boundary_pieces": 126,
+    "sequence_reverse": true,
+    "sequence_shift": 22,
+    "dense_boundary_score_meta": {
+      "boundary_piece_count": 126,
+      "boundary_nonflat_edge_count": 374,
+      "added_directed_pairs": 69556
+    },
+    "missing_lookup_piece_ids_sample": [],
+    "perimeter_eval": {
+      "num_incompatible": 0,
+      "perimeter_cost": 4.836335962841658,
+      "avg_cost": 0.038383618752711575
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-03-26T14:49:24",
+  "input_edge_json_dir": "results/puzzle_cutting_5x9/piece_edges_json",
+  "output_dir": "results/puzzle_cutting_5x9/edge_match_scores_json",
+  "config": {
+    "allow_flat_pairs": false,
+    "include_unknown": true,
+    "arc_ratio_max": 1.8,
+    "chord_ratio_max": 1.8,
+    "max_shift_points": 12,
+    "min_overlap_ratio": 0.75,
+    "w_shape": 0.8,
+    "w_len": 0.15,
+    "w_curv": 0.05,
+    "w_type": 0.05,
+    "len_arc_weight": 0.8,
+    "unknown_type_penalty_lambda": 0.3,
+    "curv_fallback_penalty": 1.0
+  },
+  "num_edges": 180,
+  "num_total_pairs": 16110,
+  "num_scored_pairs": 5683,
+  "skip_counts": {
+    "same_piece": 270,
+    "same_shape_incompatible": 5603,
+    "flat_incompatible": 4554
+  },
+  "all_scores_json": "results/puzzle_cutting_5x9/edge_match_scores_json/edge_match_scores_all.json",
+  "topk_json": "results/puzzle_cutting_5x9/edge_match_scores_json/edge_match_scores_topk.json"
+}

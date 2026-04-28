@@ -1,0 +1,791 @@
+%! TEX program = lualatex
+%! TEX root = thesis.tex
+
+% DocumentMetadata is required for an accessible PDF
+\DocumentMetadata{
+    lang=en,
+    pdfstandard=ua-2,
+    tagging=on,
+    tagging-setup={
+        math/setup={mathml-AF,mathml-SE},
+        extra-modules={verbatim-mo},
+    }
+}
+\documentclass{uofithesis}
+% \documentclass[thesis]{uofithesis} % for a thesis
+
+% fontsetup can slow down compilation, so you may wish to omit it when writing
+\usepackage{fontsetup}
+\usepackage{booktabs}
+
+% If using math unicode-math is required for math accessibility.
+% If not using math, remove this package.
+\usepackage{unicode-math}
+
+% Remove any graphics packages you are not using.
+% Graphics packages can be used as long as alt-text is provided.
+% For tikz alt text can be added with:
+%   \begin{tikzpicture}[alt={Alt text...}]
+% For images:
+%  \includegraphics[alt={Alt text...}]{image.png}
+\usepackage{graphicx}
+\usepackage{tikz}
+% uofithesis sets accessible colors for use in charts, but you can also define
+% your own if needed
+\usepackage{pgfplots}
+
+\usepackage{csquotes}
+
+% Bibliography for references
+% biber must be set as the backend, style can be changed as needed
+\usepackage[hidelinks,pdfusetitle]{hyperref}
+\usepackage[backend=biber,style=ieee]{biblatex}
+% \usepackage[backend=biber]{biblatex}
+\addbibresource{./references.bib}
+
+\usepackage[bottom]{footmisc}
+
+% At time of writing, chemistry packages are not compatible with accessibility
+% tagging, but there are no alternatives.
+\usepackage[version=4]{mhchem}
+\usepackage{chemfig}
+\pgfplotsset{compat=1.18}
+
+% Raggedright is recommended for accessibility
+\raggedright
+\setlength{\parindent}{1.5em}
+
+\title{Image-Based Shape Estimation and Assembly of Irregular Jigsaw Puzzles}
+\author{Jiajun Long}
+\department{Mechanical Science and Engineering}
+
+% You can set a specific earned degree instead of Master/Doctor of Science/Philosophy
+%\earneddegree{Doctor of Education}
+
+% Add a concentration if applicable
+%\concentration{Coffee Studies}
+% Add a minor if applicable
+%\minor{Global Studies}
+
+\degreeyear{2026}
+
+% You can set a custom text for the committee section, otherwise it will default
+% to "Doctoral Committee:" or "Master's Committee:" based on the degree level
+%\committeetitle{Advisers:}
+
+\committee{
+    \item Professor Timothy Bretl
+}
+
+\begin{document}
+
+% Uncomment the copyrightpage macro to include an automatic copyright page
+% before the title
+% \copyrightpage
+\maketitle
+
+\abstract{
+This thesis studies the reconstruction and robotic assembly of irregular jigsaw puzzles. Unlike conventional jigsaw puzzle formulations that assume square image patches and rely mainly on pixel-level appearance matching, real puzzle pieces have irregular boundaries that make shape-based matching and physical assembly more challenging. To address this problem, this work develops an end-to-end pipeline that connects visual perception, puzzle reconstruction, and robotic execution in simulation.
+
+The proposed system first extracts geometric representations from puzzle-piece images through contour extraction, corner detection, and boundary normalization.To improve robustness, a supervised corner detection model is combined with geometric refinement to obtain stable boundary segmentation. Each puzzle piece is then represented by four normalized edge curves with associated geometric features.
+
+Based on these edge representations, a geometry-based compatibility model evaluates possible matches between puzzle pieces. The matching score considers boundary shape alignment, length consistency, curvature consistency, and edge-type constraints. Using the resulting compatibility matrix, several global assembly strategies are designed and compared. For small- and medium-scale puzzles, a perimeter-first strategy provides efficient and reliable reconstruction. For larger puzzles, a multi-candidate exploration strategy improves scalability by reducing the impact of early matching errors.
+
+Finally, the reconstructed puzzle layout is converted into executable pick-and-place actions in a MuJoCo simulation environment. The results show that visual reconstruction can be mapped to robotic manipulation commands, demonstrating the feasibility of integrating irregular puzzle reconstruction with robotic assembly. Overall, this thesis shows that scalable puzzle reconstruction depends not only on reliable local geometric matching, but also on an effective global assembly strategy.
+}
+
+\acknowledgements{
+%本人衷心感谢在硕士学习期间给予我指导与支持的 Timothy Bretl 教授。在整个研究过程中，无论是在项目推进还是论文撰写方面，Bretl 教授都给予了我耐心而专业的指导，使我受益匪浅。
+I would like to express my sincere gratitude to Professor Timothy Bretl for his guidance and support throughout my master’s studies. His invaluable advice and continuous encouragement, both in my research projects and in the development of this thesis, have greatly contributed to my academic growth.\\
+%同时，我也感谢硕士阶段所有授课的教授们。正是通过他们的教学，我得以系统地拓展专业知识，接触到更多前沿内容，并不断提升自身能力。
+I would also like to thank all the professors who taught me during my master’s program. Their instruction has broadened my knowledge, strengthened my professional foundation, and exposed me to new and inspiring ideas.\\
+%此外，我还要感谢在学习和生活中陪伴我的朋友们。我们之间的交流与互相支持，使我能够在不断探索中共同进步。
+In addition, I am grateful to my friends for their companionship and support. Our discussions and shared experiences have made this journey more meaningful and have helped me grow together with them.\\
+%最后，我要感谢自己在硕士阶段的坚持与努力。这段经历不仅提升了我的学术能力，也让我更加坚定地面对未来的挑战，并期待成为更好的自己。
+Finally, I would like to thank myself for the dedication and hard work I have put in during my master’s studies. This experience has shaped me into a more capable individual, and I look forward to continuing to improve in the future.
+}
+
+\tableofcontents
+
+% Sections make up the Main Text. Always use sectioning commands to create sections,
+% subsections, etc. Do not use formatting commands to make regular text look like
+% a section heading, as this will not be tagged properly for accessibility.
+\section{Introduction}
+
+% 拼图问题是计算机视觉和人工智能中的一个具有理论意义和工程价值的经典问题，拼图重建的目标是需要系统从无序的碎片中恢复原始图像结构。随着拼图块数量的增加，可能的排列组合数量呈阶乘增长。穷举搜索在计算上不可行，使该问题成为一个具有挑战性的组合优化问题\cite{1, 2}。此外，在实际应用中也面临着多种挑战：局部外观相似导致的匹配歧义、边界信息不完整带来的不确定性以及噪声干扰等问题，进一步增加了拼图匹配和重建的难度\cite{1,2,3}。
+
+The jigsaw puzzle problem is a classical task in computer vision and artificial intelligence, with both theoretical significance and practical relevance. The goal of puzzle reconstruction is to recover the original image structure from a set of unordered fragments. As the number of pieces increases, the number of possible configurations grows factorially, making exhaustive search computationally infeasible and turning puzzle reconstruction into a challenging combinatorial optimization problem \cite{5540212,2}. In practical settings, this problem becomes even more difficult due to locally similar appearances, incomplete boundary information, and image noise, all of which increase the ambiguity of fragment matching and reconstruction \cite{5540212,2,3}.
+
+%拼图求解不仅具有理论意义，在多个实际应用场景中也具有重要价值，包括图像重建、文物修复以及机器人装配等领域\cite{5,6,7}。在文物修复领域中，破碎文物的重组问题通常可以被建模为类似拼图的结构恢复任务，通过对碎片之间的几何与外观特征进行匹配来实现整体重建，已有方法提出通过几何匹配来实现碎片重组\cite{6}，特别在机器人系统中，拼图问题不仅要求准确的视觉匹配，同时需要将匹配结果转化为可执行的操作序列，从而实现从感知到执行的闭环系统\cite{4,5}。
+
+Beyond its theoretical importance, jigsaw puzzle solving has important applications in image reconstruction, cultural heritage restoration, and robotic assembly \cite{5,6,7}. In artifact restoration, the reassembly of fragmented objects can often be formulated as a structure recovery problem, where geometric and appearance features are used to infer the correct relationships between fragments. Existing work has explored geometry-based matching strategies for this type of fragment reassembly \cite{6}. In robotic systems, however, puzzle solving introduces an additional requirement: the reconstructed layout must be converted into executable manipulation actions. This connects visual reconstruction with physical execution and makes the problem relevant to perception-driven robotic assembly \cite{4,5}.
+
+%近年来，研究者针对拼图求解问题提出了多种方法，包括基于局部匹配的策略、全局一致性优化方法以及启发式搜索方法等\cite{2,8,9}. 然而，现有大多数工作主要集中在规则拼图设定下，即将图像划分为固定大小的方形或矩形块（square / rectangular patches），并基于像素、颜色或纹理连续性进行匹配\cite{1,10}。这类方法在建模与求解上相对简化，但与真实拼图问题存在明显差异。
+%相比之下，真实拼图通常由具有不规则边界的碎片组成，其边界形状复杂且包含更强的几何约束关系，使得匹配问题更加困难，而针对不规则边界拼图的研究相对较少\cite{3}。
+% 此外，现有工作主要关注拼图重建本身，较少探讨如何将拼图求解结果与机器人执行系统进行集成。同时，不同匹配方法在性能、鲁棒性和计算效率之间存在权衡，仍缺乏统一的分析框架与系统性比较。
+
+In recent years, many approaches have been proposed for automatic jigsaw puzzle solving, including local matching methods, global consistency optimization, and heuristic search strategies \cite{2,8,9}. However, most existing studies focus on regular puzzle settings, where an image is divided into fixed-size square or rectangular patches, and matching is performed mainly using pixel, color, or texture continuity \cite{5540212,10}. These formulations simplify both modeling and computation, but they differ significantly from real-world puzzles.
+
+Real puzzle pieces usually have irregular boundaries, and their shapes provide strong geometric constraints. This makes the matching problem more dependent on boundary geometry and substantially more challenging than regular patch-based reconstruction. However, compared with standard square-puzzle formulations, irregular-boundary puzzles have received relatively limited attention \cite{3}. In addition, most existing work focuses on puzzle reconstruction alone, while less attention has been paid to how reconstructed puzzle layouts can be integrated with robotic execution. There is also a need for a systematic comparison of different assembly strategies, since these methods often involve trade-offs among accuracy, robustness, and computational efficiency.
+
+
+%基于上述背景，本文提出了一种结合视觉匹配与机器人仿真的拼图求解系统。整体流程涵盖从拼图碎片输入到最终拼接结果生成的完整处理管线，包括视觉感知、匹配计算以及仿真执行等多个阶段。
+
+Motivated by these challenges, this thesis develops an irregular jigsaw puzzle solving system that integrates visual matching, global assembly, and robotic execution in simulation. The proposed pipeline covers the process from unordered puzzle-piece input to reconstructed layouts and simulated pick-and-place execution. It consists of three main components: visual perception, puzzle assembly, and MuJoCo-based robotic execution.
+
+
+%首先，在视觉处理阶段，针对不同规模的拼图问题（50–1000片），构建了统一的碎片处理流程，包括碎片检测、角点识别、边界提取与分割，并进一步建立基于边界几何特征的匹配评分机制。
+First, a unified visual processing pipeline is developed for puzzles of different scales, ranging from 50 to 1000 pieces. This pipeline includes fragment preprocessing, corner detection, boundary extraction, edge segmentation, and geometry-based edge representation. Based on the extracted boundary features, the system computes compatibility scores between candidate edge pairs.
+
+%其次，在拼图求解阶段，设计并比较了多种全局组装算法，在小规模与大规模拼图场景下分别采用不同策略，以提升整体匹配的准确性与计算效率。
+Second, multiple global assembly strategies are designed and systematically compared. Different strategies are used for small-, medium-, and large-scale puzzles in order to balance reconstruction accuracy and computational efficiency. This comparison helps clarify how the choice of assembly strategy affects scalability and robustness.
+
+%最后，在MuJoCo仿真环境中实现了拼图的抓取与放置过程，将视觉匹配结果映射为具体的操作序列，从而验证了所提出系统在完整“感知—匹配—执行”流程中的可行性与有效性。
+Finally, the reconstructed puzzle layout is mapped to executable pick-and-place actions in a MuJoCo simulation environment. The simulation validates whether the output of visual reconstruction can be converted into robotic actions, forming a complete perception--matching--execution pipeline for robotic puzzle assembly.
+
+
+% 本文的主要贡献可以总结如下：
+The main contributions of this thesis are summarized as follows:
+\begin{enumerate}
+
+
+%1. 提出了一种统一的机器人拼图求解框架，将视觉感知、拼图组装与机器人执行相结合，构建了从碎片识别到物理操作的闭环流程。
+    \item This thesis proposes an end-to-end robotic jigsaw puzzle solving framework that integrates visual perception, puzzle assembly, and robotic execution in simulation.
+
+%2. 针对不规则拼图碎片的边界特性，设计了一种基于几何特征的匹配方法，并构建了适用于不同规模拼图任务（50–1000 片）的视觉处理流程。
+    \item This thesis develops a geometry-based matching method for irregular puzzle-piece boundaries, together with a visual processing pipeline that supports puzzle instances ranging from 50 to 1000 pieces.
+
+%3. 系统比较了多种全局组装策略，分析了它们在匹配准确率与计算效率之间的权衡，为不同规模任务的策略选择提供了依据。
+    \item This thesis systematically compares multiple global assembly strategies and analyzes their trade-offs in reconstruction quality, computational efficiency, and scalability.
+%4. 在 MuJoCo 仿真环境中验证了所提方法的有效性，实现了从视觉拼图结果到机器人执行动作的映射，表明该框架具备面向机器人拼图任务的可行性。
+    \item This thesis validates the proposed framework in MuJoCo by mapping visual assembly results to executable robotic actions, demonstrating the feasibility of connecting irregular puzzle reconstruction with robotic manipulation.
+
+
+\end{enumerate}
+
+%本文其余部分组织如下：第二章介绍拼图求解与机器人拼图相关的研究工作；第三章给出整体系统框架，并详细描述视觉处理模块、拼图匹配算法以及基于 MuJoCo 的机器人执行方法；第四章分别从视觉匹配与机器人仿真两个方面对所提出方法进行实验验证与分析；最后，第五章对全文进行总结，并讨论未来的研究方向。
+The remainder of this thesis is organized as follows. Chapter 2 reviews related work on jigsaw puzzle solving, visual feature-based matching, and robotic puzzle assembly. Chapter 3 presents the proposed system, including the vision module, the puzzle matching algorithm, and the MuJoCo-based robotic execution pipeline. Chapter 4 evaluates the system from the perspectives of visual matching, puzzle assembly, and robotic execution in simulation. Chapter 5 concludes the thesis and discusses possible directions for future work.
+
+\pagebreak
+\section{Related Work}
+
+%\subsection{自动拼图求解}
+\subsection{Automatic Jigsaw Puzzle Solving}
+
+%自动拼图求解问题长期以来受到计算机视觉与模式识别领域的广泛关注。早期研究主要基于碎片之间的局部兼容性，通过比较边界颜色、纹理或梯度等信息来判断碎片之间的相邻关系\cite{3}。在此基础上，后续工作逐渐引入更复杂的建模与优化策略，以提升拼图重建的准确性与鲁棒性。例如，Cho 等人提出了一种基于概率模型的拼图求解方法，通过定义碎片之间的兼容性概率并结合全局优化策略，实现了较为稳定的拼图重建效果\cite{1}。Pomeranz 等人则提出了一种自动化的贪心拼图求解方法，通过逐步选择局部最优匹配关系来构建整体拼图结构\cite{2}。此外，研究者还提出了基于回路约束的方法\cite{8}以及基于线性规划的拼图求解方法\cite{9}，通过引入全局一致性约束，有效减少了局部匹配误差对整体结果的影响。
+The problem of automatic jigsaw puzzle solving has long attracted attention in computer vision and pattern recognition. Early approaches primarily relied on local compatibility between fragments, where adjacency relationships were inferred by comparing boundary color, texture, or gradient information \cite{3}. Building on this idea, subsequent work introduced more advanced modeling and optimization strategies to improve reconstruction accuracy and robustness. For example, Cho et al. \cite{5540212} proposed a probabilistic framework that models pairwise compatibility and integrates global optimization, while Pomeranz et al. \cite{2} developed a greedy solver that incrementally constructs the puzzle through locally optimal matches. Other approaches incorporate loop constraints \cite{8} or linear programming formulations \cite{9} to enforce global consistency and reduce the impact of local matching errors.
+
+%进一步地，自动拼图求解开始从标准规则拼图扩展到更复杂、更接近真实应用的设定。例如，Gallagher 研究了未知方向拼图问题\cite{15}，而 Paikin 和 Tal 则进一步考虑了多拼图混合以及缺失块条件下的方块拼图求解问题，显著拓展了自动拼图方法的适用范围\cite{paikin2015multiple}。针对大规模问题，Sholomon 等人提出了基于遗传算法的求解方法\cite{11}，Son 等人提出了基于共识增长的策略\cite{12}，Huroyan 等人则从图连接拉普拉斯（graph connection Laplacian）的角度建模全局一致性\cite{13}。这些工作表明，随着拼图规模扩大，求解过程逐渐从局部兼容性估计转向更复杂的全局图优化与组合搜索问题。
+
+Later work extended puzzle solving from standard square-puzzle settings to more challenging scenarios. Gallagher studied puzzles with unknown orientations \cite{15}, while Paikin and Tal considered mixed puzzles with missing pieces \cite{paikin2015multiple}. For large-scale problems, researchers have explored genetic algorithms \cite{11}, consensus-based methods \cite{12}, and graph-based formulations using connection Laplacians \cite{13}. These studies show that as puzzle size increases, the problem shifts from local compatibility estimation toward global optimization and combinatorial search.
+
+%近年来，研究重点进一步转向对更困难场景的适应能力以及更强的学习型求解框架。一方面，Bridger 等人研究了边界受腐蚀条件下的拼图求解问题，表明在碎片边界存在退化时，传统兼容性度量会显著失效\cite{bridger2020eroded}。另一方面，学习型方法开始被引入自动拼图求解。Li 等人提出 JigsawGAN，通过结合边界信息与语义生成约束来提升方块拼图重建性能\cite{li2021jigsawgan}；Talon 等人提出 GANzzle，将拼图求解重新表述为基于“生成式心智图像”的检索问题，从而减少直接穷举匹配的难度\cite{talon2022ganzzle}。随后，Scarpellini 等人提出 DiffAssemble，将二维和三维重组任务统一到图扩散框架中，并在二维拼图重组中同时处理平移与旋转自由度\cite{scarpellini2024diffassemble}。除基于外观与统计兼容性的主流路线外，Khoroshiltseva 等人还从完形心理学中的 good continuation 原则出发，利用线性几何模式作为主要线索来处理复杂拼图\cite{khoroshiltseva2024goodcontinuation}。更近期地，Heck 等人进一步探索了基于视觉 Transformer 的拼图求解框架，将深度模型从表示学习任务推进到更直接的拼图重建过程\cite{heck2025vit}。
+More recent work has focused on robustness and learning-based formulations. Bridger et al. \cite{bridger2020eroded} showed that traditional compatibility measures degrade under boundary erosion. Meanwhile, learning-based approaches have been increasingly applied. JigsawGAN \cite{li2021jigsawgan} incorporates semantic constraints into reconstruction, while GANzzle \cite{talon2022ganzzle} formulates puzzle solving as a retrieval task guided by generative priors. DiffAssemble \cite{scarpellini2024diffassemble} further unifies 2D and 3D reassembly within a graph diffusion framework. In addition, alternative geometric perspectives, such as the Gestalt principle of good continuation \cite{khoroshiltseva2024goodcontinuation}, have also been explored. More recently, transformer-based methods \cite{heck2025vit} have moved toward directly predicting puzzle layouts rather than relying solely on pairwise matching.
+
+
+
+%从综述视角看，Markaki 和 Panagiotakis 以及 Yilmaz 和 Nabiyev 的近期综述都指出，自动拼图求解正在从基于局部特征匹配的启发式方法，逐步发展为结合全局约束、检索机制以及深度生成模型的混合式框架\cite{markaki2022survey,yilmaz2023survey}。总体而言，现有方法已经在规则方块拼图、未知方向拼图以及部分退化场景下取得显著进展，但大多数方法仍主要围绕规则拼图设定展开，对于具有不规则边界的真实拼图问题建模仍然不足，同时也较少考虑拼图重建结果向机器人执行系统的进一步映射与集成。
+
+From a broader perspective, recent surveys by Markaki and Panagiotakis, as well as Yilmaz and Nabiyev, suggest that automatic jigsaw puzzle solving is evolving from heuristic local-feature-based pipelines to hybrid frameworks that combine global constraints, retrieval mechanisms, and deep generative models \cite{markaki2022survey,yilmaz2023survey}. Overall, although substantial progress has been made on regular square puzzles, unknown-orientation settings, and partially degraded cases, most existing methods remain centered on regular puzzle assumptions. Their ability to model real-world puzzles with irregular boundaries is still limited, and relatively little attention has been paid to integrating puzzle reconstruction results with downstream robotic execution systems.
+
+%\subsection{基于视觉特征的匹配方法}
+\subsection{Visual Feature-Based Matching Methods}
+
+%在拼图求解过程中，碎片之间兼容性的定义直接决定了匹配函数的构建质量，从而影响整体重建结果的准确性。传统方法通常依赖于低层视觉特征，例如颜色差异、边界连续性以及梯度信息等，以构建碎片之间的匹配得分函数\cite{3}。这类方法具有实现简单、可解释性强的优点，因此在实际拼图求解系统中仍被广泛采用，然而，这类方法在处理复杂边界结构以及维持全局一致性方面能力有限，尤其在不规则拼图场景中表现更加明显。
+
+The definition of compatibility between fragments plays a central role in puzzle reconstruction. Traditional approaches rely on low-level visual features such as color differences, boundary continuity, and gradients to construct matching scores \cite{3}. These methods are simple and highly interpretable, but they are limited in handling complex boundary structures and maintaining global consistency, especially in irregular puzzle scenarios.
+
+
+%当拼图碎片具有不规则边界时，仅依赖像素或纹理信息往往难以准确刻画碎片之间的几何关系，从而导致匹配歧义增加。相比规则拼图中基于网格结构的块匹配问题，不规则拼图更强调边界形状之间的几何一致性，这对匹配方法提出了更高要求。因此，一些研究尝试引入几何特征或边界形状信息来提升匹配性能，例如基于曲线匹配与形状相似度的拼图方法\cite{14}。近年来，这一方向进一步发展到面向任意碎片形状和受损边界的匹配建模。Le 和 Li 提出的 JigsawNet 将局部匹配阶段中的边对关系判别与后续组合过程结合起来，利用卷积神经网络学习碎片之间的相对兼容性，从而提升了碎片重组中的匹配可靠性\cite{le2019jigsawnet}。在文化遗产与真实碎片重组场景中，Villegas-Suarez 等人提出 MatchMakerNet，将碎片匹配建模为点云对之间的学习任务，通过图卷积网络显式学习三维碎片之间的对应关系\cite{villegassuarez2023matchmakernet}。更近期地，Islam 等人提出 ReassembleNet，通过对碎片轮廓关键点进行可学习选择，并结合扩散式位姿估计来处理二维 fresco 重组问题，使几何与纹理信息能够在统一框架下参与匹配与对齐\cite{islam2025reassemblenet}。这些工作说明，匹配模块正逐渐从手工设计的局部相似性度量，发展为融合几何表示、学习型特征和位姿推理的联合建模过程。
+
+When puzzle fragments exhibit irregular boundaries, relying solely on pixel or texture information is often insufficient to accurately capture the geometric relationships between fragments, leading to increased matching ambiguity. Compared to regular grid-based puzzles, irregular puzzles place greater emphasis on geometric consistency between boundary shapes, imposing stricter requirements on matching methods. To address this, some studies have introduced geometric features or boundary shape descriptors to improve matching performance, such as approaches based on curve matching and shape similarity \cite{14}. In recent years, this line of work has further evolved toward matching models designed for arbitrarily shaped fragments and degraded boundaries. Le and Li proposed JigsawNet, which combines pairwise compatibility learning with a loop-based composition process and uses a convolutional neural network to improve the reliability of local fragment matching in shredded image reassembly \cite{le2019jigsawnet}. In cultural heritage and real fragment reassembly scenarios, Villegas-Suarez et al. proposed MatchMakerNet, which formulates fragment matching as a learning problem over fragment point-cloud pairs and uses graph convolution to learn compatibility between fragments \cite{villegassuarez2023matchmakernet}. More recently, Islam et al. introduced ReassembleNet, which selects informative contour keypoints in a learnable way and combines them with diffusion-based pose estimation for 2D fresco reconstruction, enabling geometric and visual information to contribute jointly to matching and alignment \cite{islam2025reassemblenet}. These studies suggest that the matching stage is gradually evolving from hand-crafted local similarity measures toward joint modeling frameworks that integrate geometric representation, learned features, and pose reasoning.
+
+
+%除直接面向碎片兼容性建模的工作外，深度学习还从另一个角度影响了拼图匹配研究，即将拼图问题作为自监督视觉表示学习任务。Noroozi 等人较早提出通过打乱图像块并预测其排列顺序来学习视觉表示\cite{10}，这一思路后来被广泛用于无监督与自监督学习研究中。随着视觉 Transformer 的发展，Chen 等人提出 Jigsaw-ViT，将 jigsaw 任务作为 ViT 的辅助自监督目标，以提升模型在分类和泛化任务上的鲁棒性\cite{chen2023jigsawvit}。从更宏观的角度看，Uelwer 等人的综述也指出，jigsaw 任务仍然是视觉自监督学习中具有代表性的预文本任务之一，尤其适合用于促进局部结构关系和空间排列关系的建模\cite{uelwer2025ssl}。
+Beyond directly modeling fragment compatibility, deep learning has also influenced matching research from another perspective, namely by using the jigsaw task as a form of self-supervised representation learning. Noroozi et al. first proposed learning visual representations by shuffling image patches and predicting their correct arrangement \cite{10}, and this idea has since become widely adopted in unsupervised and self-supervised learning. With the rise of vision transformers, Chen et al. proposed Jigsaw-ViT, which introduces the jigsaw task as an auxiliary self-supervised objective for ViTs and improves generalization and robustness in downstream classification tasks \cite{chen2023jigsawvit}. More broadly, the recent survey by Uelwer et al. identifies the jigsaw task as one of the representative pretext tasks in visual self-supervised learning, particularly for modeling local structure and spatial arrangement relationships \cite{uelwer2025ssl}.
+
+%与此同时，学习型拼图求解方法也开始从“辅助表征学习”进一步走向“直接重建求解”。Heck 等人提出基于视觉 Transformer 的拼图求解框架，将碎片放置问题建模为排列学习问题，并利用边缘编码和 Transformer 结构联合学习碎片间的相似性与布局分配\cite{heck2025vit}。Kim 等人则提出 FCViT，通过预测碎片在目标布局中的坐标位置来避免传统排列搜索的组合爆炸问题，从而为拼图求解提供了一种更直接的学习式求解思路\cite{kim2025fcvit}。这些方法表明，深度模型在拼图领域的角色正在从“表示学习工具”逐步转变为“直接求解器”。
+At the same time, learning-based jigsaw methods are beginning to move beyond auxiliary representation learning toward direct reconstruction. Heck et al. proposed a vision-transformer-based puzzle solver that models piece placement as a permutation learning problem and jointly learns inter-piece similarity and layout assignment through edge encoding and transformer modules \cite{heck2025vit}. Kim et al. further introduced FCViT, which predicts fragment coordinates in the target layout directly, thereby avoiding the combinatorial explosion of traditional permutation-based search \cite{kim2025fcvit}. These approaches indicate that the role of deep models in puzzle solving is shifting from representation learning tools toward direct solvers.
+
+%总体来看，基于视觉特征的匹配方法已经从依赖颜色、纹理和梯度的低层特征方法，逐步扩展到融合边界几何、学习型相似性建模以及 Transformer 表征的多层次框架。尽管如此，现有大多数方法仍主要面向规则拼图、方块拼图或标准化碎片设定；对于具有复杂不规则边界、真实噪声干扰以及后续机器人执行需求的系统性建模仍然不足。
+
+Overall, visual feature-based matching methods have evolved from low-level color-, texture-, and gradient-based strategies toward multi-level frameworks that integrate boundary geometry, learned compatibility modeling, and transformer-based representations. Nevertheless, most existing methods are still designed primarily for regular square puzzles or standardized fragment settings. Their ability to model complex irregular boundaries, real-world noise, and downstream robotic execution remains limited.
+
+%\subsection{机器人拼图与装配}
+\subsection{Robotic Puzzle Solving and Assembly}
+
+%与大量集中于视觉匹配与拼图重建算法的研究相比，将拼图求解与机器人操作紧密结合的工作仍然较为有限。早期工作已经尝试利用机器人完成拼图任务，并指出该问题不仅涉及视觉识别，还包括路径规划与操作控制等多个模块的协同设计\cite{4}。例如，相关研究通过构建拼图碎片的视觉表示，并结合机械系统实现拼图块的自动抓取与放置，初步验证了机器人执行拼图任务的可行性。
+
+Compared to extensive research on visual matching and puzzle reconstruction algorithms, work integrating jigsaw puzzle solving with robotic manipulation remains relatively limited. Early studies have investigated the use of robots for puzzle tasks, highlighting that the problem extends beyond visual recognition to include coordinated motion planning and manipulation control \cite{4}. For example, some works construct visual representations of puzzle fragments and integrate them with robotic systems to achieve automated pick-and-place operations, providing initial validation of robotic puzzle assembly.
+
+%近年来，随着视觉感知与机器人技术的发展，一些研究进一步将拼图匹配算法与机械臂控制相结合，提出了基于视觉的拼图自动组装系统\cite{5}。这类方法通常首先通过图像处理或匹配算法恢复拼图的整体布局，然后将拼图块的位姿信息映射到机器人操作空间中，从而实现自动化的拼图组装过程。此外，一些工作开始探索利用强化学习或模仿学习来优化操作策略，使机器人能够在不确定环境中完成拼图任务\cite{lee2021rlassembly}。
+
+In recent years, with advances in visual perception and robotics, several studies have further combined puzzle matching algorithms with robotic arm control, leading to vision-based automated puzzle assembly systems \cite{5}. These approaches typically first reconstruct the global puzzle layout using image processing or matching algorithms, and then map the estimated poses of puzzle pieces into the robot’s operational space to execute the assembly process. In addition, some works have explored reinforcement learning or imitation learning to optimize manipulation strategies, enabling robots to handle puzzle assembly under uncertainty \cite{lee2021rlassembly}.
+
+%从更广义的角度来看，拼图装配可以被视为机器人装配问题的一种典型形式，其核心在于将视觉感知结果转化为可执行的操作序列。在机器人装配领域，大量研究关注如何将视觉信息与操作策略结合，例如视觉引导抓取（vision-based grasping）\cite{mahler2017dexnet}以及基于任务规划的操作系统\cite{garrett2020pddlstream}。这些方法为拼图装配问题提供了重要的技术基础。
+From a broader perspective, puzzle assembly can be viewed as a representative instance of robotic assembly problems, where the key challenge lies in transforming perception outputs into executable action sequences. In the robotics literature, substantial work has been devoted to integrating perception and manipulation, such as vision-based grasping systems \cite{mahler2017dexnet} and task-and-motion planning frameworks \cite{garrett2020pddlstream}. These methods provide important foundations for robotic puzzle assembly.
+
+%与此同时，仿真环境在机器人拼图研究中发挥着越来越重要的作用。例如，TossingBot 等工作展示了在仿真中学习操作策略并迁移到真实系统的可能性\cite{zeng2020tossingbot}。MuJoCo 等物理仿真平台被广泛用于验证机器人操作流程，包括抓取、搬运与精细放置等关键步骤。在拼图任务中，仿真不仅可以用于验证视觉结果与执行策略之间的一致性，还可以用于分析系统在不同误差条件下的鲁棒性。
+Meanwhile, simulation environments are playing an increasingly important role in robotic puzzle research. For example, TossingBot demonstrates the feasibility of learning manipulation policies in simulation and transferring them to real-world systems \cite{zeng2020tossingbot}. Physics simulators such as MuJoCo are widely used to validate robotic manipulation pipelines, including grasping, transport, and precise placement. In puzzle-solving tasks, simulation not only serves to verify the consistency between perception outputs and execution strategies, but also enables systematic analysis of robustness under different error conditions.
+
+%总体而言，现有机器人拼图相关研究主要集中在“感知结果驱动执行”的范式，即先完成拼图重建，再进行操作执行。然而，这类方法通常缺乏对不同拼图规模下求解策略的系统性分析，也较少关注视觉匹配、全局组装与机器人执行之间的整体协同设计。此外，在复杂拼图场景下，机器人执行的稳定性与泛化能力仍有待进一步提升。因此，构建一个从视觉感知、拼图匹配到机器人执行的统一系统框架，对于推动拼图求解向真实机器人应用发展具有重要意义。
+Overall, existing work on robotic puzzle solving primarily follows a perception-to-execution paradigm, where the puzzle is reconstructed first and then executed. However, these approaches often lack systematic analysis of solution strategies across puzzle scales and rarely consider joint design of visual matching, global assembly, and robotic execution. Furthermore, robustness and generalization in complex puzzle scenarios remain open challenges. Therefore, developing a unified framework that integrates perception, matching, and execution is essential for advancing puzzle solving toward real robotic applications.
+\pagebreak
+
+\section{Methodology}
+
+\subsection{System Overview}
+
+%本系统旨在实现从拼图碎片输入到机器人执行拼图装配的完整闭环流程，其整体框架涵盖视觉感知、拼图匹配以及机器人执行三个主要模块。系统输入有两种，一是通过拼图生成软件生成的数字拼图碎片，二是通过相机对实体拼图进行拍照并导入系统。无论输入形式如何，所有拼图碎片均被统一转换为标准化图像格式，以便后续视觉处理与特征提取。
+
+The proposed system aims to construct an end-to-end pipeline that maps unordered puzzle fragments to executable robotic assembly actions. The overall framework consists of three main modules: visual perception, puzzle matching, and robotic execution (Fig.~\ref{fig:system_pipeline}). 
+
+The system supports two types of inputs: (1) digitally generated puzzle fragments and (2) images of physical puzzle pieces captured by a camera. All inputs are converted into a standardized image representation to ensure consistency in subsequent processing.
+
+
+\tagstructbegin{tag=Part}
+\begin{figure}[H]
+    \centering
+    \includegraphics[
+        width=0.92\textwidth,
+        alt={System pipeline for jigsaw puzzle solving, including vision processing, edge matching, global assembly, and robotic execution.}
+    ]{thesis_figures/pipeline1.pdf}
+    
+    \caption{Overview of the proposed jigsaw puzzle solving system. The pipeline consists of four main stages: vision processing, edge matching, global assembly, and robotic execution.}
+    \label{fig:system_pipeline}
+\end{figure}
+\tagstructend
+
+%在视觉处理阶段，系统首先对每个拼图碎片进行预处理，包括灰度化、轮廓提取以及背景去除等操作，从而获得清晰的拼图边界信息。在此基础上，利用基于监督学习训练得到的角点检测模型，对每个拼图碎片的四个角点进行识别。该模型基于人工标注的640个拼图碎片的角点数据进行训练，并结合轮廓几何特征对角点进行全局优化，从而保证角点检测的稳定性与一致性。随后，根据识别得到的角点信息，将每个拼图碎片划分为四条边，并对边界进行归一化处理，以构建统一的几何表示。
+
+In the visual processing stage, each puzzle fragment undergoes a series of preprocessing steps, including grayscale conversion, contour extraction, and background removal, to extract clean boundary representations. Based on this, a supervised learning-based corner detection model is employed to identify the four corner points of each fragment. The model is trained on a manually annotated dataset of 640 puzzle fragments and further refined using geometric contour constraints to improve robustness. Based on the detected corners, each fragment is segmented into four edges and normalized to form a consistent geometric representation.
+
+%在拼图匹配阶段，系统基于边界几何特征对任意两条边之间的兼容性进行评估。具体而言，通过对边界形状、长度比例以及曲率等信息进行综合建模，计算边对之间的匹配得分，并构建候选匹配关系图。在此基础上，系统针对不同规模的拼图问题采用不同的全局组装策略，但都保持着先匹配边界，再匹配内部的方法。对于小规模拼图（<= 200），采用多种全局优化算法进行拼接，并进行结果对比；对于大规模拼图(>200)，则采用分阶段的组装策略，保证准确性的同时提高计算效率。
+
+In the puzzle matching stage, the system evaluates the compatibility between arbitrary pairs of edges based on boundary geometric features. Specifically, a matching score is computed by boundary shape, relative length ratios, and curvature information, and a candidate matching graph is constructed. On this basis, different global assembly strategies are adopted for puzzles of different scales, while maintaining a consistent pipeline that prioritizes boundary matching before interior placement. For small-scale puzzles ($\leq 200$ pieces), multiple global optimization algorithms are applied and compared. For large-scale puzzles ($>200$ pieces), a staged assembly strategy is employed to improve computational efficiency and accuracy.
+
+%在机器人执行阶段，系统将拼图匹配结果转化为结构化的布局信息，包括每个拼图块的目标位置与朝向。随后，在 MuJoCo 仿真环境中构建包含双机械臂、拼图块模型以及顶视RGB-D相机的统一场景，并通过相机识别当前拼图块和其实际位置。系统利用相机标定参数将像素坐标转换为世界坐标，并结合逆运动学方法控制机械臂完成拼图块的吸取、搬运与放置操作，从而实现从视觉感知到物理执行的完整闭环流程。
+
+In the robotic execution stage, the puzzle reconstruction results are converted into structured layout information, including the target position and orientation of each puzzle piece. A simulation environment is built in MuJoCo, incorporating dual robotic arms, puzzle piece models, and a top-view RGB-D camera. The system detects the current positions of puzzle pieces using the camera and transforms pixel coordinates into world coordinates via camera calibration. Combined with inverse kinematics, the robotic arms are controlled to perform pick, transport, and placement actions, enabling the physical assembly process.
+
+%综上所述，本文构建了一个从拼图碎片处理、边界匹配到机器人执行的统一系统框架，实现了拼图求解问题在“感知—匹配—执行”三个层面的有机融合。
+
+In summary, the proposed system establishes a unified framework that integrates fragment processing, boundary-based matching, and robotic execution, achieving a coherent “perception–matching–execution” pipeline for jigsaw puzzle solving.
+
+\subsection{Vision Module}
+
+%视觉处理模块的目标是从输入的拼图碎片图像中提取稳定且具有判别能力的几何特征，为后续拼图匹配与组装提供可靠的输入。该模块主要包括图像预处理、角点检测以及边界提取与表示三个阶段。
+The goal of the vision module is to extract stable and discriminative geometric features from input puzzle fragment images, providing reliable inputs for subsequent matching and assembly. This module consists of three main stages: image preprocessing, corner detection, and boundary extraction and representation.
+
+%首先，在图像预处理阶段，系统对输入的拼图碎片图像进行标准化处理。对于不同来源的输入（SVG 渲染图像/真实拍摄图像），统一转换为灰度图，并通过阈值分割与形态学操作提取拼图块的主要轮廓区域。在此过程中，通过去除背景干扰并裁剪多余空白区域，使拼图块在统一尺寸的画布中居中对齐，从而提高后续特征提取的稳定性与一致性。
+In the image preprocessing stage, all input puzzle images are standardized. Regardless of the input source (SVG-rendered images or real captured images), they are converted into grayscale and processed using thresholding and morphological operations to extract the contour of each puzzle fragment. During the process, background noise is removed and redundant empty regions are cropped, ensuring that each fragment is centered and aligned within a normalized canvas. This normalization improves the stability and consistency of subsequent feature extraction.
+
+%其次是角点检测的过程。本文首先探索了多种基于几何特征的无监督方法。例如，通过对轮廓点进行均匀采样，并利用相邻点之间的斜率变化或切向向量来检测角点位置。该类方法基于角点处曲率变化显著的假设，在理想情况下能够定位候选角点。然而，在实际拼图碎片中，由于凸起与凹陷结构同样会产生较大的局部几何变化，导致该类方法容易产生大量误检点，从而影响角点定位的准确性。此外，本文还尝试通过对凸起与凹陷区域进行预处理，例如识别其起始与终止位置，并填平该区域，以减少干扰区域对角点检测的影响。然而，该方法对区域边界的定位精度较为敏感，在复杂形状下难以稳定工作。
+
+The next step is corner detection. This article first explores several unsupervised methods based on geometric features. Specifically, contour points are uniformly sampled, and candidate corners are detected using slope variations or tangent vector changes between neighboring points. These approaches rely on the assumption that corners correspond to regions of significant curvature change. However, they perform poorly on real puzzle fragments, where both protrusions and indentations introduce strong local geometric variations, leading to numerous false positives.
+
+To mitigate this issue, this article further investigates preprocessing strategies that explicitly handle protrusion and indentation regions, such as identifying their start and end points and locally flattening these regions. However, such methods are highly sensitive to boundary localization accuracy and tend to be unstable when dealing with complex shapes.
+
+%基于上述分析，本文最终采用基于监督学习的角点检测方法，该方法基于人工标注的拼图碎片角点数据进行训练，通过对轮廓点构造多维几何特征（位置、曲率以及局部方向信息等），利用分并利用基于直方图的梯度提升分类模型（Histogram-based Gradient Boosting, HGB）对候选点进行分类，并结合全局约束从候选点中解码出最优的四个角点位置。该过程能够有效避免局部噪声带来的误检问题，并保证角点在轮廓上的分布具有良好的几何一致性。
+Based on these observations, this article adopts a corner detection approach based on supervised learning. The model is trained on manually annotated corner data from puzzle fragments. For each contour point, multi-dimensional geometric features—including position, curvature, and local orientation—are constructed, and a Histogram-based Gradient Boosting (HGB) classifier is used to distinguish corner candidates. A global selection step is then applied to decode the optimal set of four corner points of all candidates, ensuring geometric consistency throughout the contour. This approach effectively suppresses false detections caused by local noise and ensures a stable and consistent corner distribution.
+
+%在边界提取阶段，系统根据检测得到的四个角点，将拼图轮廓划分为四条边界曲线。为了提高边界之间的可比性，首先对每条边进行端点裁剪，以去除角点附近的不稳定区域；随后对边界进行等弧长重采样，并在统一坐标系下进行归一化处理，从而得到具有一致表示形式的边界点序列。此外，系统根据边界相对于弦线的几何偏移特征，对每条边进行类型分类（如平边、凸边与凹边），并进一步为每个拼图块生成结构化的边界描述。
+In the boundary extraction stage, the puzzle contour is divided into four boundary curves based on the detected corner points. To improve comparability between boundaries, each edge is first trimmed near the endpoints to remove unstable regions around corners. The boundaries are then resampled using equal arc-length sampling and normalized within a unified coordinate system, resulting in consistent boundary representations. Furthermore, each edge is classified according to its geometric deviation from the chord line (flat, convex, or concave), and a structured boundary description is constructed for each fragment.
+
+%通过上述处理，每个拼图碎片最终被表示为由四条归一化边界曲线及其对应几何特征构成的结构化数据形式。该表示不仅能够保留拼图块的关键几何信息，还为后续边界匹配与全局组装提供了统一且鲁棒的输入基础。
+After these steps, each puzzle fragment is represented as a structured set of four normalized boundary curves along with their associated geometric features. This representation preserves essential geometric characteristics while providing a unified and robust input for subsequent boundary matching and global assembly.
+
+\subsection{Puzzle Matching Algorithm}
+
+%拼图匹配算法模块的目标是从局部几何信息出发，逐步恢复拼图块之间的邻接关系，并最终构建全局一致的拼图布局。整体框架可以分为两个层次：
+%1）通过边界几何特征计算拼图块之间的两两兼容性得分，并生成得分矩阵。
+%2）在该兼容性得分矩阵的基础上，通过全局优化策略恢复完整拼图结构。运用了典型的局部估计+全局优化的求解范式\cite{1,8}。
+The goal of the puzzle matching module is to recover adjacency relationships between fragments from local geometric information and to construct a globally consistent puzzle layout. The overall framework consists of two levels. First, pairwise compatibility scores are computed between puzzle-piece edges to form a compatibility graph. Second, a global assembly strategy is applied on top of this graph to recover the full puzzle layout. This design follows the general paradigm of local compatibility estimation combined with global optimization \cite{5540212,8}.
+
+%3.3.1 边匹配得分计算（Edge Compatibility Scoring）
+\subsubsection{Edge Compatibility Scoring}
+
+%在拼图求解问题中，如何准确评估两条边之间的匹配程度非常重要。传统方法通常基于颜色、纹理或梯度连续性来定义兼容性\cite{3}，而本系统主要基于拼图边界的几何信息构建边兼容性评分函数，以增强算法对轮廓主导型拼图的适应能力。
+An accurate evaluation of edge compatibility is critical for puzzle reconstruction. Unlike appearance-driven methods that rely mainly on color, texture, or gradient continuity \cite{3}, the proposed system focuses on boundary geometry, which is more suitable for irregular jigsaw pieces whose discriminative information is concentrated on the contour.
+
+%首先，在计算精细匹配得分之前，系统引入一系列先验约束对候选边对进行过滤。具体包括：同一拼图块内部的边不允许互相匹配；平边与非平边之间的组合直接排除；两条同为凸边（tab-tab）或同为凹边（blank-blank）的组合也被判为不兼容；此外，还对边长比例、弦长（即边界两端点之间的欧氏距离）以及局部尺度一致性进行初步筛选。这种基于结构约束的过滤策略可以显著减少搜索空间，并提高匹配效率\cite{2}。
+Let $e_a$ and $e_b$ denote two candidate edges represented by the normalized point sequences produced by the preceding vision module. Before fine-grained scoring, several hard filtering rules are applied to remove clearly infeasible pairs. First, two edges from the same puzzle piece are never matched. Second, flat edges are excluded from non-flat matching, and pairs with incompatible edge types such as tab--tab or blank--blank are rejected. Third, coarse geometric filtering is performed using the arc-length ratio and the chord-length ratio. In the current implementation, a pair is discarded if either ratio exceeds $1.8$. These rules substantially reduce the number of pairs that enter the more expensive registration stage \cite{2}.
+
+%在通过先验过滤后，系统对保留下来的候选边对计算精细几何匹配得分。其核心思想是通过边界曲线的刚体对齐来衡量两条边形状是否兼容。具体而言，对一条边的归一化点序列与另一条边的反向点序列进行对齐，并在多个候选重叠区间上搜索最佳对应关系，并采用 Kabsch 算法\cite{16}求解最优刚体变换，并计算对齐后的均方误差（RMSE）作为形状差异度量。这种基于曲线配准的匹配方式在处理复杂边界形状时具有良好的鲁棒性。
+After filtering, the geometric compatibility between two edges is evaluated by rigid curve alignment. For edge $e_a$, let $\mathbf{u}=\{u_i\}_{i=1}^{n}$ denote its normalized point sequence, and for edge $e_b$, let $\mathbf{v}=\{v_i\}_{i=1}^{n}$ denote the reversed normalized sequence. To account for residual endpoint uncertainty, the algorithm searches over a discrete shift window $d \in [-12,12]$. For each shift, the overlapping subsequences are extracted, subject to a minimum overlap of $\max(20,0.75n)$ points. A rigid transformation $(R,t)$ is then estimated by the Kabsch alignment procedure \cite{16}, and the shape discrepancy is measured by the root mean square error (RMSE):
+\[
+S_{\mathrm{shape}}(e_a,e_b)
+=
+\min_{d,R,t}
+\sqrt{
+\frac{1}{m_d}
+\sum_{i=1}^{m_d}
+\left\|Ru_i+t-v_i\right\|_2^2
+},
+\]
+where $m_d$ is the number of overlapping points under shift $d$. This term is the dominant component of the final compatibility score.
+
+%除形状对齐误差外，系统还进一步引入长度一致性与局部曲率一致性作为辅助约束。一方面，通过比较两条边的弧长、弦长及长度比值，抑制尺度明显不一致的边对；另一方面，通过比较对齐后局部区域内的离散曲率分布，增强对局部几何细节的约束能力。
+In addition to alignment error, the system also incorporates auxiliary constraints based on length consistency and local curvature consistency. First, arc length, chord length, and their ratios are compared to suppress scale-inconsistent matches. Second, local curvature distributions are evaluated after alignment to enforce geometric consistency at a finer scale.
+
+To suppress scale-inconsistent matches, a length-consistency term is introduced:
+\[
+S_{\mathrm{len}}(e_a,e_b)
+=
+0.8\left|\log\frac{L_a}{L_b}\right|
++
+0.2\left|\log\frac{C_a}{C_b}\right|,
+\]
+where $L_a$ and $L_b$ are the arc lengths of the two edges, and $C_a$ and $C_b$ are their chord lengths. This term penalizes pairs with similar local shape but inconsistent physical extent.
+
+A curvature-consistency term is also computed on the aligned overlap. For a point sequence $\mathbf{p}$, the discrete turning curvature at location $i$ is defined as
+\[
+\kappa_i
+=
+\operatorname{atan2}
+\left(
+(\mathbf{p}_i-\mathbf{p}_{i-1}) \times (\mathbf{p}_{i+1}-\mathbf{p}_i),
+(\mathbf{p}_i-\mathbf{p}_{i-1}) \cdot (\mathbf{p}_{i+1}-\mathbf{p}_i)
+\right).
+\]
+The curvature mismatch is then measured by the RMSE between the two signed curvature sequences after orientation reversal:
+\[
+S_{\mathrm{curv}}(e_a,e_b)
+=
+\operatorname{RMSE}\!\left(\kappa(\mathbf{u}),-\kappa(\mathbf{v})\right).
+\]
+If curvature cannot be reliably evaluated because the aligned overlap is too short, a fixed fallback penalty is used.
+
+The final edge compatibility score is computed as
+\[
+S_{\mathrm{total}}
+=
+0.80\,S_{\mathrm{shape}}
++
+0.15\,S_{\mathrm{len}}
++
+0.05\,S_{\mathrm{curv}}.
+\]
+Lower values indicate better compatibility. In addition to the raw score, a similarity value $\exp(-S_{\mathrm{total}})$ is stored for ranking. For the standard candidate graph used in the assembly stage, only the top-$k$ neighbors of each edge are retained, with $k=30$ in the current implementation.This strategy of constructing a candidate graph based on local compatibility is widely adopted in classical puzzle-solving frameworks \cite{5540212,9}.
+
+%综合上述因素，最终的边匹配得分由形状对齐项、长度一致性项、曲率项以及类型约束项加权构成，其中形状对齐项占主导地位。为了进一步控制计算复杂度，系统对每条边仅保留 top-k 个最优匹配候选，从而构建一个稀疏的边兼容性图，为后续全局组装提供输入。这种基于局部兼容性构建候选图的方法在经典拼图求解框架中被广泛采用\cite{1,9}。
+
+
+%3.3.2 基于匹配得分的全局组装（Global Assembly）
+\subsubsection{Global Assembly Framework}
+
+%在获得边匹配得分矩阵之后，拼图求解问题被转化为一个全局组合优化问题，即在满足结构约束的前提下，为每个拼图块分配位置与旋转，使整体匹配代价最小。由于该问题同时涉及块身份、相邻关系、旋转状态与布局一致性，因此具有显著的组合复杂性，通常需要结合启发式策略与全局一致性约束进行求解\cite{8,9}。
+Given the pairwise edge scores, puzzle solving is formulated as a constrained layout optimization problem. Let $\mathcal{S}$ denote the set of puzzle slots, and let each assignment be written as $x_s=(p,r)$, where $p$ is the piece identity and $r \in \{0,1,2,3\}$ is the rotation. For two neighboring slots $s$ and $t$, the assembly-stage pairwise cost is defined as
+\[
+C(x_s,x_t)
+=
+S_{\mathrm{total}}(e_s,e_t)
++
+\pi_{\mathrm{type}}(e_s,e_t)
++
+0.08\left|\log\frac{\ell_s}{\ell_t}\right|,
+\]
+where $e_s$ and $e_t$ are the contacting edges induced by the current rotations, $\pi_{\mathrm{type}}$ is an additional type penalty used during layout search, and $\ell_s,\ell_t$ are the corresponding edge lengths. The total layout score is then computed by summing all horizontal and vertical adjacency costs:
+\[
+E(X)=\sum_{(s,t)\in\mathcal{N}} C(x_s,x_t),
+\]
+where $\mathcal{N}$ is the set of adjacent slot pairs. In the implementation, this score is further decomposed into a boundary score and an interior score in order to analyze whether reconstruction errors mainly originate from the perimeter stage or from the interior stage.
+
+%针对这一问题，本文采用统一的两阶段组装框架。对于小规模与中等规模拼图，系统采用边框优先（perimeter-first）的分阶段组装策略：首先，根据拼图块的边类型，将角块与边框块优先分配到外层结构中，从而恢复拼图的外层边界。随后，在已确定的边框约束下，对内部区域进行逐步填充与局部修复，提升边框结构的整体一致性\cite{8,9}。
+
+%具体而言，在边框阶段，算法的核心任务是将角块和边框块分配到外层 perimeter 槽位中，并恢复其顺时针排列顺序。由于边框求解直接决定了整体形状、外边界完整性以及内部槽位的可行性，因此该阶段通常对最终质量影响较大。边框阶段结束后，系统进入内部填充阶段，根据已确定的外框和边匹配得分，逐步为内部网格分配拼图块与旋转，并对高代价区域进行必要的替换、回溯和局部修正。该过程本质上是一种结合局部最优选择与全局结构约束的启发式构建方法，有效缓解了局部误匹配对整体结构的影响。
+All small- and medium-scale methods in this work follow a perimeter-first two-stage framework. In the first stage, pieces classified as corners and borders are assigned to perimeter slots to recover the outer ring of the puzzle. In the second stage, the interior slots are filled under the constraints imposed by the recovered boundary. During this process, an outward-flat orientation penalty is used to discourage invalid rotations, and local slot evaluation is based on the average compatibility with already placed neighbors. Candidate interior placements are generated from neighboring assignments using the retained edge-candidate lists, so the search remains guided by local geometric consistency rather than by exhaustive permutation search.
+
+\subsubsection{Compared Assembly Strategies for Small and Medium Puzzles}
+
+%在小规模与中等规模拼图上，本文比较了五种全局装配策略：paper、hybrid、proposed、sparse和ann。它们共享同一套前端视觉匹配输出和边匹配得分矩阵，但在边框求解方式、候选关系图构建方式以及内部填充机制上存在差异。
+For small- and medium-scale puzzles, five global assembly strategies are compared: \textit{paper}, \textit{hybrid}, \textit{proposed}, \textit{sparse}, and \textit{ann}. All five variants share the same low-level edge representation and the same compatibility scoring function. Their differences arise from the candidate graph used for assembly, the perimeter solver, and the second-stage interior completion strategy.
+
+\paragraph{paper}
+%paper 方法对应一条更偏全局搜索的标准两阶段装配路线。在第一阶段，系统使用更重的边框求解器构造 perimeter。具体而言，该过程不仅基于边框块之间的匹配得分建立代价关系，还会生成候选边框环，并结合槽位约束、顺时针排列顺序以及局部修复策略反复更新边框布局。随后，在第二阶段，paper 方法使用基于 k-best 候选的内部填充策略，在每个内部位置上保留多个候选块与旋转，并结合局部修复与重新评估机制逐步降低整体代价。因此，paper 方法可以看作是一种\textbf{全局约束更强、搜索更充分、但计算开销较高}的基线方法。
+The \textit{paper} method is the most search-intensive baseline. In the perimeter stage, it first constructs a directional boundary transition matrix between boundary pieces. This matrix is built by testing outward-flat hypotheses and evaluating clockwise boundary transitions using shape-dominant compatibility costs. Based on this matrix, the algorithm generates multiple candidate perimeter cycles using nearest-neighbor initialization, $2$-opt refinement, and stochastic restarts. In parallel, it also performs a slot-aware beam search under hard corner-slot constraints. For each candidate cyclic order, the piece rotations around the perimeter are assigned by dynamic programming while enforcing flat-side and corner-slot consistency.
+
+After a candidate perimeter layout is obtained, each seam is evaluated and classified as correct, incorrect, or undecidable. This classification is then fed back to the boundary transition matrix: reliable seams are reinforced, incompatible seams are suppressed, and row/column exclusion is applied to lock highly confident matches. The perimeter solver iterates between cycle generation, slot-constrained assignment, seam classification, and matrix update until convergence or until the search budget is exhausted.
+
+In the second stage, \textit{paper} uses a $k$-best interior search. Multiple partial layouts are maintained in a beam, and at each step several candidate piece--rotation pairs are considered for the next interior slot. The best layout is selected according to accumulated local costs. Therefore, \textit{paper} emphasizes global consistency and relatively exhaustive search, but at the cost of significantly higher runtime.
+
+\paragraph{hybrid}
+%hybrid 方法继承了 paper 在边框阶段的求解策略，即仍使用 paper 风格的边框恢复机制，以保证边界结构的稳健性；但在内部阶段，它不再使用较重的 k-best interior 搜索，而是采用更轻量的逐步填充与局部修复策略完成内部布局恢复。hybrid 的核心思想是：在边框阶段保持稳定，在内部阶段追求效率。因此，它在方法结构上可以理解为“稳健边框 + 轻量内部填充”的折中方案。实验中，hybrid 往往能够在保持与 paper 接近的拼接质量的同时，获得更好的运行效率，因此在小中规模场景下可以视为一个稳健且实用的基线。
+The \textit{hybrid} method uses exactly the same perimeter solver as \textit{paper}, so boundary recovery remains strong and globally constrained. Its difference lies in the second stage. Rather than stopping after the basic $k$-best interior initialization, \textit{hybrid} continues with a lightweight refinement pipeline composed of greedy interior completion, removal and reinsertion of high-cost interior slots, and local rotation refinement. Therefore, \textit{hybrid} should be understood as a \textit{paper}-style perimeter solver followed by a more efficient second-stage repair process, rather than as a complete replacement of the $k$-best strategy.
+
+\paragraph{proposed}
+%proposed 方法是本文主推的高效率装配路线。在第一阶段，它采用更局部化的 perimeter greedy 边框构造策略，即沿着边框槽位顺序逐步选择当前最优候选块，而不进行像 paper 那样更重的候选环搜索。在第二阶段，proposed 同样采用轻量级的逐步填充与局部修复机制，以尽量减少搜索与回溯带来的额外开销。需要指出的是，当前实现中的 proposed 方法并非无条件坚持局部贪心：当初始边框解的质量低于设定阈值时，系统会自动触发质量门控，并回退到 paper 的边框求解器，从而避免由于早期贪心错误导致整体布局崩溃。因此，proposed 的本质是\textbf{局部高效求解为主、必要时允许全局稳健回退}的混合式设计。
+The \textit{proposed} method is the main efficiency-oriented variant in this work. In the perimeter stage, it uses a localized greedy solver. Starting from each feasible corner initialization, pieces are assigned sequentially along the perimeter slots by selecting the currently best piece--rotation pair according to local edge compatibility and outward-orientation consistency, without performing the heavier loop search used by \textit{paper}. After a complete perimeter is obtained, its quality is evaluated by the number of incompatible seams and the average perimeter cost. If the initial perimeter is not sufficiently reliable, the algorithm automatically falls back to the \textit{paper} perimeter solver. In the current implementation, this fallback is triggered when the number of incompatible seams exceeds $2$ or when the average perimeter cost is greater than $0.08$.
+
+After perimeter construction, \textit{proposed} applies the same second-stage pipeline as \textit{hybrid}, namely $k$-best interior initialization, greedy completion, high-cost slot repair, and local rotation refinement. As a result, \textit{proposed} is best characterized as a fast greedy-first solver with a robust global fallback mechanism.
+
+\paragraph{sparse}
+%sparse 方法的主要特点不是改变边框或内部搜索器本身，而是在进入全局组装之前，先对候选边关系图进行稀疏化处理。具体而言，系统仅保留高置信度或 best-buddy 风格的候选边关系，以构建一个更稀疏的候选图，然后在该图上继续执行 paper 风格边框求解与轻量级内部填充。其理论动机是：通过预先压缩候选关系图，可以减少错误候选边对全局装配的干扰，并降低后续搜索空间。然而，这种方法也引入了额外的预处理和图筛选成本，因此 sparse 更像是一种“候选图压缩版”的装配方法。
+The \textit{sparse} method does not primarily modify the global solver itself. Instead, it compresses the candidate graph before assembly. For each edge, only a small subset of promising neighbors is retained according to a best-buddy style pruning rule. In the current implementation, at most six neighbors are preserved per edge. Preference is given to the top-ranked candidates, mutual best-buddy pairs, candidates whose scores are within a small absolute margin of the best score, and candidates that remain sufficiently better than the second-best alternative. After this pruning step, assembly is still performed using the \textit{paper} perimeter solver and the same second-stage refinement pipeline as \textit{hybrid}. Thus, \textit{sparse} is more accurately described as a candidate-graph compression variant than as a fundamentally different layout optimizer.
+
+\paragraph{ann}
+%ann 方法在总体框架上与 sparse 类似，但其候选压缩方式并非基于图结构稀疏化，而是基于边描述子的近邻检索机制。具体而言，对于每条边，系统先通过描述子空间中的近邻搜索构建一个较小的候选短名单（shortlist），然后再在这些 shortlist 基础上完成边框恢复与内部填充。因此，ann 的主要思想是用检索机制替代全量候选比较，以期降低边对搜索的代价。理论上，如果短名单具有较高召回率，那么后续全局组装可以在更小的候选空间内运行。但在当前项目中，ann 更适合作为一种检索增强型对照策略，而不是默认主方法。
+The \textit{ann} method also modifies the candidate graph, but it does so through descriptor-based retrieval rather than best-buddy pruning. Each non-flat edge is represented by a compact descriptor constructed from resampled boundary geometry. In the current implementation, this descriptor consists of resampled height values, their first-order differences, and several global edge statistics. For each source edge, compatible target edges are first shortlisted in descriptor space, and only the best retrieved neighbors are retained for the assembly graph. The final shortlist size is $10$ per edge, with an over-query factor of $4$ before final pruning.
+
+Importantly, \textit{ann} does not replace the earlier edge-scoring stage. Instead, it uses descriptor retrieval to construct a smaller candidate graph, and whenever an exact compatibility score is already available, that exact score is reused during ranking. The resulting assembly is then performed using the \textit{paper} perimeter solver and the same second-stage refinement pipeline as \textit{hybrid}. Therefore, \textit{ann} should be regarded as a retrieval-enhanced candidate-selection variant rather than as a completely independent assembly framework.
+
+%综上，paper、hybrid、proposed、sparse和ann的差异不在于前端视觉特征，而在于它们如何利用相同的边匹配得分矩阵组织边框、填充内部、压缩候选空间以及修复局部错误。也正因如此，实验中不同方法之间的性能差异，可以更直接地解释为\textbf{全局装配策略差异}，而不是前端匹配模型差异。
+Overall, the differences among \textit{paper}, \textit{hybrid}, \textit{proposed}, \textit{sparse}, and \textit{ann} do not arise from different front-end visual features. Instead, they arise from different ways of organizing perimeter recovery, candidate compression, interior completion, and local refinement on top of the same underlying edge compatibility model.
+
+\subsubsection{Large-Scale Assembly Strategy}
+
+%当拼图规模进一步增大时，直接沿用小中规模的 perimeter-first 两阶段方法往往会遇到明显的搜索空间膨胀和误差累积问题。尤其在数百块乃至近千块规模下，局部贪心决策的早期误差会更难在后续阶段被修正，而重搜索方法虽然理论上更稳健，却会带来极高的计算开销。因此，对于大规模拼图，本文采用更保守且更强调结构约束的专用求解策略。
+As the puzzle size further increases, directly applying the perimeter-first two-stage strategy used for small- and medium-scale puzzles often leads to a substantial expansion of the search space and stronger error accumulation. In particular, for puzzles with hundreds or even nearly a thousand pieces, early mistakes introduced by local greedy decisions become increasingly difficult to correct at later stages. Although more exhaustive search strategies are theoretically more robust, they also incur much higher computational cost. Therefore, for large-scale puzzles, this work adopts a dedicated assembly strategy that is more conservative and places stronger emphasis on structural constraints.
+
+%其核心思路仍然是先恢复边框，再恢复内部，但在实现上进行了两方面加强。首先，在边框阶段，系统使用更强的边框约束和更稳健的边框候选筛选机制，以尽量保证大图外层结构的正确性。其次，在内部组装阶段，系统不再简单依赖单路径逐步填充，而是采用更偏 frontier/k-best 风格的多候选探索机制，在多个候选布局之间保留并行分支，从而降低单个早期错误对整个解的破坏性影响。
+The core idea still follows a boundary-first then interior-reconstruction process, but it is strengthened in two aspects. First, in the perimeter stage, the system uses stronger boundary constraints and more robust boundary-candidate evaluation to improve the reliability of the recovered outer frame. In the current implementation, this includes denser exact rescoring among non-flat boundary edges and a more conservative paper-style perimeter solver with a larger search budget. Second, in the interior assembly stage, the method no longer relies only on a single-path incremental filling process. Instead, it adopts a frontier- or $k$-best-style multi-candidate exploration strategy, in which multiple partial layouts are preserved and expanded in parallel. This reduces the destructive effect that a single early error may have on the final solution.
+
+%这种大规模策略的核心特征在于：它不再试图仅靠局部贪心维持整幅拼图的一致性，而是通过显式保留多个候选路径和加强全局结构约束，来提高大规模情况下的求解稳定性。虽然这类方法在实现上通常更复杂，但在大规模问题中具有更好的鲁棒性，也是本文针对大图拼图所采用的主要装配路线。
+The key characteristic of the large-scale strategy is that it does not attempt to maintain global consistency solely through local greedy decisions. Instead, it improves robustness by explicitly preserving multiple candidate branches and by strengthening global structural constraints, especially in the boundary stage. After the multi-candidate interior exploration, additional greedy completion, high-cost slot repair, and local rotation refinement are applied to further improve the final layout. Although this type of method is more complex and computationally heavier, it provides better stability for large-scale puzzles and therefore serves as the main assembly route for large instances in this work.
+
+%综上所述，本文的拼图匹配算法模块通过将局部几何匹配与全局结构优化相结合，在不同拼图规模下采用了不同的装配策略：对于小中规模问题，更强调效率与两阶段启发式装配；对于大规模问题，则采用更保守、更强调结构一致性和多候选保留的专用求解框架。基于这一统一框架，本文进一步在实验部分中比较不同全局装配策略在运行时间、可扩展性和拼接质量方面的表现。
+In summary, the proposed puzzle matching module combines local geometric matching with global structural optimization, and adopts different assembly strategies depending on the puzzle scale. For small- and medium-scale problems, the focus is on efficiency through a two-stage heuristic assembly process. For large-scale problems, a more conservative framework is used, emphasizing structural consistency and multi-candidate preservation. Based on this unified framework, the experimental section further compares different global assembly strategies in terms of runtime, scalability, and reconstruction quality.
+
+\subsection{Robotic Execution in MuJoCo}
+
+%在完成拼图的视觉匹配与全局组装之后，系统进一步在 MuJoCo 仿真环境中对拼图执行过程进行验证，从而实现从感知到执行的完整闭环。该模块的核心目标是将视觉模块输出的拼图布局结果映射为机器人可执行的操作序列，包括拼图块的定位、抓取以及放置过程。
+After completing visual matching and global assembly, the system further validates the puzzle execution process in the MuJoCo simulation environment. The main goal of this module is to map the puzzle layout obtained from the vision module into executable robot actions, including piece localization, grasping, and placement.
+
+%首先，在仿真环境中建立拼图任务场景。系统在 MuJoCo 中构建包含拼图块、操作平台、双臂机械臂以及深度相机的仿真环境，以模拟拼图装配任务的基本执行条件。其中，每个拼图块均以刚体形式建模，并具有独立的位姿信息。拼图块的初始位置可由视觉输入或预设分布生成，而目标位置则由拼图匹配算法输出的全局布局结果确定。
+First, a puzzle task environment is constructed in simulation. An environment is set in MuJoCo that includes puzzle pieces, a working platform, dual robotic arms, and a depth camera to simulate the basic execution conditions of the puzzle assembly task, as shown in Fig.\ref{fig:mujoco_environment}. Each puzzle piece is modeled as a rigid body with its own pose. The initial positions of the pieces are either provided by the vision input or generated from predefined distributions, while the target positions are determined by the global layout produced by the puzzle matching algorithm.
+
+\tagstructbegin{tag=Part}
+\begin{figure}[H]
+    \centering
+    \includegraphics[
+        width=0.82\textwidth,
+        alt={MuJoCo simulation environment for robotic puzzle assembly, including a top-view RGB-D camera, dual robotic arms with suction grippers, a puzzle piece, and a work platform.}
+    ]{thesis_figures/simulation_environment1.pdf}
+    \caption{MuJoCo simulation environment for robotic puzzle assembly.}
+    \label{fig:mujoco_environment}
+\end{figure}
+\tagstructend
+
+%其次，系统通过视觉感知模块获取当前拼图块在工作空间中的位姿信息。在仿真中，这一过程可以通过直接读取环境中的状态信息实现，也可以模拟相机观测过程，通过图像坐标与世界坐标之间的映射关系完成位姿估计。该步骤的关键在于建立拼图块在图像坐标系与机器人操作坐标系之间的一致性，从而确保后续操作的准确性。
+Next, the system obtains the current poses of puzzle pieces in the workspace through the perception module. In simulation, this is achieved either by directly accessing the environment state or by simulating camera observations and estimating poses through image-to-world coordinate mapping. The key requirement in this step is to ensure consistency between the image and robot coordinate systems, so that subsequent actions can be executed accurately.
+
+%在获得拼图块的当前位姿与目标位姿后，系统将拼图匹配结果转化为具体的操作序列。对于每一个待放置的拼图块，依次执行“抓取—移动—放置”的基本操作流程。具体而言，机械臂首先移动至拼图块上方的预抓取位置，并沿垂直方向下降至接触位置，通过吸盘或末端执行器实现对拼图块的抓取；随后，机械臂将拼图块从初始位置抬起，并沿规划路径移动至目标位置上方；最后，机械臂下降并释放拼图块，使其完成放置。
+After obtaining the current and target poses of each puzzle piece, the system converts the matching results into a sequence of executable actions. For each piece, a standard grasp–transport–place procedure is performed. Specifically, the robotic arm moves to a pre-grasp position above the piece, descends to grasp it, then lifts and transports it along a planned path to the target location. Finally, the arm descends and releases the piece to complete the placement.
+
+%在运动控制方面，系统采用基于关键位姿的轨迹规划方式，将每个操作步骤分解为若干关键点（waypoints），并在这些关键点之间进行插值生成平滑轨迹。该方法能够在保证运动稳定性的同时简化控制复杂度。此外，为避免拼图块之间发生碰撞或干涉，系统在路径规划过程中引入简单的空间约束，例如限制机械臂在安全高度以上移动，或在放置阶段采用垂直下降策略。
+For motion control, the system uses a waypoint-based trajectory planning method. It decomposes each operation into a sequence of key poses, and generates smooth trajectories through interpolation between them. This approach simplifies control while maintaining motion stability. In addition, to avoid collisions or interference between puzzle pieces, the system also introduces simple spatial constraints during path planning, such as maintaining a safe height during movement and using vertical descent during placement.
+
+%为了提高执行过程的稳定性，系统还对拼图块的放置过程进行了简单的误差处理。例如，在放置阶段允许小范围的位置调整，以补偿视觉估计误差或运动误差带来的偏差。同时，通过控制末端执行器的接触方式（如缓慢下降），减少拼图块在放置过程中的滑动或偏移。
+To improve execution stability, simple error handling is incorporated during placement. Small position adjustments are allowed to compensate for errors from visual estimation or motion execution. In addition, controlled end-effector contact (e.g., slow descent) reduces sliding or misalignment of puzzle pieces during placement.
+
+%通过上述流程，系统实现了从视觉匹配结果到机器人执行动作的完整映射，并在 MuJoCo 仿真环境中验证了拼图任务的可执行性。该模块不仅展示了拼图求解算法在实际操作场景中的应用潜力，也为后续向真实机器人系统的迁移提供了基础。
+Through this process, the system maps visual matching results to executable robotic actions and validates the feasibility of puzzle assembly in the MuJoCo simulation environment. This module demonstrates the practical applicability of the proposed approach and provides a foundation for future deployment on real robotic systems.
+
+\pagebreak
+
+\section{Experiments and Evaluation}
+
+%为了系统性评估本文所提出拼图求解框架的性能，实验从视觉匹配能力、全局拼图组装效果以及机器人仿真执行三个层面展开。实验数据主要来源于两类：一类为基于拼图生成工具随机生成的 SVG 拼图碎片，另一类为通过逐块拍照采集得到的真实拼图图像数据。该数据设置兼顾了受控环境与真实场景，有助于全面评估方法的泛化能力。
+To systematically evaluate the performance of the proposed puzzle solving framework, experiments are conducted from three aspects: visual matching capability, global puzzle assembly performance, and robotic execution in simulation. The experimental data are mainly drawn from two sources: \\
+(1) SVG puzzle fragments randomly generated by a puzzle generation tool;\\
+(2) Real puzzle images collected by photographing individual pieces. \\
+This data setup covers both controlled and real-world scenarios, enabling a more comprehensive evaluation of the method’s generalization ability.
+
+%在数据预处理过程中，所有 SVG 拼图碎片均被统一转换为 JPG 图像，以模拟真实视觉输入场景，并保证感知模块输入形式的一致性。随后，在不同拼图规模下对系统进行测试，包括 50、100、200、500 以及 1000 片等多种设置。对于每种规模，随机生成 10 组拼图实例进行重复实验。此外，还选取 2 组真实拼图进行拍照采集，并输入系统进行识别与匹配，以验证方法在实际应用场景中的有效性。
+During data preprocessing, all SVG puzzle fragments are converted into JPG images to simulate realistic visual input and ensure consistency in the perception module. The system is then tested on different puzzle scales, including 50, 100, 200, 500, and 1000 pieces. For each scale, 10 puzzle instances are randomly generated for repeated experiments. In addition, two sets of real puzzle data are collected through photography and used to evaluate system performance in practical scenarios.
+
+%需要指出的是，不同算法之间的对比主要集中在全局组装阶段，而视觉匹配与几何特征提取模块在不同实验设置中保持一致。因此，本章首先分析视觉匹配模块在不同规模下的复杂度与稳定性表现，随后重点比较不同组装策略在效率与重建质量上的差异，最后通过仿真实验验证系统整体流程的可执行性。
+The comparison among different methods is mainly focused on the global assembly stage, while the visual matching and geometric feature extraction modules remain the same across all experimental settings. 
+Therefore, this section first analyzes the complexity and stability of the visual matching module under different scales, then compares the efficiency and reconstruction quality of different assembly strategies, and finally validates the overall system through robotic simulation.
+
+%实验结果表明，所提出的方法在不同规模及不同数据来源下均能够稳定完成拼图重建任务。在小规模与中等规模拼图中，系统表现出较高的效率与一致性；在大规模拼图场景中，通过引入针对性的策略，方法仍能够具备较好的求解能力。并在小中规模拼图中表现出良好的效率与一致性，在大规模拼图中则通过专用策略实现了可扩展求解。
+The experimental results show that the proposed method can stably complete puzzle reconstruction tasks under different scales and data sources. For small and medium-scale puzzles, the system achieves good efficiency and consistent performance. For large-scale puzzles, the method remains effective by adopting specialized strategies, demonstrating its scalability under more challenging conditions.
+
+\subsection{Visual Matching Evaluation}
+
+%视觉匹配模块的主要目标是基于拼图块的局部几何特征，建立可靠边之间的兼容性关系，为后续全局组装提供高质量候选输入。该模块包括边界提取、角点检测、边类型识别以及匹配得分计算等步骤，其性能对整体拼图重建效果具有基础性影响。由于不同组装算法共享相同的匹配结果，本节重点分析视觉匹配阶段的复杂度特性与候选筛选能力，而非多算法之间的性能差异。
+The main objective of the visual matching module is to establish reliable compatibility relationships between puzzle edges based on local geometric features. These relationships provide high-quality candidate inputs for subsequent global assembly. This module includes several steps, such as boundary extraction, corner detection, edge type classification, and matching score computation. Its performance plays a fundamental role in the overall puzzle reconstruction process. Since different assembly algorithms share the same matching results, this section focuses on analyzing the computational complexity and candidate filtering capability of the visual matching stage, rather than comparing performance across different algorithms.
+
+%在复杂度分析方面，对于包含 \(N\) 个拼图块的任务，其总边数为 \(E = 4N\)，潜在匹配边对数量呈二次增长趋势。实验中定义候选边对总数为 \(P_{total}\)，实际参与评分的边对数量为 \(P_{scored}\)，并通过候选保留率 \(R_{scored} = P_{scored} / P_{total}\) 衡量前端剪枝效率。
+From a complexity perspective, for a puzzle with \(N\) pieces, the total number of edges is \(E = 4N\), and the number of potential edge pairs grows quadratically. In experiments, the total number of candidate edge pairs is denoted as \(P_{total}\), and the number of edge pairs actually evaluated is denoted as \(P_{scored}\). The candidate retention ratio is defined as \(R_{scored} = P_{scored} / P_{total}\), which is used to measure the effectiveness of the front-end pruning process.
+
+\tagstructbegin{tag=Part}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth,alt={Log-scale line chart showing raw candidate edge pairs P-total and pruned scored pairs P-scored versus the number of puzzle pieces for additional puzzle sizes}]{
+        thesis_figures/experiment1_cut.pdf
+    }
+    \caption{Candidate pair growth before and after pruning for additional puzzle sizes.}
+    \label{fig:candidate_pair_growth_before_after_pruning}
+\end{figure}
+\tagstructend
+
+%实验结果表明，随着拼图规模的增加，候选边对总数\(P_{total}\)呈现组合爆炸式增长，在中大规模拼图中可达到百万量级。然而，通过引入同块排斥（避免同一拼图块内部边匹配）、平边约束（利用边界直边特性）及边类型不兼容（限制凸-凸或凹-凹匹配）等剪枝策略，实际参与评分\(P_{scored}\)的边对数量显著降低，从而有效控制了匹配计算的实际开销，使系统能够在可接受时间内完成处理。
+The experimental results, as shown in Fig.~\ref{fig:candidate_pair_growth_before_after_pruning}, indicate that as the size of the puzzle increases, the total number of candidate edge pairs \(P_{total}\) grows rapidly and can reach the order of millions for medium- and large-scale puzzles. 
+
+However, by introducing pruning strategies such as intra-piece exclusion (preventing edges of the same piece from being matched), flat-edge constraints, and edge-type incompatibility (disallowing convex–convex or concave–concave matches), the number of edge pairs evaluated \(P_{scored}\) is significantly reduced. This effectively controls the computational cost and allows the system to operate within a reasonable runtime.
+
+%进一步分析发现，候选保留率 \(R_{scored}\) 随拼图规模的增加呈上升趋势。这一现象说明，当拼图规模扩大时，仅依赖局部几何特征与边类型约束的剪枝能力逐渐减弱，导致更多候选边对进入后续评分阶段，从而增加后续全局组装的搜索负担。
+The results also show that the candidate retention ratio \(R_{scored}\) increases as the puzzle size grows. This indicates that the effectiveness of pruning based on local geometric features and edge-type constraints gradually decreases for larger puzzles, allowing more candidate pairs to enter the scoring stage and increasing the burden on the subsequent global assembly process.
+
+%在匹配质量方面，本文采用基于几何对齐的评分方法，通过综合考虑形状一致性、长度一致性、曲率分布以及边类型约束，对边对关系进行评分。实验结果显示，在所有测试数据（包括随机生成拼图与真实拍摄拼图）上，视觉匹配模块均能够稳定生成一致的高质量候选边关系，未出现因匹配错误导致的明显重建失败。
+In terms of matching quality, this paper adopts a geometry-based scoring method that evaluates edge compatibility by considering shape consistency, length consistency, curvature distribution, and edge-type constraints. The experimental results show that, across all tested datasets, the visual matching module consistently produces stable and high-quality candidate edge relationships, without causing noticeable reconstruction failures.
+
+%需要强调的是，在当前系统中，边匹配模块并不是最终性能差异的主要来源。视觉匹配模块本质上作为高质量候选生成器，其稳定性为后续算法的有效运行提供了关键支撑。
+It is important to note that, in the current system, the edge matching module is not the primary source of performance differences across methods. The visual matching module essentially acts as a high-quality candidate generator, and its stability provides critical support for the effectiveness of subsequent algorithms.
+
+%综上所述，本文所采用的基于几何特征的视觉匹配方法，在不同拼图规模与不同数据来源下均表现出良好的稳定性与可扩展性，为拼图求解系统的整体性能奠定了坚实基础。
+In summary, the geometry-based visual matching method adopted in this work demonstrates good stability and scalability across different puzzle sizes and data sources, providing a reliable foundation for the overall system performance.
+
+\subsection{Puzzle Assembly Evaluation}
+
+%在完成视觉匹配之后，拼图求解问题被转化为基于边匹配关系的全局组装问题。本节主要评估不同组装策略在拼图重建任务中的性能表现，包括运行时间、可扩展性以及整体拼接质量。
+After completing visual matching, the puzzle solving problem is formulated as a global assembly problem based on edge compatibility relationships. This section evaluates the performance of different assembly strategies in puzzle reconstruction, including runtime, scalability, and overall reconstruction quality.
+
+%需要特别说明的是，在当前系统中，不同方法之间的主要差异体现在全局组装阶段，而视觉匹配结果在各算法中保持一致。因此，本节实验是在统一匹配输入的前提下，对不同组装策略进行对比，其差异可以更直接地归因于边框恢复方式、候选压缩机制以及内部区域填充策略的不同。
+The main differences among the compared methods lie in the global assembly stage, while the visual matching results remain consistent across all methods.
+Therefore, the comparisons in this section are conducted under a unified matching input, and performance differences can be directly attributed to differences in perimeter reconstruction, candidate compression, and interior filling strategies.
+
+\paragraph{Evaluation Metrics}
+
+%为了全面评估不同组装算法在拼图重建任务中的性能，本文从计算效率、拼接质量以及整体正确性三个方面构建评价指标体系。
+To comprehensively evaluate the performance of different assembly algorithms, three types of metrics are considered: computational efficiency, reconstruction quality, and overall correctness.
+
+%首先，在计算效率方面，采用组装总时间 \(T_{assembly}\) 衡量从边匹配结果生成完整拼图布局所需的总计算开销。同时，引入单块平均时间
+% \[
+% t_{piece}=\frac{T_{assembly}}{N},
+% \]
+%其中 \(N\) 表示拼图块总数，用于分析算法在不同规模下的平均求解代价以及规模扩展趋势。
+First, in terms of computational efficiency, this paper uses the total assembly time \(T_{assembly}\) to measure the total computational cost from the edge matching results to the final puzzle layout. In addition, the average time per piece is defined as
+\[
+t_{piece} = \frac{T_{assembly}}{N},
+\]
+where \(N\) denotes the total number of puzzle pieces. This metric is used to analyze the average computational cost and scalability under different puzzle sizes.
+
+%其次，在拼接质量方面，定义总代价 \(S_{total}\) 作为整体组装质量指标。该值越低，表示最终布局与边匹配约束越一致。为了进一步分析不同结构区域的行为，本文将总代价拆分为边框代价 \(S_{boundary}\) 与内部区域代价 \(S_{interior}\)。其中，\(S_{boundary}\) 反映边框恢复阶段的质量，\(S_{interior}\) 则反映内部填充阶段的误差积累情况。通过这两个指标，可以更细致地分析算法是主要失效于边框阶段，还是失效于内部组装阶段。
+Second, for reconstruction quality, the total cost \(S_{total}\) is used as a global quality metric, where a lower value indicates better consistency with edge matching constraints. To further analyze performance in different regions, the total cost is decomposed into boundary cost \(S_{boundary}\) and interior cost \(S_{interior}\). The boundary cost reflects the quality of perimeter reconstruction, while the interior cost reflects error accumulation during interior filling. These metrics allow a more detailed analysis of whether errors originate from the boundary stage or the interior stage.
+
+%最后，在正确性评估方面，本文同时考虑标准成功率（success rate）与 transform-aware 成功率。标准成功率要求每块拼图在最终结果中的位置与方向均与参考解完全一致，因此判定标准较严格。本文在大规模实验中进一步采用 transform-aware success rate，对允许全局刚体变换或方向一致性变换后的结果进行评估，从而更准确地反映拼图在结构恢复层面的真实性能。
+Finally, for the correctness evaluation, both the standard success rate and the transform-aware success rate are considered. The visual completion requires that each puzzle piece matches the reference solution in both position and orientation, making it a strict metric. 
+For large-scale experiments, the transform-aware success rate is further adopted, which evaluates solutions under allowable global rigid transformations or consistent orientation changes, providing a more accurate measure of structural correctness.
+
+
+\paragraph{Small and Medium Scale Results}
+
+%在小规模与中等规模拼图（15--200块）上，本文系统比较了 paper、hybrid、proposed、sparse、ann五种全局组装策略。需要再次强调，这些方法共享相同的前端视觉匹配结果与边匹配得分矩阵，因此实验差异主要来源于边框求解器、内部填充机制以及候选关系压缩策略，而不是来自边评分模型本身。
+For small and medium-scale puzzles (15–200 pieces), five global assembly strategies (\textit{paper}, \textit{hybrid}, \textit{proposed}, \textit{sparse}, and \textit{ann}) are systematically compared. As mentioned earlier, all methods share the same visual matching results and edge compatibility score matrix. Therefore, the differences observed in the experiments mainly arise from perimeter solvers, interior filling mechanisms, and candidate relationship compression strategies, rather than from the matching model itself.
+
+\begin{table}[t]
+    \centering
+    \caption{Small and Medium Scale Assembly Results.}
+    \label{tab:small_medium_assembly_results}
+    \small
+    \setlength{\tabcolsep}{5pt}
+    \begin{tabular}{llrcccccc}
+        \toprule
+        Dataset & Algorithm & $N$ & $T_{assembly}$ (s) & $t_{piece}$ (s) & $S_{total}$ & $S_{boundary}$ & $S_{interior}$ & Visual Completion \\
+        \midrule
+        3x5 & paper & 15 & 2.925 & 0.195 & 0.2011 & 0.1101 & 0.0910 & Yes  \\
+         & hybrid &  & 2.866 & 0.191 & 0.2011 & 0.1101 & 0.0910 & Yes  \\
+         & proposed &  & 0.052 & 0.003 & 0.2011 & 0.1101 & 0.0910 & Yes  \\
+         & sparse &  & 2.864 & 0.191 & 0.2011 & 0.1101 & 0.0910 & Yes  \\
+         & ann &  & 2.898 & 0.193 & 0.2011 & 0.1101 & 0.0910 & Yes  \\
+        5x9 & paper & 45 & 140.753 & 3.128 & 0.8956 & 0.2868 & 0.6088 & Yes  \\
+         & hybrid &  & 146.428 & 3.254 & 0.8956 & 0.2868 & 0.6088 & Yes  \\
+         & proposed &  & 10.971 & 0.244 & 0.8956 & 0.2868 & 0.6088 & Yes  \\
+         & sparse &  & 151.852 & 3.374 & 0.8956 & 0.2868 & 0.6088 & Yes  \\
+         & ann &  & 145.561 & 3.235 & 0.8956 & 0.2868 & 0.6088 & Yes \\
+        9x16 & paper & 144 & 815.334 & 5.662 & 4.4701 & 0.7814 & 3.6887 & Yes  \\
+         & hybrid &  & 672.555 & 4.671 & 4.4701 & 0.7814 & 3.6887 & Yes  \\
+         & proposed &  & 44.597 & 0.310 & 4.4701 & 0.7814 & 3.6887 & Yes  \\
+         & sparse &  & 759.588 & 5.275 & 4.4701 & 0.7814 & 3.6887 & Yes  \\
+         & ann &  & 718.885 & 4.992 & 4.4701 & 0.7814 & 3.6887 & Yes  \\
+        11x18 & paper & 198 & 1113.388 & 5.623 & 7.0657 & 1.0497 & 6.0161 & Yes  \\
+         & hybrid &  & 960.404 & 4.851 & 7.0657 & 1.0497 & 6.0161 & Yes  \\
+         & proposed &  & 94.141 & 0.475 & 7.0657 & 1.0497 & 6.0161 & Yes  \\
+         & sparse &  & 1231.539 & 6.220 & 7.0657 & 1.0497 & 6.0161 & Yes  \\
+         & ann &  & 1068.393 & 5.396 & 7.0657 & 1.0497 & 6.0161 & Yes \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+%实验结果表明，在这一规模范围内，多数方法（paper、hybrid、proposed、sparse、ann）在总代价与最终拼接结构上表现一致或高度接近。这说明在当前视觉匹配质量较高的条件下，前端模块已经为全局组装提供了较高质量的候选边关系，使得不同搜索策略虽然在求解路径上存在差异，但最终往往会收敛到相同或近似相同的解。这一现象从侧面验证了边匹配模块的稳定性与可靠性。
+The experimental results of Table~\ref{tab:small_medium_assembly_results} show that, within this scale range, most methods achieve identical or highly similar total costs and final reconstruction structures. This indicates that, under sufficiently accurate visual matching, the front-end module already provides high-quality candidate edge relationships. As a result, although different assembly strategies follow different search paths, they often converge to the same or similar solutions. This observation also validates the stability and reliability of the edge matching module.
+
+%在运行效率方面，各算法之间差异显著。其中，proposed 方法在所有测试规模下均表现出最优效率。其核心原因在于，proposed 在边框阶段采用更局部化的 perimeter greedy 策略，在内部阶段也采用轻量级逐步填充与局部修复机制，因此显著减少了全局候选搜索和重复评估所带来的额外开销。在中等规模拼图（约100--200块）上，proposed 相较于 hybrid 通常能够将运行时间降低约一个数量级，说明在候选匹配质量较高、约束已较充分的条件下，局部化组装策略具有明显的工程优势。
+In terms of computational efficiency, significant differences are observed among the methods. As shown in Fig.\ref{fig:assembly_runtime_vs_puzzle_size}, the \textit{proposed} method consistently achieves the best efficiency across all tested scales. This is mainly because it adopts a more localized greedy strategy in the perimeter stage and a lightweight incremental filling mechanism in the interior stage, thus reducing the overhead caused by global candidate search and repeated evaluation. For medium-scale puzzles (approximately 100–200 pieces), the runtime of \textit{proposed} is typically reduced by about one order of magnitude compared to \textit{hybrid}, demonstrating the advantage of localized assembly strategies when candidate matching quality is high.
+
+\tagstructbegin{tag=Part}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth,alt={Log-scale line chart showing assembly runtime versus puzzle size for paper, hybrid, proposed, sparse, and ann.}]{
+        thesis_figures/experiment2_cut.pdf
+    }
+    \caption{Assembly runtime versus puzzle size for different global assembly strategies.}
+    \label{fig:assembly_runtime_vs_puzzle_size}
+\end{figure}
+\tagstructend
+
+%相比之下，paper 方法在设计上更强调全局一致性，并在边框阶段使用更重的候选环搜索与槽位约束机制，在内部阶段也采用更充分的 k-best 搜索与修复过程。然而，实验中并未观察到它在拼接质量上对 hybrid 或 proposed 形成稳定优势，同时其计算代价明显更高。因此，paper 更适合作为一种稳重但计算开销较大的参考基线，而不是当前系统中的默认选择。
+In contrast, the \textit{paper} method emphasizes global consistency, using more complex candidate loop search and slot constraints in the perimeter stage, as well as more exhaustive $k$-best search and refinement in the interior stage. However, no consistent advantage in reconstruction quality over \textit{hybrid} or \textit{proposed} is observed in the experiments, while its computational cost is significantly higher. Therefore, \textit{paper} serves better as a stable but computationally expensive baseline rather than a practical default choice.
+
+%hybrid 方法在实验中表现出较好的平衡性。由于它保留了 paper 的边框阶段，因此能够维持相对稳健的边界结构；同时其内部阶段使用较轻量的填充策略，使其运行效率通常优于 paper。在小中规模拼图上，hybrid 往往能够在不降低质量的情况下获得比 paper 更好的运行时间，因此是当前系统中更适合作为稳健基线的方法。
+The \textit{hybrid} method achieves a good balance between robustness and efficiency. By retaining the perimeter strategy of \textit{paper}, it maintains stable boundary reconstruction, while its lightweight interior filling improves efficiency. In small- and medium-scale puzzles, \textit{hybrid} often achieves similar reconstruction quality to \textit{paper} with a better runtime, making it a practical baseline.
+
+%此外，sparse 与 ann 两种方法的设计重点在于候选关系压缩。然而，在当前实验条件下，这两类方法并未表现出明显优势：其运行时间通常与 hybrid 相当甚至更高，而拼接质量也未显著改善。这说明在当前数据集与边特征质量条件下，额外的候选压缩或检索步骤所引入的预处理成本，并没有被后续全局搜索的减少完全抵消。
+In addition, the \textit{sparse} and \textit{ann} methods focus on candidate relationship compression. However, in current experimental settings, these methods do not show clear advantages: their runtime is higher than \textit{hybrid}, and no significant improvement in reconstruction quality is observed. This suggests that, under the current data and feature quality, the additional preprocessing cost introduced by candidate compression or retrieval is not fully compensated by the reduction in subsequent search space.
+
+%总体而言，在小规模与中等规模拼图任务中，paper、hybrid、proposed、sparse和ann之间的主要差异体现在运行效率和误差传播方式上，而不是体现在完全不同的最终解质量上。对于这一规模范围，proposed 是效率最突出的方案，hybrid 是更稳妥的工程基线，而 paper 则更适合作为全局约束更强的参考方法。
+In general, for small- and medium-scale puzzles, the differences among the methods mainly lie in computational efficiency and error propagation behavior, rather than in the final reconstruction quality. Among them, \textit{proposed} achieves the best efficiency, \textit{hybrid} provides a balanced and robust baseline, and \textit{paper} serves as a reference method emphasizing global consistency.
+
+\paragraph{Large-Scale Results}
+
+%当拼图规模进一步扩展至大规模（如 \(17\times29\) 与 \(24\times41\)）时，小中规模方法（paper、hybrid、proposed）若直接外推，均难以稳定工作，其标准成功率接近于零。这表明，小规模 perimeter-first 路线虽然在几十块到一两百块范围内表现良好，但当规模继续增大时，搜索空间膨胀和误差累积会迅速削弱其有效性，因此不具备直接推广到大规模问题的可扩展性。
+When the puzzle size further increases to large-scale settings (e.g., \(17\times29\) and \(24\times41\)), the direct extension of small- and medium-scale methods (\textit{paper}, \textit{hybrid}, and \textit{proposed}) fails to produce stable results, with the standard success rate approaching zero. This indicates that although the perimeter-first strategy works well for smaller puzzles, its effectiveness deteriorates rapidly as the scale increases due to search space expansion and error accumulation.
+
+%针对大规模拼图，系统引入了专门的大规模组装策略。该方法在整体思想上仍然遵循先边框、后内部的流程，但在实现上更强调结构约束和多候选保留：一方面，对边框候选关系进行更保守、更稳定的筛选，以提高边界结构恢复的可靠性；另一方面，在内部组装阶段采用更适合大规模问题的 frontier/k-best 搜索思路，在多个候选分支之间进行并行保留与逐步筛选，从而降低单一路径早期错误对全局结果的破坏。
+To address this issue, a specialized large-scale assembly strategy is introduced. While still following the boundary-first then interior reconstruction paradigm, it places stronger emphasis on structural constraints and multi-candidate preservation. On one hand, the paper applies more conservative and robust filtering to boundary candidates to improve the reliability of perimeter reconstruction. On the other hand, in the interior stage, it adopts a frontier or $k$-best style multi-branch exploration strategy, where multiple candidate solutions are maintained and gradually refined. This reduces the impact of early errors on a single solution path.
+
+\begin{table}[t]
+    \centering
+    \caption{Large-Scale Assembly Results.}
+    \label{tab:large_scale_assembly_results}
+    \small
+    \setlength{\tabcolsep}{4.5pt}
+    \begin{tabular}{llcccccccc}
+        \toprule
+        Dataset & Algorithm & $T_{assembly}$ (s) & $t_{piece}$ (s) & $S_{total}$ & $S_{boundary}$ & $S_{interior}$ & TA Success Rate \\
+        \midrule
+        17x29 & paper & 860.973 & 1.746 & 297.5510 & 4.4569 & 293.0941 & 1.0000 \\
+              & hybrid  & 875.346 & 1.776 & 275.9881 & 4.4569 & 271.5312 & 1.0000 \\
+              & proposed  & 885.858 & 1.797 & 275.9881 & 4.4569 & 271.5312 & 1.0000 \\
+              & large-scale & 40.804 & 0.083 & 87.8137 & 9.1530 & 78.6607 & 1.0000 \\
+        \midrule
+        24x41 & large-scale & 488.261 & 0.496 & 72.3624 & 4.8363 & 67.5260 & 1.0000 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+%实验结果表明，该大规模组装策略在标准成功率口径下仍可能被判为失败，但在 transform-aware 成功率口径下能够达到 1.0。这说明该方法在大规模拼图上恢复了正确的整体结构关系，失败主要来自统一的全局方向变换，而不是局部邻接关系的破坏。换言之，大规模方法在结构恢复层面已经是正确的，只是在全局方向或参考系对齐上与标准参考解存在一致性差异。
+The experimental results of Table~\ref{tab:large_scale_assembly_results} show that, although the large-scale strategy may still be considered unsuccessful under the standard success rate metric, it achieves a transform-aware success rate of 1.0. This indicates that the global structure of the puzzle is correctly reconstructed, and the failure mainly results from consistent global transformations (e.g., rotation or reflection), rather than incorrect local adjacency relationships.
+
+
+%在运行效率方面，该大规模组装策略相较于直接外推的小规模算法也表现出显著优势。例如，在约500块规模上，其运行时间可比 paper/hybrid/proposed 降低一个数量级以上，同时总代价明显下降。这说明针对大规模拼图，单纯依靠小规模方法的直接扩展并不可行，必须采用更适合大图结构的专用边框与内部搜索策略。
+In terms of computational efficiency, the large-scale strategy also shows significant advantages compared to directly extending small-scale methods. For example, at around 500 pieces, its runtime is reduced by more than one order of magnitude compared to \textit{paper}, \textit{hybrid}, and \textit{proposed}, while also achieving lower total cost. This shows that specialized strategies are necessary for large-scale puzzles and a simple extension of small-scale methods is not sufficient.
+
+
+\paragraph{Summary of Results}
+
+%综上所述，实验结果表明，不同全局组装算法在不同拼图规模下呈现出显著差异。在小规模与中等规模拼图上，多数方法在最终拼接质量上表现接近，说明在当前视觉匹配质量较高的条件下，前端边匹配模块已经能够提供较为稳定的候选关系；此时，不同算法之间的主要差异更多体现在运行效率而非最终解质量上。其中，proposed 方法在多数测试规模下展现出最明显的效率优势，hybrid 方法则在稳健性与计算效率之间取得了较好的平衡，而 paper 方法更适合作为强调全局一致性约束的参考基线。
+Overall, the experimental results show that different global assembly strategies exhibit distinct behaviors under different puzzle scales. For small- and medium-scale puzzles, most methods achieve similar reconstruction quality, indicating that the visual matching module provides stable and reliable candidate relationships. In this case, the main differences lie in computational efficiency rather than in quality in the final solution. The \textit{proposed} method achieves the best efficiency, \textit{hybrid} provides a good balance between robustness and efficiency, and \textit{paper} serves as a baseline emphasizing global constraints.
+
+%当拼图规模进一步增大时，小中规模算法难以继续保持稳定表现，说明其搜索策略和误差修复机制并不能直接外推到大规模问题。相比之下，专门面向大规模拼图设计的组装策略能够在保持较高结构恢复质量的同时显著降低计算开销，体现出更好的规模适应能力。
+For large-scale puzzles, small- and medium-scale methods fail to maintain stable performance, indicating that their search strategies and error correction mechanisms do not scale well. In contrast, the specialized large-scale strategy achieves better structural reconstruction while significantly reducing computational cost, demonstrating stronger scalability.
+
+%总体来看，本文实验说明，拼图求解系统的性能不仅取决于局部边匹配质量，也高度依赖于全局装配器是否与问题规模相匹配。前端视觉匹配模块为后续组装提供了稳定输入，而真正决定不同方法性能差异的关键因素，则是边框构建、候选压缩以及内部区域组装等全局优化策略的设计。
+In general, the results indicate that the performance of a puzzle solving system depends not only on local edge matching quality, but also on whether the global assembly strategy is well matched to the problem scale. Since the visual matching module provides stable input, the key factor determining performance differences lies in the design of global assembly strategies, including boundary construction, candidate compression, and interior assembly.
+
+\subsection{Robotic Execution in Simulation}
+
+%为了验证前述视觉匹配与全局组装结果能否进一步转化为可执行的机器人操作序列，本文在 MuJoCo 仿真环境中对拼图任务进行了完整流程测试。该部分的目标并不是重新评估拼图匹配算法本身，，而在于检验：在已知拼图块身份、目标位置与目标朝向的条件下，系统是否能够稳定完成“识别当前拼图块位置--抓取--搬运--放置”的完整流程。
+To verify whether the visual matching and global assembly results can be translated into executable robotic action sequences, the puzzle task is tested in the MuJoCo simulation environment through a complete execution pipeline. The goal of this part is not to re-evaluate the puzzle matching algorithm itself, but to examine whether, given the known identity, target position, and target orientation of each puzzle piece, the system can reliably complete the full process of detecting the current piece pose, grasping, transporting, and placing.
+
+%在实验设置上，本文使用已经完成视觉匹配与全局组装的拼图结果作为输入，并将其转换为结构化装配目标信息。对于每一次装配任务，系统仅在固定上料区域放入一块待装配拼图块，由顶视相机识别其当前位置，并将识别结果映射到机器人统一世界坐标系中。随后，双机械臂根据该拼图块的编号查找对应的目标位置与目标朝向，完成抓取和放置操作。该设置使得机器人执行实验能够聚焦于“由视觉结果驱动的顺序装配过程”，同时避免多块散落拼图在仿真环境中引入额外遮挡、干涉与调度复杂性。具体操作流程如图所示。
+In the experimental setup, the completed visual matching and global assembly results are used as input and converted to structured assembly target information. For each assembly task, only one puzzle piece is placed in a fixed loading area. A top-view camera is used to detect its current position, and the detection result is assigned to the coordinate system of the unified world and robots. The dual-arm robot then retrieves the corresponding target position and orientation based on the piece identity and performs the grasping and placement operations. This setup allows the experiment to focus on the sequential assembly process driven by visual results, avoiding additional occlusion and interference in the simulation environment. The process is shown in Fig.\ref{fig:execution_pipeline}.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth,alt={Simulation step diagram}]{thesis_figures/simulation_step.pdf}
+    \caption{Robotic execution pipeline for puzzle assembly. (a) Initial state. (b) The robot grasps the puzzle piece. (c) The piece is transported. (d) The robot moves above the target position. (e) The piece is placed. (f) The robot returns to the initial state for the next piece.}
+    \label{fig:execution_pipeline}
+\end{figure}
+
+%实验结果表明，在工作空间范围内的测试案例上，系统能够稳定完成逐块识别、抓取、搬运与放置过程，未出现明显的失效现象。对于已经验证过的可达目标位置，机械臂能够将拼图块从上料区域搬运至指定装配位置，并在连续执行过程中保持较好的流程稳定性。这说明，视觉匹配与全局组装模块输出的拼图布局结果可以被有效映射为机器人操作指令，从而形成完整的“感知--匹配--执行”闭环。
+The experimental results show that, for test cases within the workspace, the system can reliably complete the sequential process of detection, grasping, transport, and placement, without significant failures.
+For target positions that are reachable, the robotic arms are able to move the puzzle pieces from the loading area to the designated assembly positions, and maintain stable execution over continuous operations. This indicates that the puzzle layout generated by the visual matching and global assembly modules can be effectively translated into executable robot actions, forming a complete pipeline of perception, matching, and execution.
+
+%在执行精度方面，实验中观察到的误差主要来源于两个方面：一是相机识别位置与世界坐标转换过程中产生的小范围定位误差；二是拼图块在仿真接触与释放阶段可能产生的微小姿态偏移。然而，在当前实验设置下，这类误差通常不会破坏拼图块之间的正确邻接关系，因此对整体装配结果影响有限。相较于局部位置误差，当前系统性能的主要限制因素更多来自工作空间几何约束，即某些目标位置虽然在全局布局中存在，但并不一定在当前双机械臂配置下均可稳定到达。因此，仿真执行实验同时也反映了机器人布局、上料位置与拼图目标区域之间的空间耦合关系。
+In terms of execution accuracy, the observed errors mainly come from two sources: small localization errors during camera-based pose estimation and coordinate transformation, and slight pose deviations during contact and release in simulation. 
+
+However, under the current experimental settings, these errors typically do not break the correct adjacency relationships between puzzle pieces and have limited impact on the results. Compared to local placement errors, the main limitation of the current system comes from geometric constraints of the workspace due to the limited capabilities of the robotic arm. Therefore, simulation experiments also reflect the spatial coupling between robot configuration, loading area, and puzzle assembly region.
+
+%进一步地，实验还表明，当前系统在顺序装配流程中具有一定的执行鲁棒性。即使个别拼图块在放置时存在轻微偏差，后续拼图块仍可在已有结构基础上继续完成装配，而不会立即导致整体流程中断。这说明，在当前精度范围内，拼图装配过程对小尺度放置误差具有一定容忍能力。
+Furthermore, the experiments show that the system exhibits a certain degree of robustness in the sequential assembly process. Even when slight placement errors occur for individual pieces, subsequent pieces can still be assembled based on the existing structure without immediately interrupting the overall process. This indicates that the assembly process has some tolerance for small placement errors at the current accuracy level.
+
+%总体而言，MuJoCo 仿真实验验证了本文提出方法在执行层面的可行性，即视觉匹配与全局组装得到的拼图布局结果不仅能够在算法层面成立，而且能够进一步映射为机器人可执行的抓取与放置任务。该结果说明，本文所提出的拼图求解系统已经具备从视觉感知到物理操作的闭环验证基础，也为后续向真实机器人平台迁移提供了实验依据。
+Overall, the MuJoCo simulation experiments validate the feasibility of the proposed method at the execution level. The puzzle layout generated by visual matching and global assembly is not only valid at the algorithmic level, but can also be successfully mapped to executable robotic grasping and placement tasks. These results demonstrate that the proposed system provides a complete closed-loop validation from visual perception to physical execution, and lay the foundation for future deployment on real robotic platforms.
+
+\subsection{Discussion}
+
+%综合前述视觉匹配、全局组装与仿真执行实验结果，可以对本文方法作如下讨论。
+Based on the experimental results of visual matching, global assembly, and robotic execution, the following observations can be made regarding the proposed method.
+
+%首先，从整体框架来看，本文验证了“局部几何匹配 + 全局结构优化 + 执行映射”这一技术路线的有效性。实验表明，视觉模块能够稳定提取拼图块的角点与边界信息，并据此构建具有较强判别能力的边匹配关系；在此基础上，全局组装模块能够恢复合理的拼图结构；进一步地，这些布局结果还可以映射为机器人可执行的抓取与放置动作。因此，本文所提出的方法不仅在算法层面能够完成拼图重建，也在执行层面体现出较好的闭环可行性。
+First, from the perspective of the overall framework, the effectiveness of the proposed pipeline combining local geometric matching, global structural optimization, and execution mapping is validated. The experiments show that the visual module can reliably extract corner and boundary information from puzzle pieces and construct discriminative edge matching relationships. 
+Second, the global assembly module can recover a consistent puzzle structure. Furthermore, the resulting layout can be successfully translated into executable robotic grasping and placement actions. Therefore, the proposed method not only achieves puzzle reconstruction at the algorithmic level, but also demonstrates feasibility at the execution level in a closed-loop manner.
+
+%其次，从不同组装策略的对比结果来看，小规模与中等规模拼图的主要差异主要体现在运行效率上，而非最终重建质量。这一现象说明，在当前边匹配质量较高的条件下，前端模块已经提供了较为稳定的候选关系，不同方法大多能够收敛到相同或近似解。在此基础上，局部 greedy 风格的组装策略（如 proposed）能够在保证结果一致性的同时显著提升效率，而 hybrid 在效率与稳健性之间提供了较好的平衡。相比之下，更强调全局搜索的 paper 方法虽然约束更强，但其额外计算开销未能转化为稳定的质量收益。
+Second, the comparison of different assembly strategies shows that for small- and medium-scale puzzles, the main differences lie in computational efficiency rather than final reconstruction quality. This indicates that, under high-quality edge matching, the front-end module already provides stable candidate relationships, allowing most methods to converge to similar solutions. Under this condition, locally greedy strategies (e.g., \textit{proposed}) can significantly improve efficiency while maintaining comparable results, while \textit{hybrid} provides a good balance between efficiency and robustness. In contrast, the \textit{paper} method, which emphasizes global search, does not translate its higher computational cost into consistent quality improvements.
+
+%当拼图规模进一步扩大时，问题的主要挑战由“求解最优解”转变为“控制搜索空间与误差传播”。候选边数量的快速增长使得小中规模方法难以直接扩展，必须引入更强的结构约束与多候选保留机制。这表明，大规模拼图求解不仅是规模扩展问题，更需要在算法设计上针对组合复杂性进行调整。
+As the puzzle size increases, the main challenge shifts from finding an optimal solution to controlling search space growth and error propagation. The rapid increase in candidate edge pairs makes small-scale methods difficult to extend directly, requiring stronger structural constraints and multi-candidate exploration strategies. This suggests that large-scale puzzle solving is not merely a matter of scaling up, but also requires algorithmic adaptation to combinatorial complexity.
+
+%实验同时表明，候选压缩策略的收益具有明显的条件性。当边特征已经具有较强判别能力时，额外的候选筛选或检索步骤并不一定带来收益，其预处理开销甚至可能抵消后续搜索空间缩减的优势。这说明，候选压缩方法的有效性依赖于前端匹配质量。
+The experiments also show that the effectiveness of candidate compression strategies is highly condition-dependent. When edge features are already sufficiently discriminative, additional filtering or retrieval steps do not necessarily provide benefits, and their preprocessing cost may offset the gains from reduced search space. This indicates that the usefulness of such strategies depends on the quality of the front-end matching.
+
+%此外，大规模实验还反映出评价指标的重要性。当重建结果仅存在全局旋转或翻转差异时，标准 success rate 会低估算法性能。因此，引入 transform-aware success rate 有助于更准确地衡量结构恢复质量。这表明，在大规模问题中，评价方式需要与问题特性相匹配。
+Furthermore, large-scale experiments highlight the importance of evaluation metrics. When the reconstructed solution differs from the reference only by a global rotation or reflection, the standard success rate may underestimate the performance. Therefore, the transform-aware success rate provides a more appropriate measure of structural correctness, suggesting that evaluation criteria should be adapted to problem characteristics on larger scales.
+
+%在执行层面，仿真实验验证了视觉结果与全局布局可以稳定映射为机器人操作序列，表明该系统具备从感知到执行的闭环能力。但需要指出的是，当前验证主要基于仿真环境，其目标在于验证流程可行性，而非全面评估真实系统性能。
+At the execution level, simulation results demonstrate that visual outputs and global layouts can be reliably translated into robotic action sequences, confirming the feasibility of a perception-to-execution pipeline. However, it should be noted that the current validation is limited to simulation, and its primary purpose is to verify pipeline consistency rather than fully evaluate real-world robotic performance.
+
+%尽管本文方法取得了较好的实验结果，但仍存在一些局限。首先，视觉匹配依赖几何边界特征，在噪声较大或边界质量较差的情况下仍需进一步验证其鲁棒性。其次，机器人执行尚未在真实平台上进行系统测试，实际部署可能受到标定误差与接触不确定性的影响。最后，在大规模问题中，虽然可扩展性得到提升，但整体计算效率仍有进一步优化空间。
+Despite the promising results, several limitations remain. First, the visual matching module relies on geometric boundary features, and its robustness under noisy or degraded boundaries requires further validation. Second, the robotic execution has not yet been systematically tested on real hardware, where calibration errors and contact uncertainties may affect performance. Finally, although scalability is improved for large-scale puzzles, there is still room for optimization in computational efficiency.
+
+\bigskip
+
+\section{Conclusion and Future Work}
+\subsection{Conclusion}
+%本文围绕不规则拼图求解问题，构建了一套结合视觉匹配、全局组装与机器人仿真执行的完整系统框架。系统以拼图碎片为输入，通过视觉模块提取轮廓、角点与边界几何特征，构建边兼容性关系；在此基础上，通过全局组装策略恢复拼图结构；最终将拼图布局映射为机器人可执行的操作序列，并在 MuJoCo 仿真环境中验证抓取与放置过程，从而实现“感知--匹配--执行”的闭环流程。
+This thesis addresses irregular jigsaw puzzle solving by developing a unified framework that integrates visual matching, global assembly, and robotic execution in simulation. The system takes puzzle fragments as input and extracts contours, corner points, and boundary geometric features to construct edge compatibility relationships. It then recovers the puzzle structure through global assembly strategies. The resulting layout is then mapped to executable robotic actions and validated in the MuJoCo simulation environment, forming a complete pipeline of perception, matching, and execution.
+
+
+%在视觉匹配阶段，本文设计了基于边界几何特征的拼图匹配方法，并通过结构先验和候选边筛选机制有效压缩搜索空间。实验结果表明，该方法在不同拼图规模以及不同数据来源条件下，均能够提供稳定的候选边关系，为后续组装阶段奠定可靠基础。
+In the visual matching stage, a geometry-based edge matching method is designed, where structural priors and candidate filtering mechanisms are used to reduce the search space. Experimental results show that the proposed method provides stable candidate edge relationships on different puzzle scales and data sources, providing a reliable foundation for the subsequent assembly stage.
+
+%在全局组装阶段，本文比较了多种组装策略在不同规模拼图问题中的表现。结果表明，在小中规模拼图中，不同方法在重建质量上差异较小，主要差别体现在运行效率上，其中 proposed 方法效率最高，hybrid 方法在效率与稳健性之间取得较好平衡。在大规模拼图场景下，小中规模方法难以直接扩展，需采用专门设计的组装策略。实验进一步表明，系统性能不仅依赖局部匹配精度，还取决于全局装配策略与问题规模的匹配程度。
+In the global assembly stage, multiple strategies are compared across different puzzle scales. The results show that for small- and medium-scale puzzles, different methods achieve similar reconstruction quality, with differences mainly in computational efficiency. The \textit{proposed} method achieves the highest efficiency, while \textit{hybrid} provides a good balance between efficiency and robustness. For large-scale puzzles, small-scale methods cannot be directly scaled, and specialized strategies are required. The results further indicate that system performance depends not only on local matching accuracy, but also on how well the global assembly strategy adapts to the problem scale.
+
+%在执行层面，本文进一步在 MuJoCo 仿真环境中验证了拼图结果向机器人动作序列映射的可行性。实验结果表明，系统能够将视觉识别与全局组装结果稳定转化为机械臂的识别、抓取、搬运和放置操作，验证了所提出方法在仿真条件下的端到端执行能力。这说明本文提出的系统不仅在算法层面能够恢复拼图结构，也具备向真实机器人平台迁移的基础。
+At the execution level, the proposed framework is further validated in the MuJoCo simulation environment. The results show that the system can reliably translate visual matching and global assembly results into robotic operations, including detection, grasping, transport, and placement. This demonstrates that the proposed method not only reconstructs puzzle structures at the algorithmic level, but also provides a feasible basis for deployment on robotic systems.
+
+%综上，本文从系统层面验证了拼图求解问题从视觉感知到机器人执行的完整闭环可行性。实验结果表明，在保证稳定视觉匹配的前提下，系统性能的关键在于全局装配策略与问题规模的匹配程度。该工作不仅为不规则拼图求解提供了系统性分析与实现路径，也为后续将视觉算法与机器人操作进一步结合提供了参考。
+In summary, this work demonstrates the feasibility of a complete pipeline for puzzle solving from visual perception to robotic execution. The results indicate that, given reliable visual matching, system performance is largely determined by how well the global assembly strategy adapts to the problem scale. This work provides both a system-level validation for irregular puzzle solving and a reference for further integration of vision-based algorithms with robotic manipulation.
+
+\subsection{Future Work}
+
+%尽管本文提出的拼图求解系统在当前实验设置下取得了较为稳定的结果，但仍有若干值得进一步深入研究的方向。
+Although the proposed system achieves stable performance under the current experimental settings, several directions remain for further exploration.
+
+%首先，在视觉匹配方面，当前方法主要依赖边界几何特征，对于边界质量较差、纹理信息丰富或拍摄噪声较强的真实拼图场景，其鲁棒性仍有提升空间。未来可以进一步融合纹理、颜色或学习型特征表示，以增强边匹配阶段在复杂场景下的判别能力与泛化性能。
+First, in the visual matching stage, the current method mainly relies on geometric boundary features. Its robustness may be limited in scenarios with poor boundary quality, strong noise, or rich texture information. Future work could incorporate texture, color, or learning-based feature representations to improve discriminative ability and generalization in complex real-world conditions.
+
+%其次，在全局组装方面，随着拼图规模进一步扩大，候选边数量和组合搜索空间会迅速增长，现有方法在效率与稳定性方面仍然面临挑战。未来可以设计更高效的全局装配器与候选压缩机制，例如更强的结构化剪枝策略、更有效的局部修复方法，以及更适用于大规模问题的搜索与优化框架，以进一步提升系统在大规模拼图任务中的求解能力。
+Second, in the global assembly stage, as the puzzle size increases, the number of candidate edges and the combinatorial search space grow rapidly, posing challenges in both efficiency and stability. Future work may focus on designing more efficient global assembly strategies and candidate reduction mechanisms, such as stronger structured pruning, more effective local refinement strategies, and optimization frameworks better suited for large-scale problems.
+
+%最后，在机器人执行方面，本文目前主要在 MuJoCo 仿真环境中验证了闭环流程的可行性。未来可将该系统进一步迁移到真实机器人平台，并结合更精确的位姿估计、更稳定的抓取控制与更合理的接触处理策略，验证系统在真实执行条件下的稳定性、重复性与鲁棒性。
+Finally, in terms of robotic execution, the current system is mainly validated in the MuJoCo simulation environment. Future work can extend the framework to real robotic platforms, incorporating more accurate pose estimation, more stable grasping strategies, and improved contact modeling to evaluate system performance under real-world conditions in terms of stability, repeatability, and robustness.
+
+%总体而言，围绕视觉匹配鲁棒性、大规模组装效率以及真实机器人部署等方向的进一步研究，将有助于持续提升拼图求解系统的性能与应用价值。
+Overall, further research on visual matching robustness, large-scale assembly efficiency, and real-world robotic deployment will further improve both the performance and practical applicability of puzzle solving systems.
+
+
+\printbibliography[heading=bibintoc,title={References}]
+% \printbibliography
+
+% The appendices environment replaces the section numbering with letters and
+% adds "Appendix" before the section title.
+\appendices{
+
+}
+\end{document}

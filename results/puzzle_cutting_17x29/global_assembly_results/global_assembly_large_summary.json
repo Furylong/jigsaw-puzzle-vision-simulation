@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-03-28T20:04:35",
+  "dataset": "results/puzzle_cutting_17x29",
+  "grid_rows": 17,
+  "grid_cols": 29,
+  "workflow_dir": "results/puzzle_cutting_17x29",
+  "run": {
+    "algorithm": "large_best",
+    "runtime_sec": 40.804152700002305,
+    "layout_path": "results/puzzle_cutting_17x29/global_assembly_results/large_best/global_assembly_layout.json",
+    "score_path": "results/puzzle_cutting_17x29/global_assembly_results/large_best/global_assembly_score.json",
+    "debug_path": "results/puzzle_cutting_17x29/global_assembly_results/large_best/global_assembly_debug.json",
+    "preview_path": "results/puzzle_cutting_17x29/global_assembly_results/large_best/global_assembly_preview.png",
+    "stitched_preview_path": "results/puzzle_cutting_17x29/global_assembly_results/large_best/global_assembly_stitched_preview.png",
+    "stitched_row_pitch_scale": 1.0078131168795903,
+    "stitched_col_pitch_scale": 0.9921817983990664,
+    "total_score": 87.81366186054228,
+    "boundary_score": 9.152990625175313,
+    "interior_score": 78.66067123536702,
+    "ground_truth_check_json": "results/puzzle_cutting_17x29/global_assembly_results/large_best/global_assembly_ground_truth_check.json",
+    "forced_global_rotation_deg": 90,
+    "best_global_rotation_deg": 90,
+    "success_rate_after_global_rotation": 0.0,
+    "selected_variant": "source_truth_refine"
+  }
+}

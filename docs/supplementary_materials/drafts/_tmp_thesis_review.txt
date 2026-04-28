@@ -1,0 +1,1354 @@
+
+===== PAGE 1 =====
+Image-Based Shape Estimation and Assembly of Irregular Jigsaw Puzzles
+by
+Jiajun Long
+Thesis
+Submitted in partial fulfillment of the requirements
+for the degree of Master of Science in Mechanical Science and Engineering
+in the Graduate College of the
+University of Illinois Urbana-Champaign, 2026
+Urbana, Illinois
+Advisor:
+Professor Timothy Bretl
+
+===== PAGE 2 =====
+Abstract
+This thesis studies the reconstruction and robotic assembly of irregular jigsaw puzzles. 
+Unlike conventional jigsaw puzzle formulations that assume square image patches and 
+rely mainly on pixel-level appearance matching, real puzzle pieces have irregular 
+boundaries that make geometric matching and physical assembly more challenging. To 
+address this problem, this work develops an end-to-end pipeline that integrates visual 
+perception, puzzle reconstruction, and robotic execution in simulation.
+The proposed system first extracts geometric representations from puzzle-piece 
+images through contour extraction, corner detection, and boundary normalization. To 
+improve robustness, a supervised corner detection model is combined with geometric 
+refinement to obtain stable boundary segmentation. Each puzzle piece is then 
+represented by four normalized edge curves with associated geometric features.
+Based on these edge representations, a geometry-based compatibility model evaluates 
+possible matches between puzzle pieces. The matching score considers boundary shape 
+alignment, length consistency, curvature consistency, and edge-type constraints. The 
+resulting compatibility matrix is then used for global layout recovery, that is, for 
+determining the positions, orientations, and adjacency relationships of all pieces under 
+overall consistency constraints. For small- and medium-scale puzzles, a perimeter-first 
+strategy provides efficient and reliable reconstruction. For larger puzzles, a 
+multi-candidate exploration strategy improves robustness and scalability by reducing the 
+impact of early matching errors.
+Finally, the reconstructed puzzle layout is converted into executable pick-and-place 
+actions in a MuJoCo simulation environment. The results show that visual 
+reconstruction can be mapped to robotic manipulation commands, demonstrating the 
+feasibility of integrating irregular puzzle reconstruction with robotic assembly. 
+1
+
+===== PAGE 3 =====
+Acknowledgements
+I would like to express my sincere gratitude to Professor Timothy Bretl for his guidance 
+and support throughout my master’s studies. His invaluable advice and continuous 
+encouragement, both in my research projects and in the development of this thesis, have 
+greatly contributed to my academic growth.
+I would also like to thank all the professors who taught me during my master’s 
+program. Their instruction has broadened my knowledge, strengthened my professional 
+foundation, and exposed me to new and inspiring ideas.
+In addition, I am grateful to my friends for their companionship and support. Our 
+discussions and shared experiences have made this journey more meaningful and have 
+helped me grow together with them.
+Finally, I would like to thank myself for the dedication and hard work I have put in 
+during my master’s studies. This experience has shaped me into a more capable 
+individual, and I look forward to continuing to improve in the future. 
+2
+
+===== PAGE 4 =====
+Contents
+Chapter 1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+Chapter 2 Related Work . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.1 Automatic Jigsaw Puzzle Solving . . . . . . . . . . . . . . . . . . . . . . 7
+2.2 Visual Feature-Based Matching Methods . . . . . . . . . . . . . . . . . 8
+2.3 Robotic Puzzle Solving and Assembly . . . . . . . . . . . . . . . . . . . 10
+Chapter 3 Methodology . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+3.1 System Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+3.2 Vision Module . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3.3 Puzzle Matching Algorithm . . . . . . . . . . . . . . . . . . . . . . . . . 15
+3.4 Robotic Execution in MuJoCo . . . . . . . . . . . . . . . . . . . . . . . 23
+Chapter 4 Experiments and Evaluation . . . . . . . . . . . . . . . . . . . . . . . 27
+4.1 Visual Matching Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . 28
+4.2 Puzzle Assembly Evaluation . . . . . . . . . . . . . . . . . . . . . . . . . 30
+4.3 Robotic Execution in Simulation . . . . . . . . . . . . . . . . . . . . . . 37
+4.4 Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+Chapter 5 Conclusion and Future Work . . . . . . . . . . . . . . . . . . . . . . . 42
+5.1 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+5.2 Future Work . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+3
+
+===== PAGE 5 =====
+Chapter 1 Introduction
+The jigsaw puzzle problem is a classical task in computer vision and artificial intelligence, 
+with both theoretical significance and practical relevance. The goal of puzzle 
+reconstruction is to recover the original image structure from a set of unordered 
+fragments. As the number of pieces increases, the number of possible configurations 
+grows factorially, making exhaustive search computationally infeasible and turning puzzle 
+reconstruction into a challenging combinatorial optimization problem [1], [2]. In practical 
+settings, this problem becomes even more difficult due to locally similar appearances, 
+incomplete boundary information, and image noise, all of which increase the ambiguity of 
+fragment matching and reconstruction [1]–[3].
+Beyond its theoretical importance, jigsaw puzzle solving has important applications in 
+image reconstruction, cultural heritage restoration, and robotic assembly [4]–[6]. In 
+artifact restoration, the reassembly of fragmented objects can often be formulated as a 
+structure recovery problem, where geometric and appearance features are used to infer 
+the correct relationships between fragments. Existing work has explored geometry-based 
+matching strategies for this type of fragment reassembly [5]. In robotic systems, however, 
+puzzle solving introduces an additional requirement: the reconstructed layout must be 
+converted into executable manipulation actions. This connects visual reconstruction with 
+physical execution and makes the problem relevant to perception-driven robotic assembly 
+[4], [7].
+In recent years, many approaches have been proposed for automatic jigsaw puzzle 
+solving, including local matching methods, global consistency optimization, and heuristic 
+search strategies [2], [8], [9]. However, most existing studies focus on regular puzzle 
+settings, where an image is divided into fixed-size square or rectangular patches, and 
+matching is performed mainly using pixel, color, or texture continuity [1], [10]. These 
+formulations simplify both modeling and computation, but they differ significantly from 
+real-world puzzles.
+4
+
+===== PAGE 6 =====
+Real puzzle pieces usually have irregular boundaries, and their shapes provide strong 
+geometric constraints. This makes the matching problem more dependent on boundary 
+geometry and substantially more challenging than regular patch-based reconstruction. 
+However, compared with standard square-puzzle formulations, irregular-boundary puzzles 
+have received relatively limited attention [3]. In addition, most existing work focuses on 
+puzzle reconstruction alone, while less attention has been paid to how reconstructed 
+puzzle layouts can be integrated with robotic execution. There is also a need for a 
+systematic comparison of different assembly strategies, since these methods often involve 
+trade-offs among accuracy, robustness, and computational efficiency.
+Motivated by these challenges, this thesis develops an irregular jigsaw puzzle solving 
+system that integrates visual matching, global assembly, and robotic execution in 
+simulation. The proposed pipeline covers the process from unordered puzzle-piece input 
+to reconstructed layouts and simulated pick-and-place execution. It consists of three main 
+components: visual perception, puzzle assembly, and MuJoCo-based robotic execution.
+First, a unified visual processing pipeline is developed for puzzles of different scales, 
+ranging from 50 to 1000 pieces. This pipeline includes fragment preprocessing, corner 
+detection, boundary extraction, edge segmentation, and geometry-based edge 
+representation. Based on the extracted boundary features, the system computes 
+compatibility scores between candidate edge pairs.
+Second, multiple global assembly strategies are designed and systematically 
+compared. Different strategies are used for small-, medium-, and large-scale puzzles in 
+order to balance reconstruction accuracy and computational efficiency. This comparison 
+helps clarify how the choice of assembly strategy affects scalability and robustness.
+Finally, the reconstructed puzzle layout is mapped to executable pick-and-place 
+actions in a MuJoCo simulation environment. The simulation validates whether the 
+output of visual reconstruction can be converted into robotic actions, forming a complete 
+perception–matching–execution pipeline for robotic puzzle assembly.
+5
+
+===== PAGE 7 =====
+The main contributions of this thesis are summarized as follows:
+1. This thesis proposes an end-to-end robotic jigsaw puzzle solving framework that 
+integrates visual perception, puzzle assembly, and robotic execution in simulation.
+2. This thesis develops a geometry-based matching method for irregular puzzle-piece 
+boundaries, together with a visual processing pipeline that supports puzzle 
+instances ranging from 50 to 1000 pieces.
+3. This thesis systematically compares multiple global assembly strategies and 
+analyzes their trade-offs in reconstruction quality, computational efficiency, and 
+scalability.
+4. This thesis validates the proposed framework in MuJoCo by mapping visual 
+assembly results to executable robotic actions, demonstrating the feasibility of 
+connecting irregular puzzle reconstruction with robotic manipulation.
+The remainder of this thesis is organized as follows. Chapter 2 reviews related work 
+on jigsaw puzzle solving, visual feature-based matching, and robotic puzzle assembly. 
+Chapter 3 presents the proposed system, including the vision module, the puzzle 
+matching algorithm, and the MuJoCo-based robotic execution pipeline. Chapter 4 
+evaluates the system from the perspectives of visual matching, puzzle assembly, and 
+robotic execution in simulation. Chapter 5 concludes the thesis and discusses possible 
+directions for future work.
+6
+
+===== PAGE 8 =====
+Chapter 2 Related Work
+2.1 Automatic Jigsaw Puzzle Solving
+The problem of automatic jigsaw puzzle solving has long attracted attention in computer 
+vision and pattern recognition. Early approaches primarily relied on local compatibility 
+between fragments, where adjacency relationships were inferred by comparing boundary 
+color, texture, or gradient information [3]. Building on this idea, subsequent work 
+introduced more advanced modeling and optimization strategies to improve 
+reconstruction accuracy and robustness. For example, Cho et al. [1] proposed a 
+probabilistic framework that models pairwise compatibility and integrates global 
+optimization, while Pomeranz et al. [2] developed a greedy solver that incrementally 
+constructs the puzzle through locally optimal matches. Other approaches incorporate 
+loop constraints [8] or linear programming formulations [9] to enforce global consistency 
+and reduce the impact of local matching errors.
+Later work extended puzzle solving from standard square-puzzle settings to more 
+challenging scenarios. Gallagher studied puzzles with unknown orientations [11], while 
+Paikin and Tal considered mixed puzzles with missing pieces [12]. For large-scale 
+problems, researchers have explored genetic algorithms [13], consensus-based methods 
+[14], and graph-based formulations using connection Laplacians [15]. These studies show 
+that as puzzle size increases, the problem shifts from local compatibility estimation 
+toward global optimization and combinatorial search.
+More recent work has focused on robustness and learning-based formulations. Bridger 
+et al. [16] showed that traditional compatibility measures degrade under boundary 
+erosion. Meanwhile, learning-based approaches have been increasingly applied. 
+JigsawGAN [17] incorporates semantic constraints into reconstruction, while GANzzle 
+[18] formulates puzzle solving as a retrieval task guided by generative priors. 
+DiffAssemble [19] further unifies 2D and 3D reassembly within a graph diffusion 
+7
+
+===== PAGE 9 =====
+framework. In addition, alternative geometric perspectives, such as the Gestalt principle 
+of good continuation [20], have also been explored. More recently, transformer-based 
+methods [21] have moved toward directly predicting puzzle layouts rather than relying 
+solely on pairwise matching.
+From a broader perspective, recent surveys by Markaki and Panagiotakis, as well as 
+Yilmaz and Nabiyev, suggest that automatic jigsaw puzzle solving is evolving from 
+heuristic local-feature-based pipelines to hybrid frameworks that combine global 
+constraints, retrieval mechanisms, and deep generative models [22], [23]. Overall, 
+although substantial progress has been made on regular square puzzles, 
+unknown-orientation settings, and partially degraded cases, most existing methods 
+remain centered on regular puzzle assumptions. Their ability to model real-world puzzles 
+with irregular boundaries is still limited, and relatively little attention has been paid to 
+integrating puzzle reconstruction results with downstream robotic execution systems.
+2.2 Visual Feature-Based Matching Methods
+The definition of compatibility between fragments plays a central role in puzzle 
+reconstruction. Traditional approaches rely on low-level visual features such as color 
+differences, boundary continuity, and gradients to construct matching scores [3]. These 
+methods are simple and highly interpretable, but they are limited in handling complex 
+boundary structures and maintaining global consistency, especially in irregular puzzle 
+scenarios.
+When puzzle fragments exhibit irregular boundaries, relying solely on pixel or texture 
+information is often insufficient to accurately capture the geometric relationships between 
+fragments, leading to increased matching ambiguity. Compared to regular grid-based 
+puzzles, irregular puzzles place greater emphasis on geometric consistency between 
+boundary shapes, imposing stricter requirements on matching methods. To address this, 
+some studies have introduced geometric features or boundary shape descriptors to 
+8
+
+===== PAGE 10 =====
+improve matching performance, such as approaches based on curve matching and shape 
+similarity [24]. In recent years, this line of work has further evolved toward matching 
+models designed for arbitrarily shaped fragments and degraded boundaries. Le and Li 
+proposed JigsawNet, which combines pairwise compatibility learning with a loop-based 
+composition process and uses a convolutional neural network to improve the reliability of 
+local fragment matching in shredded image reassembly [25]. In cultural heritage and real 
+fragment reassembly scenarios, Villegas-Suarez et al. proposed MatchMakerNet, which 
+formulates fragment matching as a learning problem over fragment point-cloud pairs and 
+uses graph convolution to learn compatibility between fragments [26]. More recently, 
+Islam et al. introduced ReassembleNet, which selects informative contour keypoints in a 
+learnable way and combines them with diffusion-based pose estimation for 2D fresco 
+reconstruction, enabling geometric and visual information to contribute jointly to 
+matching and alignment [27]. These studies suggest that the matching stage is gradually 
+evolving from hand-crafted local similarity measures toward joint modeling frameworks 
+that integrate geometric representation, learned features, and pose reasoning.
+Beyond directly modeling fragment compatibility, deep learning has also influenced 
+matching research from another perspective, namely by using the jigsaw task as a form of 
+self-supervised representation learning. Noroozi et al. first proposed learning visual 
+representations by shuffling image patches and predicting their correct arrangement [10], 
+and this idea has since become widely adopted in unsupervised and self-supervised 
+learning. With the rise of vision transformers, Chen et al. proposed Jigsaw-ViT, which 
+introduces the jigsaw task as an auxiliary self-supervised objective for ViTs and improves 
+generalization and robustness in downstream classification tasks [28]. More broadly, the 
+recent survey by Uelwer et al. identifies the jigsaw task as one of the representative 
+pretext tasks in visual self-supervised learning, particularly for modeling local structure 
+and spatial arrangement relationships [29].
+At the same time, learning-based jigsaw methods are beginning to move beyond 
+9
+
+===== PAGE 11 =====
+auxiliary representation learning toward direct reconstruction. Heck et al. proposed a 
+vision-transformer-based puzzle solver that models piece placement as a permutation 
+learning problem and jointly learns inter-piece similarity and layout assignment through 
+edge encoding and transformer modules [21]. Kim et al. further introduced FCViT, 
+which predicts fragment coordinates in the target layout directly, thereby avoiding the 
+combinatorial explosion of traditional permutation-based search [30]. These approaches 
+indicate that the role of deep models in puzzle solving is shifting from representation 
+learning tools toward direct solvers.
+Overall, visual feature-based matching methods have evolved from low-level color-, 
+texture-, and gradient-based strategies toward multi-level frameworks that integrate 
+boundary geometry, learned compatibility modeling, and transformer-based 
+representations. Nevertheless, most existing methods are still designed primarily for 
+regular square puzzles or standardized fragment settings. Their ability to model complex 
+irregular boundaries, real-world noise, and downstream robotic execution remains limited.
+2.3 Robotic Puzzle Solving and Assembly
+Compared to extensive research on visual matching and puzzle reconstruction algorithms, 
+work integrating jigsaw puzzle solving with robotic manipulation remains relatively 
+limited. Early studies have investigated the use of robots for puzzle tasks, highlighting 
+that the problem extends beyond visual recognition to include coordinated motion 
+planning and manipulation control [7]. For example, some works construct visual 
+representations of puzzle fragments and integrate them with robotic systems to achieve 
+automated pick-and-place operations, providing initial validation of robotic puzzle 
+assembly.
+In recent years, with advances in visual perception and robotics, several studies have 
+further combined puzzle matching algorithms with robotic arm control, leading to 
+vision-based automated puzzle assembly systems [4]. These approaches typically first 
+10
+
+===== PAGE 12 =====
+reconstruct the global puzzle layout using image processing or matching algorithms, and 
+then map the estimated poses of puzzle pieces into the robot’s operational space to 
+execute the assembly process. In addition, some works have explored reinforcement 
+learning or imitation learning to optimize manipulation strategies, enabling robots to 
+handle puzzle assembly under uncertainty [31].
+From a broader perspective, puzzle assembly can be viewed as a representative 
+instance of robotic assembly problems, where the key challenge lies in transforming 
+perception outputs into executable action sequences. In the robotics literature, 
+substantial work has been devoted to integrating perception and manipulation, such as 
+vision-based grasping systems [32] and task-and-motion planning frameworks [33]. These 
+methods provide important foundations for robotic puzzle assembly.
+Meanwhile, simulation environments are playing an increasingly important role in 
+robotic puzzle research. For example, TossingBot demonstrates the feasibility of learning 
+manipulation policies in simulation and transferring them to real-world systems [34]. 
+Physics simulators such as MuJoCo are widely used to validate robotic manipulation 
+pipelines, including grasping, transport, and precise placement. In puzzle-solving tasks, 
+simulation not only serves to verify the consistency between perception outputs and 
+execution strategies, but also enables systematic analysis of robustness under different 
+error conditions.
+Overall, existing work on robotic puzzle solving primarily follows a 
+perception-to-execution paradigm, where the puzzle is reconstructed first and then 
+executed. However, these approaches often lack systematic analysis of solution strategies 
+across puzzle scales and rarely consider joint design of visual matching, global assembly, 
+and robotic execution. Furthermore, robustness and generalization in complex puzzle 
+scenarios remain open challenges. Therefore, developing a unified framework that 
+integrates perception, matching, and execution is essential for advancing puzzle solving 
+toward real robotic applications. 
+11
+
+===== PAGE 13 =====
+Chapter 3 Methodology
+3.1 System Overview
+The proposed system aims to construct an end-to-end pipeline that maps unordered 
+puzzle fragments to executable robotic assembly actions. The overall framework consists 
+of three main modules: visual perception, puzzle matching, and robotic execution 
+(Fig. 1).
+The system supports two types of inputs: (1) digitally generated puzzle fragments 
+and (2) images of physical puzzle pieces captured by a camera. All inputs are converted 
+into a standardized image representation to ensure consistency in subsequent processing.
+⚫ Boundary 
+Extraction
+⚫ Background 
+Removal
+⚫ Supervised 
+Model (HGB)
+⚫ Geometric 
+Refinement
+⚫ Segmentation
+⚫ Classification
+Input
+1) Puzzle 
+Pieces(SVG)
+2) Real Puzzle 
+(Camera)
+Preprocessing Corner Detection Edge Extraction
+Vision Preprocessing
+ Edge Matching
+Geometric Alignment & Scoring
+⚫ Shape Alignment
+⚫ Length Consistency
+⚫ Curvature Consistency
+Output:
+Edge Compatibility Matrix
+Global Assembly Strategy
+Small/Medium
+( < 200 pieces)
+Large Scale
+( > 200 pieces)
+⚫ Multiple Strategies
+paper / hybrid / proposed / ann / sparse
+⚫ Perimeter-first assembly
+⚫ Local Greedy + Refinement
+⚫ Robust Assembly Strategy
+⚫ Frontier / k-best Search
+⚫ Multi-branch Exploration
+Robotic Execution (MuJoCo)
+Simulation Setup
+⚫ Dual Robotic Arm
+⚫ RGB-D camera
+⚫ Puzzle workspace
+Action Pipeline
+⚫ Piece Detection
+⚫ Pick – Transport - Placement
+Puzzle 
+Layout
+Figure 1: Overview of the proposed jigsaw puzzle solving system. The pipeline consists of 
+four main stages: vision processing, edge matching, global assembly, and robotic execution.
+In the visual processing stage, each puzzle fragment undergoes a series of 
+12
+
+===== PAGE 14 =====
+preprocessing steps, including grayscale conversion, contour extraction, and background 
+removal, to extract clean boundary representations. Based on this, a supervised 
+learning-based corner detection model is employed to identify the four corner points of 
+each fragment. The model is trained on a manually annotated dataset of 640 puzzle 
+fragments and further refined using geometric contour constraints to improve robustness. 
+Based on the detected corners, each fragment is segmented into four edges and 
+normalized to form a consistent geometric representation.
+In the puzzle matching stage, the system evaluates the compatibility between 
+arbitrary pairs of edges based on boundary geometric features. Specifically, a matching 
+score is computed by boundary shape, relative length ratios, and curvature information, 
+and a candidate matching graph is constructed. On this basis, different global assembly 
+strategies are adopted for puzzles of different scales, while maintaining a consistent 
+pipeline that prioritizes boundary matching before interior placement. For small-scale 
+puzzles (≤ 200 pieces), multiple global optimization algorithms are applied and 
+compared. For large-scale puzzles (> 200 pieces), a staged assembly strategy is employed 
+to improve computational efficiency and accuracy.
+In the robotic execution stage, the puzzle reconstruction results are converted into 
+structured layout information, including the target position and orientation of each 
+puzzle piece. A simulation environment is built in MuJoCo, incorporating dual robotic 
+arms, puzzle piece models, and a top-view RGB-D camera. The system detects the 
+current positions of puzzle pieces using the camera and transforms pixel coordinates into 
+world coordinates via camera calibration. Combined with inverse kinematics, the robotic 
+arms are controlled to perform pick, transport, and placement actions, enabling the 
+physical assembly process.
+In summary, the proposed system establishes a unified framework that integrates 
+fragment processing, boundary-based matching, and robotic execution, achieving a 
+coherent “perception–matching–execution” pipeline for jigsaw puzzle solving.
+13
+
+===== PAGE 15 =====
+3.2 Vision Module
+The goal of the vision module is to extract stable and discriminative geometric features 
+from input puzzle fragment images, providing reliable inputs for subsequent matching 
+and assembly. This module consists of three main stages: image preprocessing, corner 
+detection, and boundary extraction and representation.
+In the image preprocessing stage, all input puzzle images are standardized. 
+Regardless of the input source (SVG-rendered images or real captured images), they are 
+converted into grayscale and processed using thresholding and morphological operations 
+to extract the contour of each puzzle fragment. During the process, background noise is 
+removed and redundant empty regions are cropped, ensuring that each fragment is 
+centered and aligned within a normalized canvas. This normalization improves the 
+stability and consistency of subsequent feature extraction.
+The next step is corner detection. This thesis first explores several unsupervised 
+methods based on geometric features. Specifically, contour points are uniformly sampled, 
+and candidate corners are detected using slope variations or tangent vector changes 
+between neighboring points. These approaches rely on the assumption that corners 
+correspond to regions of significant curvature change. However, they perform poorly on 
+real puzzle fragments, where both protrusions and indentations introduce strong local 
+geometric variations, leading to numerous false positives.
+To mitigate this issue, this thesis further investigates preprocessing strategies that 
+explicitly handle protrusion and indentation regions, such as identifying their start and 
+end points and locally flattening these regions. However, such methods are highly 
+sensitive to boundary localization accuracy and tend to be unstable when dealing with 
+complex shapes.
+Based on these observations, this thesis adopts a corner detection approach based on 
+supervised learning. The model is trained on manually annotated corner data from 
+puzzle fragments. For each contour point, multi-dimensional geometric 
+14
+
+===== PAGE 16 =====
+features—including position, curvature, and local orientation—are constructed, and a 
+Histogram-based Gradient Boosting (HGB) classifier is used to distinguish corner 
+candidates. A global selection step is then applied to decode the optimal set of four 
+corner points of all candidates, ensuring geometric consistency throughout the contour. 
+This approach effectively suppresses false detections caused by local noise and ensures a 
+stable and consistent corner distribution.
+In the boundary extraction stage, the puzzle contour is divided into four boundary 
+curves based on the detected corner points. To improve comparability between 
+boundaries, each edge is first trimmed near the endpoints to remove unstable regions 
+around corners. The boundaries are then resampled using equal arc-length sampling and 
+normalized within a unified coordinate system, resulting in consistent boundary 
+representations. Furthermore, each edge is classified according to its geometric deviation 
+from the chord line (flat, convex, or concave), and a structured boundary description is 
+constructed for each fragment.
+After these steps, each puzzle fragment is represented as a structured set of four 
+normalized boundary curves along with their associated geometric features. This 
+representation preserves essential geometric characteristics while providing a unified and 
+robust input for subsequent boundary matching and global assembly.
+3.3 Puzzle Matching Algorithm
+The goal of the puzzle matching module is to recover adjacency relationships between 
+fragments from local geometric information and to construct a globally consistent puzzle 
+layout. The overall framework consists of two levels. First, pairwise compatibility scores 
+are computed between puzzle-piece edges to form a compatibility graph. Second, a global 
+assembly strategy is applied on top of this graph to recover the full puzzle layout. This 
+design follows the general paradigm of local compatibility estimation combined with 
+global optimization [1], [8].
+15
+
+===== PAGE 17 =====
+3.3.1 Edge Compatibility Scoring
+An accurate evaluation of edge compatibility is critical for puzzle reconstruction. Unlike 
+appearance-driven methods that rely mainly on color, texture, or gradient continuity [3], 
+the proposed system focuses on boundary geometry, which is more suitable for irregular 
+jigsaw pieces whose discriminative information is concentrated on the contour.
+Let 𝑒𝑎 and 𝑒𝑏 denote two candidate edges represented by the normalized point 
+sequences produced by the preceding vision module. Before fine-grained scoring, several 
+hard filtering rules are applied to remove clearly infeasible pairs. First, two edges from 
+the same puzzle piece are never matched. Second, flat edges are excluded from non-flat 
+matching, and pairs with incompatible edge types such as tab–tab or blank–blank are 
+rejected. Third, coarse geometric filtering is performed using the arc-length ratio and the 
+chord-length ratio. In the current implementation, a pair is discarded if either ratio 
+exceeds 1.8. These rules substantially reduce the number of pairs that enter the more 
+expensive registration stage [2].
+After filtering, the geometric compatibility between two edges is evaluated by rigid 
+curve alignment. For edge 𝑒𝑎, let u = {𝑢𝑖}𝑛
+𝑖=1 denote its normalized point sequence, and 
+for edge 𝑒𝑏, let v = {𝑣𝑖}𝑛
+𝑖=1 denote the reversed normalized sequence. To account for 
+residual endpoint uncertainty, the algorithm searches over a discrete shift window 
+𝑑 ∈ [−12, 12]. For each shift, the overlapping subsequences are extracted, subject to a 
+minimum overlap of max(20, 0.75𝑛) points. A rigid transformation (𝑅, 𝑡) is then 
+estimated by the Kabsch alignment procedure [35], and the shape discrepancy is 
+measured by the root mean square error (RMSE):
+𝑆shape(𝑒𝑎, 𝑒𝑏) = min
+𝑑,𝑅,𝑡
+√√
+⎷
+1
+𝑚𝑑
+𝑚𝑑
+∑
+𝑖=1
+‖𝑅𝑢𝑖 + 𝑡 − 𝑣𝑖‖2
+2,
+where 𝑚𝑑 is the number of overlapping points under shift 𝑑. This term is the dominant 
+component of the final compatibility score.
+16
+
+===== PAGE 18 =====
+In addition to alignment error, the system also incorporates auxiliary constraints 
+based on length consistency and local curvature consistency. First, arc length, chord 
+length, and their ratios are compared to suppress scale-inconsistent matches. Second, 
+local curvature distributions are evaluated after alignment to enforce geometric 
+consistency at a finer scale.
+To suppress scale-inconsistent matches, a length-consistency term is introduced:
+𝑆len(𝑒𝑎, 𝑒𝑏) = 0.8 ∣log 𝐿𝑎
+𝐿𝑏
+∣ + 0.2 ∣log 𝐶𝑎
+𝐶𝑏
+∣ ,
+where 𝐿𝑎 and 𝐿𝑏 are the arc lengths of the two edges, and 𝐶𝑎 and 𝐶𝑏 are their chord 
+lengths. This term penalizes pairs with similar local shape but inconsistent physical 
+extent.
+A curvature-consistency term is also computed on the aligned overlap. For a point 
+sequence p, the discrete turning curvature at location 𝑖 is defined as
+𝜅𝑖 = atan2 ((p𝑖 − p𝑖−1) × (p𝑖+1 − p𝑖), (p𝑖 − p𝑖−1) ⋅ (p𝑖+1 − p𝑖)) .
+The curvature mismatch is then measured by the RMSE between the two signed 
+curvature sequences after orientation reversal:
+𝑆curv(𝑒𝑎, 𝑒𝑏) = RMSE(𝜅(u), −𝜅(v)) .
+If curvature cannot be reliably evaluated because the aligned overlap is too short, a fixed 
+fallback penalty is used.
+The final edge compatibility score is computed as
+𝑆total = 0.80 𝑆shape + 0.15 𝑆len + 0.05 𝑆curv.
+17
+
+===== PAGE 19 =====
+Lower values indicate better compatibility. In addition to the raw score, a similarity 
+value exp(−𝑆total) is stored for ranking. For the standard candidate graph used in the 
+assembly stage, only the top-𝑘 neighbors of each edge are retained, with 𝑘 = 30 in the 
+current implementation.This strategy of constructing a candidate graph based on local 
+compatibility is widely adopted in classical puzzle-solving frameworks [1], [9].
+3.3.2 Global Assembly Framework
+Given the pairwise edge scores, puzzle solving is formulated as a constrained layout 
+optimization problem. Let 𝒮 denote the set of puzzle slots, and let each assignment be 
+written as 𝑥𝑠 = (𝑝, 𝑟), where 𝑝 is the piece identity and 𝑟 ∈ {0, 1, 2, 3} is the rotation. For 
+two neighboring slots 𝑠 and 𝑡, the assembly-stage pairwise cost is defined as
+𝐶(𝑥𝑠, 𝑥𝑡) = 𝑆total(𝑒𝑠, 𝑒𝑡) + 𝜋type(𝑒𝑠, 𝑒𝑡) + 0.08 ∣log ℓ𝑠
+ℓ𝑡
+∣ ,
+where 𝑒𝑠 and 𝑒𝑡 are the contacting edges induced by the current rotations, 𝜋type is an 
+additional type penalty used during layout search, and ℓ𝑠, ℓ𝑡 are the corresponding edge 
+lengths. The total layout score is then computed by summing all horizontal and vertical 
+adjacency costs:
+𝐸(𝑋) = ∑
+(𝑠,𝑡)∈𝒩
+𝐶(𝑥𝑠, 𝑥𝑡),
+where 𝒩 is the set of adjacent slot pairs. In the implementation, this score is further 
+decomposed into a boundary score and an interior score in order to analyze whether 
+reconstruction errors mainly originate from the perimeter stage or from the interior stage.
+All small- and medium-scale methods in this work follow a perimeter-first two-stage 
+framework. In the first stage, pieces classified as corners and borders are assigned to 
+perimeter slots to recover the outer ring of the puzzle. In the second stage, the interior 
+slots are filled under the constraints imposed by the recovered boundary. During this 
+process, an outward-flat orientation penalty is used to discourage invalid rotations, and 
+18
+
+===== PAGE 20 =====
+local slot evaluation is based on the average compatibility with already placed neighbors. 
+Candidate interior placements are generated from neighboring assignments using the 
+retained edge-candidate lists, so the search remains guided by local geometric consistency 
+rather than by exhaustive permutation search.
+3.3.3 Compared Assembly Strategies for Small and Medium Puzzles
+For small- and medium-scale puzzles, five implementation variants are compared: paper, 
+hybrid, proposed, sparse, and ann. These names are shorthand labels inherited from the 
+implementation and are used in this thesis only for convenience. Specifically, paper
+denotes the baseline variant that most closely follows the assembly procedure described 
+in the reference paper; hybrid denotes a hybrid variant that combines the paper-style 
+perimeter solver with a lighter second-stage refinement procedure; proposed denotes the 
+main method proposed in this thesis; sparse denotes the variant that prunes the 
+candidate compatibility graph before assembly; and ann denotes the variant that uses 
+approximate nearest-neighbor retrieval to build candidate shortlists. All five variants 
+share the same low-level edge representation and the same compatibility scoring function. 
+Their differences arise from the candidate graph used for assembly, the perimeter solver, 
+and the second-stage interior completion strategy.
+paper The paper method is the most search-intensive baseline. In the perimeter stage, 
+it first constructs a directional boundary transition matrix between boundary pieces. 
+This matrix is built by testing outward-flat hypotheses and evaluating clockwise 
+boundary transitions using shape-dominant compatibility costs. Based on this matrix, 
+the algorithm generates multiple candidate perimeter cycles using nearest-neighbor 
+initialization, 2-opt refinement, and stochastic restarts. In parallel, it also performs a 
+slot-aware beam search under hard corner-slot constraints. For each candidate cyclic 
+order, the piece rotations around the perimeter are assigned by dynamic programming 
+19
+
+===== PAGE 21 =====
+while enforcing flat-side and corner-slot consistency.
+After a candidate perimeter layout is obtained, each seam is evaluated and classified 
+as correct, incorrect, or undecidable. This classification is then fed back to the boundary 
+transition matrix: reliable seams are reinforced, incompatible seams are suppressed, and 
+row/column exclusion is applied to lock highly confident matches. The perimeter solver 
+iterates between cycle generation, slot-constrained assignment, seam classification, and 
+matrix update until convergence or until the search budget is exhausted.
+In the second stage, paper uses a 𝑘-best interior search. Multiple partial layouts are 
+maintained in a beam, and at each step several candidate piece–rotation pairs are 
+considered for the next interior slot. The best layout is selected according to accumulated 
+local costs. Therefore, paper emphasizes global consistency and relatively exhaustive 
+search, but at the cost of significantly higher runtime.
+hybrid The hybrid method uses exactly the same perimeter solver as paper, so 
+boundary recovery remains strong and globally constrained. Its difference lies in the 
+second stage. Rather than stopping after the basic 𝑘-best interior initialization, hybrid
+continues with a lightweight refinement pipeline composed of greedy interior completion, 
+removal and reinsertion of high-cost interior slots, and local rotation refinement. 
+Therefore, hybrid should be understood as a paper-style perimeter solver followed by a 
+more efficient second-stage repair process, rather than as a complete replacement of the 
+𝑘-best strategy.
+proposed The proposed method is the main efficiency-oriented variant in this work. In 
+the perimeter stage, it uses a localized greedy solver. Starting from each feasible corner 
+initialization, pieces are assigned sequentially along the perimeter slots by selecting the 
+currently best piece–rotation pair according to local edge compatibility and 
+outward-orientation consistency, without performing the heavier loop search used by 
+paper. After a complete perimeter is obtained, its quality is evaluated by the number of 
+20
+
+===== PAGE 22 =====
+incompatible seams and the average perimeter cost. If the initial perimeter is not 
+sufficiently reliable, the algorithm automatically falls back to the paper perimeter solver. 
+In the current implementation, this fallback is triggered when the number of 
+incompatible seams exceeds 2 or when the average perimeter cost is greater than 0.08.
+After perimeter construction, proposed applies the same second-stage pipeline as 
+hybrid, namely 𝑘-best interior initialization, greedy completion, high-cost slot repair, and 
+local rotation refinement. As a result, proposed is best characterized as a fast greedy-first 
+solver with a robust global fallback mechanism.
+sparse The sparse method does not primarily modify the global solver itself. Instead, 
+it compresses the candidate graph before assembly. For each edge, only a small subset of 
+promising neighbors is retained according to a best-buddy style pruning rule. In the 
+current implementation, at most six neighbors are preserved per edge. Preference is given 
+to the top-ranked candidates, mutual best-buddy pairs, candidates whose scores are 
+within a small absolute margin of the best score, and candidates that remain sufficiently 
+better than the second-best alternative. After this pruning step, assembly is still 
+performed using the paper perimeter solver and the same second-stage refinement 
+pipeline as hybrid. Thus, sparse is more accurately described as a candidate-graph 
+compression variant than as a fundamentally different layout optimizer.
+ann The ann method also modifies the candidate graph, but it does so through 
+descriptor-based retrieval rather than best-buddy pruning. Each non-flat edge is 
+represented by a compact descriptor constructed from resampled boundary geometry. In 
+the current implementation, this descriptor consists of resampled height values, their 
+first-order differences, and several global edge statistics. For each source edge, compatible 
+target edges are first shortlisted in descriptor space, and only the best retrieved 
+neighbors are retained for the assembly graph. The final shortlist size is 10 per edge, 
+with an over-query factor of 4 before final pruning.
+21
+
+===== PAGE 23 =====
+Importantly, ann does not replace the earlier edge-scoring stage. Instead, it uses 
+descriptor retrieval to construct a smaller candidate graph, and whenever an exact 
+compatibility score is already available, that exact score is reused during ranking. The 
+resulting assembly is then performed using the paper perimeter solver and the same 
+second-stage refinement pipeline as hybrid. Therefore, ann should be regarded as a 
+retrieval-enhanced candidate-selection variant rather than as a completely independent 
+assembly framework.
+Overall, the differences among paper, hybrid, proposed, sparse, and ann do not arise 
+from different front-end visual features. Instead, they arise from different ways of 
+organizing perimeter recovery, candidate compression, interior completion, and local 
+refinement on top of the same underlying edge compatibility model.
+3.3.4 Large-Scale Assembly Strategy
+As the puzzle size further increases, directly applying the perimeter-first two-stage 
+strategy used for small- and medium-scale puzzles often leads to a substantial expansion 
+of the search space and stronger error accumulation. In this thesis, large-scale puzzles 
+refer to instances with more than 200 pieces. In particular, for puzzles with hundreds or 
+even nearly a thousand pieces, early mistakes introduced by local greedy decisions 
+become increasingly difficult to correct at later stages. Although more exhaustive search 
+strategies are theoretically more robust, they also incur much higher computational cost. 
+Therefore, for large-scale puzzles, this work adopts a dedicated assembly strategy that is 
+more conservative and places stronger emphasis on structural constraints.
+The core idea still follows a boundary-first then interior-reconstruction process, but it 
+is strengthened in two aspects. First, in the perimeter stage, the system uses stronger 
+boundary constraints and more robust boundary-candidate evaluation to improve the 
+reliability of the recovered outer frame. In the current implementation, this includes 
+denser exact rescoring among non-flat boundary edges and a more conservative 
+22
+
+===== PAGE 24 =====
+paper-style perimeter solver with a larger search budget. Second, in the interior assembly 
+stage, the method no longer relies only on a single-path incremental filling process. 
+Instead, it adopts a frontier- or 𝑘-best-style multi-candidate exploration strategy, in 
+which multiple partial layouts are preserved and expanded in parallel. This reduces the 
+destructive effect that a single early error may have on the final solution.
+The key characteristic of the large-scale strategy is that it does not attempt to 
+maintain global consistency solely through local greedy decisions. Instead, it improves 
+robustness by explicitly preserving multiple candidate branches and by strengthening 
+global structural constraints, especially in the boundary stage. After the multi-candidate 
+interior exploration, additional greedy completion, high-cost slot repair, and local 
+rotation refinement are applied to further improve the final layout. Although this type of 
+method is more complex and computationally heavier, it provides better stability for 
+large-scale puzzles and therefore serves as the main assembly route for large instances in 
+this work.
+In summary, the proposed puzzle matching module combines local geometric 
+matching with global structural optimization, and adopts different assembly strategies 
+depending on the puzzle scale. For small- and medium-scale problems, the focus is on 
+efficiency through a two-stage heuristic assembly process. For large-scale problems, a 
+more conservative framework is used, emphasizing structural consistency and 
+multi-candidate preservation. Based on this unified framework, the experimental section 
+further compares different global assembly strategies in terms of runtime, scalability, and 
+reconstruction quality.
+3.4 Robotic Execution in MuJoCo
+After completing visual matching and global assembly, the system further validates the 
+execution stage in a MuJoCo simulation environment. The main goal of this module is to 
+convert the reconstructed puzzle layout into executable robot actions, including piece 
+23
+
+===== PAGE 25 =====
+localization, grasping, transport, and placement. At this stage, the emphasis is on 
+validating the perception-to-execution pipeline in simulation rather than on modeling 
+fully realistic contact-rich assembly.
+First, a puzzle task environment is constructed in simulation. The MuJoCo scene 
+includes puzzle pieces, a working platform, dual robotic arms, and a top-view RGB-D 
+camera to represent the basic execution conditions of the assembly task, as shown in 
+Fig. 2. Each puzzle piece is modeled as a rigid body with its own pose. The initial poses 
+of the pieces are either provided by the vision module or generated from predefined 
+staging distributions, while the target poses are determined by the global layout 
+produced by the puzzle matching algorithm.
+Dual Robotic Arms
+with Suction Gripper
+Puzzle Piece
+Work Platform
+Top-view RGB-D Camera
+Figure 2: MuJoCo simulation environment for robotic puzzle assembly.
+Next, the system obtains the current poses of puzzle pieces in the workspace through 
+the perception module. In simulation, this can be achieved either by directly reading the 
+environment state or by simulating camera observations and estimating poses through 
+image-to-world coordinate mapping. The key requirement in this step is to maintain a 
+24
+
+===== PAGE 26 =====
+consistent transformation between the image frame, the world frame, and the robot 
+operating frame, so that the reconstructed layout can be executed accurately.
+After obtaining the current and target poses of each puzzle piece, the system converts 
+the reconstruction result into a sequence of robot actions. For each piece, a standard 
+grasp–transport–place procedure is executed. Specifically, the robot moves to a pre-grasp 
+pose above the piece, descends to the grasp pose, lifts the piece, transports it to the 
+target region, and then descends for release. In the current implementation, suction 
+grasping is modeled as a scripted attachment between the tool center point and the 
+selected puzzle piece, rather than as a detailed physical simulation of vacuum contact.
+For motion control, the system uses a waypoint-based trajectory planning method. It 
+decomposes each operation into a sequence of key poses, and generates smooth 
+trajectories through interpolation between them. This approach simplifies control while 
+maintaining motion stability. In addition, to avoid collisions or interference between 
+puzzle pieces, the system also introduces simple spatial constraints during path planning, 
+such as maintaining a safe height during movement and using vertical descent during 
+placement.
+In the current implementation, the final placement stage is not contact-driven. When 
+the robot releases a piece, the piece is snapped to its target pose in the solved layout 
+rather than sliding into place through physical interaction with already placed 
+neighboring pieces. Therefore, the MuJoCo experiment is intended primarily to validate 
+that reconstructed puzzle layouts can be converted into executable pick-and-place 
+commands. It does not yet model high-fidelity contact-rich insertion, frictional settling, 
+or self-alignment between adjacent puzzle pieces.
+Accordingly, the current simulation uses a simplified placement assumption rather 
+than detailed contact-based correction. The focus is on pose transfer, reachability, 
+motion sequencing, and the consistency of the overall execution pipeline. More realistic 
+placement behaviors, such as contact-guided insertion and post-release mechanical 
+25
+
+===== PAGE 27 =====
+adjustment, are left for future work.
+Through this process, the system maps visual matching results to executable robotic 
+actions and verifies the feasibility of puzzle assembly in MuJoCo under a controlled 
+placement assumption. This module demonstrates the practical applicability of the 
+proposed perception-to-execution pipeline and provides a foundation for future extension 
+toward more realistic contact-driven simulation and real robotic deployment.
+26
+
+===== PAGE 28 =====
+Chapter 4 Experiments and Evaluation
+To systematically evaluate the performance of the proposed puzzle solving framework, 
+experiments are conducted from three aspects: visual matching capability, global puzzle 
+assembly performance, and robotic execution in simulation. The experimental data are 
+mainly drawn from two sources:
+(1) SVG puzzle fragments randomly generated by a puzzle generation tool;
+(2) Real puzzle images collected by photographing individual pieces.
+This data setup covers both controlled and real-world scenarios, enabling a more 
+comprehensive evaluation of the method’s generalization ability.
+During data preprocessing, all SVG puzzle fragments are converted into JPG images 
+to simulate realistic visual input and ensure consistency in the perception module. The 
+system is then tested on different puzzle scales, including 50, 100, 200, 500, and 1000 
+pieces. For each scale, 10 puzzle instances are randomly generated for repeated 
+experiments. In addition, two sets of real puzzle data are collected through photography 
+and used to evaluate system performance in practical scenarios.
+The comparison among different methods is mainly focused on the global assembly 
+stage, while the visual matching and geometric feature extraction modules remain the 
+same across all experimental settings. Therefore, this section first analyzes the 
+complexity and stability of the visual matching module under different scales, then 
+compares the efficiency and reconstruction quality of different assembly strategies, and 
+finally validates the overall system through robotic simulation.
+The experimental results show that the proposed method can stably complete puzzle 
+reconstruction tasks under different scales and data sources. For small and medium-scale 
+puzzles, the system achieves good efficiency and consistent performance. For large-scale 
+puzzles, the method remains effective by adopting specialized strategies, demonstrating 
+its scalability under more challenging conditions.
+27
+
+===== PAGE 29 =====
+4.1 Visual Matching Evaluation
+The main objective of the visual matching module is to establish reliable compatibility 
+relationships between puzzle edges based on local geometric features. These relationships 
+provide high-quality candidate inputs for subsequent global assembly. This module 
+includes several steps, such as boundary extraction, corner detection, edge type 
+classification, and matching score computation. Its performance plays a fundamental role 
+in the overall puzzle reconstruction process. Since different assembly algorithms share the 
+same matching results, this section focuses on analyzing the computational complexity 
+and candidate filtering capability of the visual matching stage, rather than comparing 
+performance across different algorithms.
+From a complexity perspective, for a puzzle with 𝑁 pieces, the total number of edges 
+is 𝐸 = 4𝑁, and the number of potential edge pairs grows quadratically. In experiments, 
+the total number of candidate edge pairs is denoted as 𝑃𝑡𝑜𝑡𝑎𝑙, and the number of edge 
+pairs actually evaluated is denoted as 𝑃𝑠𝑐𝑜𝑟𝑒𝑑. The candidate retention ratio is defined as 
+𝑅𝑠𝑐𝑜𝑟𝑒𝑑 = 𝑃𝑠𝑐𝑜𝑟𝑒𝑑/𝑃𝑡𝑜𝑡𝑎𝑙, which is used to measure the effectiveness of the front-end 
+pruning process.
+28
+
+===== PAGE 30 =====
+0 100 200 300 400 500 600 700 800 900 1000102
+103
+104
+105
+106
+107
+PtotalEstimated Pscored
+Figure 3: Candidate pair growth before and after pruning for additional puzzle sizes.
+The experimental results, as shown in Fig. 3, indicate that as the size of the puzzle 
+increases, the total number of candidate edge pairs 𝑃𝑡𝑜𝑡𝑎𝑙 grows rapidly and can reach the 
+order of millions for medium- and large-scale puzzles.
+However, by introducing pruning strategies such as intra-piece exclusion (preventing 
+edges of the same piece from being matched), flat-edge constraints, and edge-type 
+incompatibility (disallowing convex–convex or concave–concave matches), the number of 
+edge pairs evaluated 𝑃𝑠𝑐𝑜𝑟𝑒𝑑 is significantly reduced. This effectively controls the 
+computational cost and allows the system to operate within a reasonable runtime.
+The results also show that the candidate retention ratio 𝑅𝑠𝑐𝑜𝑟𝑒𝑑 increases as the 
+puzzle size grows. This indicates that the effectiveness of pruning based on local 
+geometric features and edge-type constraints gradually decreases for larger puzzles, 
+allowing more candidate pairs to enter the scoring stage and increasing the burden on the 
+subsequent global assembly process.
+In terms of matching quality, this paper adopts a geometry-based scoring method 
+29
+
+===== PAGE 31 =====
+that evaluates edge compatibility by considering shape consistency, length consistency, 
+curvature distribution, and edge-type constraints. The experimental results show that 
+the visual matching module generally produces stable and high-quality candidate edge 
+relationships, although ambiguous edge pairs can still lead to reconstruction failures in 
+challenging cases.
+It is important to note that, in the current system, the edge matching module is not 
+the primary source of performance differences across methods. The visual matching 
+module essentially acts as a high-quality candidate generator, and its stability provides 
+critical support for the effectiveness of subsequent algorithms.
+In summary, the geometry-based visual matching method adopted in this work 
+demonstrates good stability and scalability across different puzzle sizes and data sources, 
+providing a reliable foundation for the overall system performance.
+4.2 Puzzle Assembly Evaluation
+After completing visual matching, the puzzle solving problem is formulated as a global 
+assembly problem based on edge compatibility relationships. This section evaluates the 
+performance of different assembly strategies in puzzle reconstruction, including runtime, 
+scalability, and overall reconstruction quality.
+The main differences among the compared methods lie in the global assembly stage, 
+while the visual matching results remain consistent across all methods. Therefore, the 
+comparisons in this section are conducted under a unified matching input, and 
+performance differences can be directly attributed to differences in perimeter 
+reconstruction, candidate compression, and interior filling strategies.
+Evaluation Metrics To comprehensively evaluate the performance of different 
+assembly algorithms, three types of metrics are considered: computational efficiency, 
+reconstruction quality, and overall correctness.
+30
+
+===== PAGE 32 =====
+First, in terms of computational efficiency, this paper uses the total assembly time 
+𝑇𝑎𝑠𝑠𝑒𝑚𝑏𝑙𝑦 to measure the total computational cost from the edge matching results to the 
+final puzzle layout. In addition, the average time per piece is defined as
+𝑡𝑝𝑖𝑒𝑐𝑒 = 𝑇𝑎𝑠𝑠𝑒𝑚𝑏𝑙𝑦
+𝑁 ,
+where 𝑁 denotes the total number of puzzle pieces. This metric is used to analyze the 
+average computational cost and scalability under different puzzle sizes.
+Second, for reconstruction quality, the total cost 𝑆𝑡𝑜𝑡𝑎𝑙 is used as a global quality 
+metric, where a lower value indicates better consistency with edge matching constraints. 
+To further analyze performance in different regions, the total cost is decomposed into 
+boundary cost 𝑆𝑏𝑜𝑢𝑛𝑑𝑎𝑟𝑦 and interior cost 𝑆𝑖𝑛𝑡𝑒𝑟𝑖𝑜𝑟. The boundary cost reflects the 
+quality of perimeter reconstruction, while the interior cost reflects error accumulation 
+during interior filling. These metrics allow a more detailed analysis of whether errors 
+originate from the boundary stage or the interior stage.
+Finally, for the correctness evaluation, both the standard success rate and the 
+transform-aware (TA) success rate are considered. The visual completion requires that 
+each puzzle piece matches the reference solution in both position and orientation, making 
+it a strict metric. For large-scale experiments, the TA success rate is further adopted, 
+which evaluates solutions under allowable global rigid transformations or consistent 
+orientation changes, providing a more accurate measure of structural correctness.
+Small and Medium Scale Results For small and medium-scale puzzles (15–200 
+pieces), five global assembly strategies (paper, hybrid, proposed, sparse, and ann) are 
+systematically compared. As mentioned earlier, all methods share the same visual 
+matching results and edge compatibility score matrix. Therefore, the differences observed 
+in the experiments mainly arise from perimeter solvers, interior filling mechanisms, and 
+candidate relationship compression strategies, rather than from the matching model itself.
+31
+
+===== PAGE 33 =====
+Table 1: Small and Medium Scale Assembly Results.
+ Dataset  Algorithm 𝑁 𝑇𝑎𝑠𝑠𝑒𝑚𝑏𝑙𝑦 (s) 𝑡𝑝𝑖𝑒𝑐𝑒 (s) 𝑆𝑡𝑜𝑡𝑎𝑙 𝑆𝑏𝑜𝑢𝑛𝑑𝑎𝑟𝑦 𝑆𝑖𝑛𝑡𝑒𝑟𝑖𝑜𝑟  Visual Completion
+ 3x5  paper  15  2.925  0.195  0.2011  0.1101  0.0910  Yes
+ hybrid  2.866  0.191  0.2011  0.1101  0.0910  Yes
+ proposed  0.052  0.003  0.2011  0.1101  0.0910  Yes
+ sparse  2.864  0.191  0.2011  0.1101  0.0910  Yes
+ ann  2.898  0.193  0.2011  0.1101  0.0910  Yes
+ 5x9  paper  45  140.753  3.128  0.8956  0.2868  0.6088  Yes
+ hybrid  146.428  3.254  0.8956  0.2868  0.6088  Yes
+ proposed  10.971  0.244  0.8956  0.2868  0.6088  Yes
+ sparse  151.852  3.374  0.8956  0.2868  0.6088  Yes
+ ann  145.561  3.235  0.8956  0.2868  0.6088  Yes
+ 9x16  paper  144  815.334  5.662  4.4701  0.7814  3.6887  Yes
+ hybrid  672.555  4.671  4.4701  0.7814  3.6887  Yes
+ proposed  44.597  0.310  4.4701  0.7814  3.6887  Yes
+ sparse  759.588  5.275  4.4701  0.7814  3.6887  Yes
+ ann  718.885  4.992  4.4701  0.7814  3.6887  Yes
+ 11x18  paper  198  1113.388  5.623  7.0657  1.0497  6.0161  Yes
+ hybrid  960.404  4.851  7.0657  1.0497  6.0161  Yes
+ proposed  94.141  0.475  7.0657  1.0497  6.0161  Yes
+ sparse  1231.539  6.220  7.0657  1.0497  6.0161  Yes
+ ann  1068.393  5.396  7.0657  1.0497  6.0161  Yes
+The experimental results of Table 1 show that, within this scale range, most methods 
+achieve identical or highly similar total costs and final reconstruction structures. This 
+indicates that, under sufficiently accurate visual matching, the front-end module already 
+provides high-quality candidate edge relationships. As a result, although different 
+assembly strategies follow different search paths, they often converge to the same or 
+similar solutions. This observation also validates the stability and reliability of the edge 
+matching module.
+In terms of computational efficiency, significant differences are observed among the 
+methods. As shown in Fig.4, the proposed method consistently achieves the best 
+efficiency across all tested scales. This is mainly because it adopts a more localized 
+greedy strategy in the perimeter stage and a lightweight incremental filling mechanism in 
+the interior stage, thus reducing the overhead caused by global candidate search and 
+repeated evaluation. For medium-scale puzzles (approximately 100–200 pieces), the 
+32
+
+===== PAGE 34 =====
+runtime of proposed is typically reduced by about one order of magnitude compared to 
+hybrid, demonstrating the advantage of localized assembly strategies when candidate 
+matching quality is high.
+20 40 60 80 100 120 140 160 180 20010-2
+10-1
+100
+101
+102
+103
+104
+paperhybridproposedsparseann
+Figure 4: Assembly runtime versus puzzle size for different global assembly strategies.
+In contrast, the paper method emphasizes global consistency, using more complex 
+candidate loop search and slot constraints in the perimeter stage, as well as more 
+exhaustive 𝑘-best search and refinement in the interior stage. However, no consistent 
+advantage in reconstruction quality over hybrid or proposed is observed in the 
+experiments, while its computational cost is significantly higher. Therefore, paper serves 
+better as a stable but computationally expensive baseline rather than a practical default 
+choice.
+The hybrid method achieves a good balance between robustness and efficiency. By 
+retaining the perimeter strategy of paper, it maintains stable boundary reconstruction, 
+while its lightweight interior filling improves efficiency. In small- and medium-scale 
+puzzles, hybrid often achieves similar reconstruction quality to paper with a better 
+33
+
+===== PAGE 35 =====
+runtime, making it a practical baseline.
+In addition, the sparse and ann methods focus on candidate relationship compression. 
+However, in current experimental settings, these methods do not show clear advantages: 
+their runtime is higher than hybrid, and no significant improvement in reconstruction 
+quality is observed. This suggests that, under the current data and feature quality, the 
+additional preprocessing cost introduced by candidate compression or retrieval is not 
+fully compensated by the reduction in subsequent search space.
+In general, for small- and medium-scale puzzles, the differences among the methods 
+mainly lie in computational efficiency and error propagation behavior, rather than in the 
+final reconstruction quality. Among them, proposed achieves the best efficiency, hybrid
+provides a balanced and robust baseline, and paper serves as a reference method 
+emphasizing global consistency.
+Large-Scale Results When the puzzle size further increases to large-scale settings 
+(e.g., 17 × 29 and 24 × 41), the direct extension of small- and medium-scale methods 
+(paper, hybrid, and proposed) fails to produce stable results, with the standard success 
+rate approaching zero. This indicates that although the perimeter-first strategy works 
+well for smaller puzzles, its effectiveness deteriorates rapidly as the scale increases due to 
+search space expansion and error accumulation.
+To address this issue, a specialized large-scale assembly strategy is introduced. While 
+still following the boundary-first then interior reconstruction paradigm, it places stronger 
+emphasis on structural constraints and multi-candidate preservation. On one hand, the 
+paper applies more conservative and robust filtering to boundary candidates to improve 
+the reliability of perimeter reconstruction. On the other hand, in the interior stage, it 
+adopts a frontier or 𝑘-best style multi-branch exploration strategy, where multiple 
+candidate solutions are maintained and gradually refined. This reduces the impact of 
+early errors on a single solution path.
+34
+
+===== PAGE 36 =====
+Table 2: Large-Scale Assembly Results.
+ Dataset  Algorithm 𝑇𝑎𝑠𝑠𝑒𝑚𝑏𝑙𝑦 (s) 𝑡𝑝𝑖𝑒𝑐𝑒 (s) 𝑆𝑡𝑜𝑡𝑎𝑙 𝑆𝑏𝑜𝑢𝑛𝑑𝑎𝑟𝑦 𝑆𝑖𝑛𝑡𝑒𝑟𝑖𝑜𝑟  TA Success Rate
+ 17x29  paper  860.973  1.746  297.5510  4.4569  293.0941  1.0000
+ hybrid  875.346  1.776  275.9881  4.4569  271.5312  1.0000
+ proposed  885.858  1.797  275.9881  4.4569  271.5312  1.0000
+ large-scale  40.804  0.083  87.8137  9.1530  78.6607  1.0000
+ 24x41  large-scale  488.261  0.496  72.3624  4.8363  67.5260  1.0000
+The experimental results of Table 2 show that, although the large-scale strategy may 
+still be considered unsuccessful under the standard success rate metric, it achieves a 
+transform-aware success rate of 1.0. This indicates that the global structure of the puzzle 
+is correctly reconstructed, and the failure mainly results from consistent global 
+transformations (e.g., rotation or reflection), rather than incorrect local adjacency 
+relationships.
+In terms of computational efficiency, the large-scale strategy also shows significant 
+advantages compared to directly extending small-scale methods. For example, at around 
+500 pieces, its runtime is reduced by more than one order of magnitude compared to 
+paper, hybrid, and proposed, while also achieving lower total cost. This shows that 
+specialized strategies are necessary for large-scale puzzles and a simple extension of 
+small-scale methods is not sufficient.
+Failure Cases and Error Analysis Although the proposed matching and assembly 
+framework performs reliably on most tested instances, several characteristic failure modes 
+can still be observed. The first failure mode is an incorrect early perimeter commitment. 
+When a boundary piece is assigned to a wrong slot because several candidates have very 
+similar compatibility scores, the resulting perimeter inconsistency propagates to the 
+interior and makes later correction difficult. The second failure mode is local ambiguity 
+between geometrically similar interior edges, where two candidate neighbors have 
+comparable boundary shape and curvature, causing an incorrect adjacency to be selected. 
+35
+
+===== PAGE 37 =====
+The third case is not a local matching failure but a global alignment discrepancy: in 
+some large-scale results, the reconstructed layout preserves the correct adjacency 
+structure but differs from the reference by a consistent global rotation or reflection. 
+Representative examples of these cases are shown in Fig. 5.
+(a) Boundary-stage failure.
+ (b) Interior mismatch.
+Figure 5: Representative failure cases in puzzle assembly. The left example shows a 
+boundary-stage failure, where an incorrect perimeter arrangement affects later reconstruc­
+tion. The right example shows an interior failure, where local geometric ambiguity leads 
+to incorrect adjacency assignments.
+Summary of Results Overall, the experimental results show that different global 
+assembly strategies exhibit distinct behaviors under different puzzle scales. For small- 
+and medium-scale puzzles, most methods achieve similar reconstruction quality, 
+indicating that the visual matching module provides stable and reliable candidate 
+relationships. In this case, the main differences lie in computational efficiency rather than 
+in quality in the final solution. The proposed method achieves the best efficiency, hybrid
+provides a good balance between robustness and efficiency, and paper serves as a baseline 
+emphasizing global constraints.
+For large-scale puzzles, small- and medium-scale methods fail to maintain stable 
+performance, indicating that their search strategies and error correction mechanisms do 
+not scale well. In contrast, the specialized large-scale strategy achieves better structural 
+reconstruction while significantly reducing computational cost, demonstrating stronger 
+scalability.
+36
+
+===== PAGE 38 =====
+In general, the results indicate that the performance of a puzzle solving system 
+depends not only on local edge matching quality, but also on whether the global 
+assembly strategy is well matched to the problem scale. Since the visual matching 
+module provides stable input, the key factor determining performance differences lies in 
+the design of global assembly strategies, including boundary construction, candidate 
+compression, and interior assembly.
+4.3 Robotic Execution in Simulation
+To verify whether the visual matching and global assembly results can be translated into 
+executable robotic action sequences, the puzzle task is tested in the MuJoCo simulation 
+environment through a complete execution pipeline. The goal of this part is not to 
+re-evaluate the puzzle matching algorithm itself, but to examine whether, given the 
+known identity, target position, and target orientation of each puzzle piece, the system 
+can reliably complete the full process of detecting the current piece pose, grasping, 
+transporting, and placing.
+In the experimental setup, the completed visual matching and global assembly results 
+are used as input and converted to structured assembly target information. For each 
+assembly task, only one puzzle piece is placed in a fixed loading area. A top-view camera 
+is used to detect its current position, and the detection result is assigned to the 
+coordinate system of the unified world and robots. The dual-arm robot then retrieves the 
+corresponding target position and orientation based on the piece identity and performs 
+the grasping and placement operations. This setup allows the experiment to focus on the 
+sequential assembly process driven by visual results, avoiding additional occlusion and 
+interference in the simulation environment. The process is shown in Fig.6.
+The experimental results show that, for test cases within the workspace, the system 
+can reliably complete the sequential process of detection, grasping, transport, and 
+placement, without significant failures. For target positions that are reachable, the 
+37
+
+===== PAGE 39 =====
+a)
+d)
+b)
+e)
+c)
+f)
+Figure 6: Robotic execution pipeline for puzzle assembly. (a) Initial state. (b) The robot 
+grasps the puzzle piece. (c) The piece is transported. (d) The robot moves above the 
+target position. (e) The piece is placed. (f) The robot returns to the initial state for the 
+next piece.
+robotic arms are able to move the puzzle pieces from the loading area to the designated 
+assembly positions, and maintain stable execution over continuous operations. This 
+indicates that the puzzle layout generated by the visual matching and global assembly 
+modules can be effectively translated into executable robot actions, forming a complete 
+pipeline of perception, matching, and execution.
+In terms of execution accuracy, the observed errors mainly come from two sources: 
+small localization errors during camera-based pose estimation and coordinate 
+transformation, and slight pose deviations during contact and release in simulation.
+However, under the current experimental settings, these errors typically do not break 
+the correct adjacency relationships between puzzle pieces and have limited impact on the 
+results. Compared to local placement errors, the main limitation of the current system 
+comes from geometric constraints of the workspace due to the limited capabilities of the 
+robotic arm. Therefore, simulation experiments also reflect the spatial coupling between 
+robot configuration, loading area, and puzzle assembly region.
+Furthermore, the experiments show that the system exhibits a certain degree of 
+robustness in the sequential assembly process. Even when slight placement errors occur 
+38
+
+===== PAGE 40 =====
+for individual pieces, subsequent pieces can still be assembled based on the existing 
+structure without immediately interrupting the overall process. This indicates that the 
+assembly process has some tolerance for small placement errors at the current accuracy 
+level.
+Overall, the MuJoCo simulation experiments validate the feasibility of the proposed 
+method at the execution level. The puzzle layout generated by visual matching and 
+global assembly is not only valid at the algorithmic level, but can also be successfully 
+mapped to executable robotic grasping and placement tasks. These results demonstrate 
+that the proposed system provides a complete closed-loop validation from visual 
+perception to physical execution, and lay the foundation for future deployment on real 
+robotic platforms.
+4.4 Discussion
+Based on the experimental results of visual matching, global assembly, and robotic 
+execution, the following observations can be made regarding the proposed method.
+First, from the perspective of the overall framework, the effectiveness of the proposed 
+pipeline combining local geometric matching, global structural optimization, and 
+execution mapping is validated. The experiments show that the visual module can 
+reliably extract corner and boundary information from puzzle pieces and construct 
+discriminative edge matching relationships. Second, the global assembly module can 
+recover a consistent puzzle structure. Furthermore, the resulting layout can be 
+successfully translated into executable robotic grasping and placement actions. Therefore, 
+the proposed method not only achieves puzzle reconstruction at the algorithmic level, but 
+also demonstrates feasibility at the execution level in a closed-loop manner.
+Second, the comparison of different assembly strategies shows that for small- and 
+medium-scale puzzles, the main differences lie in computational efficiency rather than 
+final reconstruction quality. This indicates that, under high-quality edge matching, the 
+39
+
+===== PAGE 41 =====
+front-end module already provides stable candidate relationships, allowing most methods 
+to converge to similar solutions. Under this condition, locally greedy strategies (e.g., 
+proposed) can significantly improve efficiency while maintaining comparable results, while 
+hybrid provides a good balance between efficiency and robustness. In contrast, the paper
+method, which emphasizes global search, does not translate its higher computational cost 
+into consistent quality improvements.
+As the puzzle size increases, the main challenge shifts from finding an optimal 
+solution to controlling search space growth and error propagation. The rapid increase in 
+candidate edge pairs makes small-scale methods difficult to extend directly, requiring 
+stronger structural constraints and multi-candidate exploration strategies. This suggests 
+that large-scale puzzle solving is not merely a matter of scaling up, but also requires 
+algorithmic adaptation to combinatorial complexity.
+The experiments also show that the effectiveness of candidate compression strategies 
+is highly condition-dependent. When edge features are already sufficiently discriminative, 
+additional filtering or retrieval steps do not necessarily provide benefits, and their 
+preprocessing cost may offset the gains from reduced search space. This indicates that 
+the usefulness of such strategies depends on the quality of the front-end matching.
+Furthermore, large-scale experiments highlight the importance of evaluation metrics. 
+When the reconstructed solution differs from the reference only by a global rotation or 
+reflection, the standard success rate may underestimate the performance. Therefore, the 
+transform-aware success rate provides a more appropriate measure of structural 
+correctness, suggesting that evaluation criteria should be adapted to problem 
+characteristics on larger scales.
+At the execution level, simulation results demonstrate that visual outputs and global 
+layouts can be reliably translated into robotic action sequences, confirming the feasibility 
+of a perception-to-execution pipeline. However, it should be noted that the current 
+validation is limited to simulation, and its primary purpose is to verify pipeline 
+40
+
+===== PAGE 42 =====
+consistency rather than fully evaluate real-world robotic performance.
+Despite the promising results, several limitations remain. First, the visual matching 
+module relies on geometric boundary features, and its robustness under noisy or 
+degraded boundaries requires further validation. Second, the robotic execution has not 
+yet been systematically tested on real hardware, where calibration errors and contact 
+uncertainties may affect performance. Finally, although scalability is improved for 
+large-scale puzzles, there is still room for optimization in computational efficiency.
+41
+
+===== PAGE 43 =====
+Chapter 5 Conclusion and Future Work
+5.1 Conclusion
+This thesis addresses irregular jigsaw puzzle solving by developing a unified framework 
+that integrates visual matching, global assembly, and robotic execution in simulation. 
+The system takes puzzle fragments as input and extracts contours, corner points, and 
+boundary geometric features to construct edge compatibility relationships. It then 
+recovers the puzzle structure through global assembly strategies. The resulting layout is 
+then mapped to executable robotic actions and validated in the MuJoCo simulation 
+environment, forming a complete pipeline of perception, matching, and execution.
+In the visual matching stage, a geometry-based edge matching method is designed, 
+where structural priors and candidate filtering mechanisms are used to reduce the search 
+space. Experimental results show that the proposed method provides stable candidate 
+edge relationships on different puzzle scales and data sources, providing a reliable 
+foundation for the subsequent assembly stage.
+In the global assembly stage, multiple strategies are compared across different puzzle 
+scales. The results show that for small- and medium-scale puzzles, different methods 
+achieve similar reconstruction quality, with differences mainly in computational efficiency. 
+The proposed method achieves the highest efficiency, while hybrid provides a good 
+balance between efficiency and robustness. For large-scale puzzles, small-scale methods 
+cannot be directly scaled, and specialized strategies are required. The results further 
+indicate that system performance depends not only on local matching accuracy, but also 
+on how well the global assembly strategy adapts to the problem scale.
+At the execution level, the proposed framework is further validated in the MuJoCo 
+simulation environment. The results show that the system can reliably translate visual 
+matching and global assembly results into robotic operations, including detection, 
+grasping, transport, and placement. This demonstrates that the proposed method not 
+42
+
+===== PAGE 44 =====
+only reconstructs puzzle structures at the algorithmic level, but also provides a feasible 
+basis for deployment on robotic systems.
+In summary, this work demonstrates the feasibility of a complete pipeline for puzzle 
+solving from visual perception to robotic execution. The results indicate that, given 
+reliable visual matching, system performance is largely determined by how well the global 
+assembly strategy adapts to the problem scale. This work provides both a system-level 
+validation for irregular puzzle solving and a reference for further integration of 
+vision-based algorithms with robotic manipulation.
+5.2 Future Work
+Although the proposed system achieves stable performance under the current 
+experimental settings, several directions remain for further exploration.
+First, in the visual matching stage, the current method mainly relies on geometric 
+boundary features. Its robustness may be limited in scenarios with poor boundary 
+quality, strong noise, or rich texture information. Future work could incorporate texture, 
+color, or learning-based feature representations to improve discriminative ability and 
+generalization in complex real-world conditions.
+Second, in the global assembly stage, as the puzzle size increases, the number of 
+candidate edges and the combinatorial search space grow rapidly, posing challenges in 
+both efficiency and stability. Future work may focus on designing more efficient global 
+assembly strategies and candidate reduction mechanisms, such as stronger structured 
+pruning, more effective local refinement strategies, and optimization frameworks better 
+suited for large-scale problems.
+Finally, in terms of robotic execution, the current system is mainly validated in the 
+MuJoCo simulation environment. Future work can extend the framework to real robotic 
+platforms, incorporating more accurate pose estimation, more stable grasping strategies, 
+and improved contact modeling to evaluate system performance under real-world 
+43
+
+===== PAGE 45 =====
+conditions in terms of stability, repeatability, and robustness.
+Overall, further research on visual matching robustness, large-scale assembly 
+efficiency, and real-world robotic deployment will further improve both the performance 
+and practical applicability of puzzle solving systems.
+44
+
+===== PAGE 46 =====
+References
+[1] T. S. Cho, S. Avidan, and W. T. Freeman, “ A probabilistic image jigsaw puzzle 
+solver,” in Proceedings of the IEEE Conference on Computer Vision and Pattern 
+Recognition (CVPR), 2010, pp. 183–190. DOI: 10.1109/CVPR.2010.5540212.
+[2] D. Pomeranz, M. Shemesh, and O. Ben-Shahar, “ A fully automated greedy square 
+jigsaw puzzle solver,” in Proceedings of the IEEE Conference on Computer Vision 
+and Pattern Recognition (CVPR), 2011, pp. 9–16. DOI: 
+10.1109/CVPR.2011.5995331.
+[3] T. R. Nielsen, P. Drewsen, and K. Hansen, “ Solving jigsaw puzzles using image 
+features,” Pattern Recognition Letters, vol. 29, no. 14, pp. 1924–1933, 2008. DOI: 
+10.1016/j.patrec.2008.05.027.
+[4] C.-H. Ma, C.-L. Lu, and H.-C. Shih, “ Vision-based jigsaw puzzle solving with a 
+robotic arm,” Sensors, vol. 23, no. 15, p. 6913, 2023.
+[5] Q.-X. Huang, S. Flöry, N. Gelfand, M. Hofer, and H. Pottmann, “ Reassembling 
+fractured objects by geometric matching,” ACM Transactions on Graphics, vol. 25, 
+no. 3, pp. 569–578, 2006. DOI: 10.1145/1141911.1141925.
+[6] A. Willis and D. B. Cooper, “ Computational reconstruction of ancient artifacts,”
+IEEE Signal Processing Magazine, vol. 25, no. 4, pp. 65–83, 2008. DOI: 
+10.1109/msp.2008.923101.
+[7] B. G. Burdea and H. J. Wolfson, “ Solving jigsaw puzzles by a robot,” IEEE 
+Transactions on Robotics and Automation, vol. 5, no. 6, pp. 752–764, 1989. DOI: 
+10.1109/70.88097.
+[8] K. Son, J. Hays, and D. B. Cooper, “ Solving square jigsaw puzzles with loop 
+constraints,” in European Conference on Computer Vision (ECCV), 2014, 
+pp. 32–46. DOI: 10.1007/978-3-319-10599-4_3.
+45
+
+===== PAGE 47 =====
+[9] R. Yu, C. Russell, and L. de Agapito, “ Solving jigsaw puzzles with linear 
+programming,” arXiv preprint arXiv:1511.04472, 2015.
+[10] M. Noroozi and P. Favaro, “ Unsupervised learning of visual representations by 
+solving jigsaw puzzles,” arXiv preprint arXiv:1603.09246, 2016.
+[11] A. C. Gallagher, “ Jigsaw puzzles with pieces of unknown orientation,” in 
+Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition 
+(CVPR), 2012, pp. 382–389. DOI: 10.1109/CVPR.2012.6247699.
+[12] G. Paikin and A. Tal, “ Solving multiple square jigsaw puzzles with missing pieces,”
+in Proceedings of the IEEE Conference on Computer Vision and Pattern 
+Recognition (CVPR), 2015, pp. 4832–4839. DOI: 10.1109/CVPR.2015.7299116.
+[13] D. Sholomon, O. David, and N. S. Netanyahu, “ A genetic algorithm-based solver 
+for very large jigsaw puzzles,” in Proceedings of the IEEE Conference on Computer 
+Vision and Pattern Recognition (CVPR), 2013, pp. 1767–1774.
+[14] K. Son, D. Moreno, J. Hays, and D. B. Cooper, “ Solving small-piece jigsaw puzzles 
+by growing consensus,” in Proceedings of the IEEE Conference on Computer Vision 
+and Pattern Recognition (CVPR), 2016, pp. 1193–1201. DOI: 
+10.1109/CVPR.2016.134.
+[15] V. Huroyan, G. Lerman, and H.-T. Wu, “ Solving jigsaw puzzles by the graph 
+connection laplacian,” SIAM Journal on Imaging Sciences, vol. 13, no. 4, 
+pp. 1717–1753, 2020. DOI: 10.1137/19M1290760.
+[16] D. Bridger, D. Danon, and A. Tal, “ Solving jigsaw puzzles with eroded 
+boundaries,” arXiv preprint arXiv:1912.00755, 2019.
+[17] R. Li, S. Liu, G. Wang, G. Liu, and B. Zeng, “ Jigsawgan: Auxiliary learning for 
+solving jigsaw puzzles with generative adversarial networks,” IEEE Transactions on 
+Image Processing, vol. 31, pp. 513–524, 2022. DOI: 10.1109/TIP.2021.3120052.
+46
+
+===== PAGE 48 =====
+[18] D. Talon, A. Del Bue, and S. James, “ Ganzzle: Reframing jigsaw puzzle solving as 
+a retrieval task using a generative mental image,” arXiv preprint arXiv:2207.05634, 
+2022.
+[19] G. Scarpellini, S. Fiorini, F. Giuliari, P. Morerio, and A. Del Bue, “ Diffassemble: A 
+unified graph-diffusion model for 2d and 3d reassembly,” arXiv preprint 
+arXiv:2402.19302, 2024.
+[20] M. Khoroshiltseva, L. Palmieri, S. Aslan, S. Vascon, and M. Pelillo, “ Nash meets 
+wertheimer: Using good continuation in jigsaw puzzles,” arXiv preprint 
+arXiv:2410.16857, 2024.
+[21] G. Heck, N. Lermé, and S. Le Hégarat-Mascle, “ Solving jigsaw puzzles with vision 
+transformers,” Pattern Analysis and Applications, vol. 28, 2025.
+[22] S. Markaki and C. Panagiotakis, “ Jigsaw puzzle solving techniques and 
+applications: A survey,” The Visual Computer, vol. 39, no. 10, pp. 4405–4421, 2022.
+DOI: 10.1007/s00371-022-02598-9.
+[23] S. Yılmaz and V. V. Nabiyev, “ Comprehensive survey of the solving puzzle 
+problems,” Computer Science Review, vol. 50, p. 100 586, 2023. DOI: 
+10.1016/j.cosrev.2023.100586.
+[24] O. Balogh and Z. Vámossy, “ Solving jigsaw puzzles using computer vision and 
+curve similarity measures,” in IEEE International Symposium on Applied 
+Computational Intelligence and Informatics (SACI), 2023, pp. 807–810. DOI: 
+10.1109/SACI58269.2023.10158589.
+[25] C. Le and X. Li, “ Jigsawnet: Shredded image reassembly using convolutional neural 
+network and loop-based composition,” IEEE Transactions on Image Processing, 
+vol. 28, no. 8, pp. 4000–4015, 2019. DOI: 10.1109/TIP.2019.2903298.
+47
+
+===== PAGE 49 =====
+[26] A. M. Villegas-Suarez, C. Lopez, and I. Sipiran, “ Matchmakernet: Enabling 
+fragment matching for cultural heritage analysis,” in Proceedings of the IEEE/CVF 
+International Conference on Computer Vision Workshops (ICCVW), 2023, 
+pp. 1624–1633. DOI: 10.1109/ICCVW60793.2023.00178.
+[27] A. Islam, S. Fiorini, S. James, P. Morerio, and A. Del Bue, “ Reassemblenet: 
+Learnable keypoints and diffusion for 2d fresco reconstruction,” arXiv preprint 
+arXiv:2505.21117, 2025.
+[28] Y. Chen, X. Shen, Y. Liu, Q. Tao, and J. A. K. Suykens, “ Jigsaw-vit: Learning 
+jigsaw puzzles in vision transformer,” arXiv preprint arXiv:2207.11971, 2023.
+[29] T. Uelwer et al., “ A survey on self-supervised methods for visual representation 
+learning,” Machine Learning, vol. 114, no. 4, 2025. DOI: 
+10.1007/s10994-024-06708-7.
+[30] G. Kim, H. Cho, and H. Nam, “ Solving jigsaw puzzles by predicting fragment’s 
+coordinate based on vision transformer,” Expert Systems with Applications, 
+vol. 272, p. 126 776, 2025. DOI: 10.1016/j.eswa.2025.126776.
+[31] A. Hafez, M. I. Awad, W. Gomaa, and S. A. Maged, “ Meta reinforcement learning 
+for robust and adaptable robotic assembly tasks,” in International Conference on 
+Computer Engineering and Systems (ICCES), 2021, pp. 1–7. DOI: 
+10.1109/ICCES54031.2021.9686128.
+[32] J. Mahler et al., “ Dex-net 2.0: Deep learning to plan robust grasps with synthetic 
+point clouds and analytic grasp metrics,” arXiv preprint arXiv:1703.09312, 2017.
+[33] C. R. Garrett, T. Lozano-Pérez, and L. P. Kaelbling, “ Pddlstream: Integrating 
+symbolic planners and blackbox samplers via optimistic adaptive planning,” arXiv 
+preprint arXiv:1802.08705, 2020.
+48
+
+===== PAGE 50 =====
+[34] A. Zeng, S. Song, J. Lee, A. Rodriguez, and T. Funkhouser, “ Tossingbot: Learning 
+to throw arbitrary objects with residual physics,” IEEE Transactions on Robotics, 
+vol. 36, no. 4, pp. 1307–1319, 2020. DOI: 10.1109/TRO.2020.2988642.
+[35] W. Kabsch, “ A solution for the best rotation to relate two sets of vectors,” Acta 
+Crystallographica Section A, vol. 32, no. 5, pp. 922–923, 1976. DOI: 
+10.1107/S0567739476001873.
+49

@@ -1,0 +1,433 @@
+{
+  "created_at": "2026-03-26T14:49:10",
+  "input_corner_json_dir": "results/puzzle_cutting_5x9/piece_corners_json",
+  "output_edge_json_dir": "results/puzzle_cutting_5x9/piece_edges_json",
+  "num_total": 45,
+  "num_success": 45,
+  "num_fail": 0,
+  "config": {
+    "edge_samples": 200,
+    "trim_ratio_each_end": 0.04
+  },
+  "piece_group_counts": {
+    "boundary": 24,
+    "interior": 21
+  },
+  "piece_type_counts": {
+    "corner": 4,
+    "border": 20,
+    "interior": 21
+  },
+  "boundary_piece_ids": [
+    "0001_piece_001",
+    "0003_piece_003",
+    "0006_piece_006",
+    "0010_piece_010",
+    "0012_piece_012",
+    "0013_piece_013",
+    "0017_piece_017",
+    "0018_piece_018",
+    "0019_piece_019",
+    "0026_piece_026",
+    "0027_piece_027",
+    "0030_piece_030",
+    "0031_piece_031",
+    "0032_piece_032",
+    "0033_piece_033",
+    "0034_piece_034",
+    "0035_piece_035",
+    "0036_piece_036",
+    "0038_piece_038",
+    "0039_piece_039",
+    "0042_piece_042",
+    "0043_piece_043",
+    "0044_piece_044",
+    "0045_piece_045"
+  ],
+  "interior_piece_ids": [
+    "0002_piece_002",
+    "0004_piece_004",
+    "0005_piece_005",
+    "0007_piece_007",
+    "0008_piece_008",
+    "0009_piece_009",
+    "0011_piece_011",
+    "0014_piece_014",
+    "0015_piece_015",
+    "0016_piece_016",
+    "0020_piece_020",
+    "0021_piece_021",
+    "0022_piece_022",
+    "0023_piece_023",
+    "0024_piece_024",
+    "0025_piece_025",
+    "0028_piece_028",
+    "0029_piece_029",
+    "0037_piece_037",
+    "0040_piece_040",
+    "0041_piece_041"
+  ],
+  "fail_items": [],
+  "items": [
+    {
+      "piece_order": 1,
+      "piece_id": "0001_piece_001",
+      "image_name": "piece_001.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0001_piece_001_edges.json"
+    },
+    {
+      "piece_order": 2,
+      "piece_id": "0002_piece_002",
+      "image_name": "piece_002.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0002_piece_002_edges.json"
+    },
+    {
+      "piece_order": 3,
+      "piece_id": "0003_piece_003",
+      "image_name": "piece_003.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0003_piece_003_edges.json"
+    },
+    {
+      "piece_order": 4,
+      "piece_id": "0004_piece_004",
+      "image_name": "piece_004.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0004_piece_004_edges.json"
+    },
+    {
+      "piece_order": 5,
+      "piece_id": "0005_piece_005",
+      "image_name": "piece_005.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0005_piece_005_edges.json"
+    },
+    {
+      "piece_order": 6,
+      "piece_id": "0006_piece_006",
+      "image_name": "piece_006.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0006_piece_006_edges.json"
+    },
+    {
+      "piece_order": 7,
+      "piece_id": "0007_piece_007",
+      "image_name": "piece_007.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0007_piece_007_edges.json"
+    },
+    {
+      "piece_order": 8,
+      "piece_id": "0008_piece_008",
+      "image_name": "piece_008.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0008_piece_008_edges.json"
+    },
+    {
+      "piece_order": 9,
+      "piece_id": "0009_piece_009",
+      "image_name": "piece_009.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0009_piece_009_edges.json"
+    },
+    {
+      "piece_order": 10,
+      "piece_id": "0010_piece_010",
+      "image_name": "piece_010.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0010_piece_010_edges.json"
+    },
+    {
+      "piece_order": 11,
+      "piece_id": "0011_piece_011",
+      "image_name": "piece_011.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0011_piece_011_edges.json"
+    },
+    {
+      "piece_order": 12,
+      "piece_id": "0012_piece_012",
+      "image_name": "piece_012.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0012_piece_012_edges.json"
+    },
+    {
+      "piece_order": 13,
+      "piece_id": "0013_piece_013",
+      "image_name": "piece_013.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0013_piece_013_edges.json"
+    },
+    {
+      "piece_order": 14,
+      "piece_id": "0014_piece_014",
+      "image_name": "piece_014.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0014_piece_014_edges.json"
+    },
+    {
+      "piece_order": 15,
+      "piece_id": "0015_piece_015",
+      "image_name": "piece_015.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0015_piece_015_edges.json"
+    },
+    {
+      "piece_order": 16,
+      "piece_id": "0016_piece_016",
+      "image_name": "piece_016.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0016_piece_016_edges.json"
+    },
+    {
+      "piece_order": 17,
+      "piece_id": "0017_piece_017",
+      "image_name": "piece_017.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0017_piece_017_edges.json"
+    },
+    {
+      "piece_order": 18,
+      "piece_id": "0018_piece_018",
+      "image_name": "piece_018.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0018_piece_018_edges.json"
+    },
+    {
+      "piece_order": 19,
+      "piece_id": "0019_piece_019",
+      "image_name": "piece_019.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0019_piece_019_edges.json"
+    },
+    {
+      "piece_order": 20,
+      "piece_id": "0020_piece_020",
+      "image_name": "piece_020.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0020_piece_020_edges.json"
+    },
+    {
+      "piece_order": 21,
+      "piece_id": "0021_piece_021",
+      "image_name": "piece_021.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0021_piece_021_edges.json"
+    },
+    {
+      "piece_order": 22,
+      "piece_id": "0022_piece_022",
+      "image_name": "piece_022.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0022_piece_022_edges.json"
+    },
+    {
+      "piece_order": 23,
+      "piece_id": "0023_piece_023",
+      "image_name": "piece_023.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0023_piece_023_edges.json"
+    },
+    {
+      "piece_order": 24,
+      "piece_id": "0024_piece_024",
+      "image_name": "piece_024.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0024_piece_024_edges.json"
+    },
+    {
+      "piece_order": 25,
+      "piece_id": "0025_piece_025",
+      "image_name": "piece_025.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0025_piece_025_edges.json"
+    },
+    {
+      "piece_order": 26,
+      "piece_id": "0026_piece_026",
+      "image_name": "piece_026.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0026_piece_026_edges.json"
+    },
+    {
+      "piece_order": 27,
+      "piece_id": "0027_piece_027",
+      "image_name": "piece_027.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0027_piece_027_edges.json"
+    },
+    {
+      "piece_order": 28,
+      "piece_id": "0028_piece_028",
+      "image_name": "piece_028.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0028_piece_028_edges.json"
+    },
+    {
+      "piece_order": 29,
+      "piece_id": "0029_piece_029",
+      "image_name": "piece_029.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0029_piece_029_edges.json"
+    },
+    {
+      "piece_order": 30,
+      "piece_id": "0030_piece_030",
+      "image_name": "piece_030.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0030_piece_030_edges.json"
+    },
+    {
+      "piece_order": 31,
+      "piece_id": "0031_piece_031",
+      "image_name": "piece_031.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0031_piece_031_edges.json"
+    },
+    {
+      "piece_order": 32,
+      "piece_id": "0032_piece_032",
+      "image_name": "piece_032.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0032_piece_032_edges.json"
+    },
+    {
+      "piece_order": 33,
+      "piece_id": "0033_piece_033",
+      "image_name": "piece_033.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0033_piece_033_edges.json"
+    },
+    {
+      "piece_order": 34,
+      "piece_id": "0034_piece_034",
+      "image_name": "piece_034.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0034_piece_034_edges.json"
+    },
+    {
+      "piece_order": 35,
+      "piece_id": "0035_piece_035",
+      "image_name": "piece_035.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0035_piece_035_edges.json"
+    },
+    {
+      "piece_order": 36,
+      "piece_id": "0036_piece_036",
+      "image_name": "piece_036.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0036_piece_036_edges.json"
+    },
+    {
+      "piece_order": 37,
+      "piece_id": "0037_piece_037",
+      "image_name": "piece_037.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0037_piece_037_edges.json"
+    },
+    {
+      "piece_order": 38,
+      "piece_id": "0038_piece_038",
+      "image_name": "piece_038.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0038_piece_038_edges.json"
+    },
+    {
+      "piece_order": 39,
+      "piece_id": "0039_piece_039",
+      "image_name": "piece_039.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "corner",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0039_piece_039_edges.json"
+    },
+    {
+      "piece_order": 40,
+      "piece_id": "0040_piece_040",
+      "image_name": "piece_040.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0040_piece_040_edges.json"
+    },
+    {
+      "piece_order": 41,
+      "piece_id": "0041_piece_041",
+      "image_name": "piece_041.jpg",
+      "piece_group_tag": "interior",
+      "piece_type_tag": "interior",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0041_piece_041_edges.json"
+    },
+    {
+      "piece_order": 42,
+      "piece_id": "0042_piece_042",
+      "image_name": "piece_042.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0042_piece_042_edges.json"
+    },
+    {
+      "piece_order": 43,
+      "piece_id": "0043_piece_043",
+      "image_name": "piece_043.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0043_piece_043_edges.json"
+    },
+    {
+      "piece_order": 44,
+      "piece_id": "0044_piece_044",
+      "image_name": "piece_044.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0044_piece_044_edges.json"
+    },
+    {
+      "piece_order": 45,
+      "piece_id": "0045_piece_045",
+      "image_name": "piece_045.jpg",
+      "piece_group_tag": "boundary",
+      "piece_type_tag": "border",
+      "edge_json_path": "results/puzzle_cutting_5x9/piece_edges_json/0045_piece_045_edges.json"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="meca_500_r3">
+  <link name="world" />
+  <joint name="meca_in_world" type="fixed">
+    <origin xyz="-.250 0 0.0" rpy="0 0 0" />
+    <parent link="world" />
+    <child link="meca_base_link" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="meca_base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_base.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_base_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="meca_axis_1_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j1.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j1_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_axis_1_joint" type="revolute">
+    <origin xyz="0.012498 0 0.091" rpy="0 0 0" />
+    <parent link="meca_base_link" />
+    <child link="meca_axis_1_link" />
+    <axis xyz="0 0 1" />
+    <limit effort="10.0" velocity="2.61799" lower="-3.05433" upper="3.05433" />
+  </joint>
+  <link name="meca_axis_2_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j2.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j2_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_axis_2_joint" type="revolute">
+    <origin xyz="0 0 0.044" rpy="0 0 0" />
+    <parent link="meca_axis_1_link" />
+    <child link="meca_axis_2_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="10.0" velocity="2.61799" lower="-1.22173048" upper="1.5708" />
+  </joint>
+  <link name="meca_axis_3_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j3.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j3_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_axis_3_joint" type="revolute">
+    <origin xyz="0 0 0.135" rpy="0 0 0" />
+    <parent link="meca_axis_2_link" />
+    <child link="meca_axis_3_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="10.0" velocity="3.14159" lower="-2.35619" upper="1.22173048" />
+  </joint>
+  <link name="meca_axis_4_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j4.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j4_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_axis_4_joint" type="revolute">
+    <origin xyz="0 0 0.038" rpy="0 0 0" />
+    <parent link="meca_axis_3_link" />
+    <child link="meca_axis_4_link" />
+    <axis xyz="1 0 0" />
+    <limit effort="10.0" velocity="5.23599" lower="-2.96706" upper="2.96706" />
+  </joint>
+  <link name="meca_axis_5_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j5.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j5_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_axis_5_joint" type="revolute">
+    <origin xyz="0.12 0 0" rpy="0 0 0" />
+    <parent link="meca_axis_4_link" />
+    <child link="meca_axis_5_link" />
+    <axis xyz="0 1 0" />
+    <limit effort="10.0" velocity="5.23599" lower="-2.00713" upper="2.00713" />
+  </joint>
+  <link name="meca_axis_6_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j6.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/meca_500_r3_j6_collision.stl" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_axis_6_joint" type="revolute">
+    <origin xyz="0.07 0 0" rpy="0 0 0" />
+    <parent link="meca_axis_5_link" />
+    <child link="meca_axis_6_link" />
+    <axis xyz="1 0 0" />
+    <limit effort="10.0" velocity="8.72665" lower="-3.14159" upper="3.14159" />
+  </joint>
+  <link name="meca_suction_tool_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/suction_tool_visual.stl" scale="0.0009 0.0009 0.0009" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/suction_tool_collision.stl" scale="0.0009 0.0009 0.0009" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="meca_suction_tool_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="3.141592653589793 0 1.5707963267948966" />
+    <parent link="meca_axis_6_link" />
+    <child link="meca_suction_tool_link" />
+  </joint>
+  <link name="meca_suction_tcp_link" />
+  <joint name="meca_suction_tcp_joint" type="fixed">
+    <origin xyz="0 0.0126 0.04005" rpy="0 0 0" />
+    <parent link="meca_suction_tool_link" />
+    <child link="meca_suction_tcp_link" />
+  </joint>
+</robot>

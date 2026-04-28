@@ -1,0 +1,6149 @@
+{
+  "created_at": "2026-03-26T16:11:10",
+  "input_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18",
+  "output_root": "results/puzzle_cutting_11x18",
+  "num_total": 198,
+  "num_success": 198,
+  "num_fail": 0,
+  "fail_items": [],
+  "items": [
+    {
+      "piece_order": 1,
+      "image_name": "piece_001.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_001.jpg",
+      "corner_indices_pred": [
+        615,
+        1834,
+        3037,
+        4255
+      ],
+      "corner_points_xy_pred": [
+        [
+          1082.0,
+          244.0
+        ],
+        [
+          1083.0,
+          1105.0
+        ],
+        [
+          245.0,
+          1105.0
+        ],
+        [
+          242.0,
+          243.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0001_piece_001_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0001_piece_001_corner.png"
+    },
+    {
+      "piece_order": 2,
+      "image_name": "piece_002.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_002.jpg",
+      "corner_indices_pred": [
+        1004,
+        2231,
+        3453,
+        4659
+      ],
+      "corner_points_xy_pred": [
+        [
+          1152.0,
+          255.0
+        ],
+        [
+          1152.0,
+          1115.0
+        ],
+        [
+          313.0,
+          1114.0
+        ],
+        [
+          315.0,
+          255.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0002_piece_002_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0002_piece_002_corner.png"
+    },
+    {
+      "piece_order": 3,
+      "image_name": "piece_003.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_003.jpg",
+      "corner_indices_pred": [
+        604,
+        1810,
+        3029,
+        4234
+      ],
+      "corner_points_xy_pred": [
+        [
+          1150.0,
+          224.0
+        ],
+        [
+          1152.0,
+          1085.0
+        ],
+        [
+          312.0,
+          1085.0
+        ],
+        [
+          313.0,
+          225.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0003_piece_003_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0003_piece_003_corner.png"
+    },
+    {
+      "piece_order": 4,
+      "image_name": "piece_004.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_004.jpg",
+      "corner_indices_pred": [
+        572,
+        1800,
+        2996,
+        4200
+      ],
+      "corner_points_xy_pred": [
+        [
+          1091.0,
+          341.0
+        ],
+        [
+          1091.0,
+          1202.0
+        ],
+        [
+          252.0,
+          1202.0
+        ],
+        [
+          251.0,
+          339.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0004_piece_004_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0004_piece_004_corner.png"
+    },
+    {
+      "piece_order": 5,
+      "image_name": "piece_005.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_005.jpg",
+      "corner_indices_pred": [
+        283,
+        1510,
+        2736,
+        3953
+      ],
+      "corner_points_xy_pred": [
+        [
+          1063.0,
+          268.0
+        ],
+        [
+          1062.0,
+          1128.0
+        ],
+        [
+          224.0,
+          1128.0
+        ],
+        [
+          225.0,
+          267.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0005_piece_005_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0005_piece_005_corner.png"
+    },
+    {
+      "piece_order": 6,
+      "image_name": "piece_006.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_006.jpg",
+      "corner_indices_pred": [
+        835,
+        2043,
+        3252,
+        4463
+      ],
+      "corner_points_xy_pred": [
+        [
+          1081.0,
+          243.0
+        ],
+        [
+          1082.0,
+          1096.0
+        ],
+        [
+          243.0,
+          1097.0
+        ],
+        [
+          243.0,
+          243.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0006_piece_006_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0006_piece_006_corner.png"
+    },
+    {
+      "piece_order": 7,
+      "image_name": "piece_007.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_007.jpg",
+      "corner_indices_pred": [
+        262,
+        1482,
+        2682,
+        3915
+      ],
+      "corner_points_xy_pred": [
+        [
+          1181.0,
+          254.0
+        ],
+        [
+          1181.0,
+          1114.0
+        ],
+        [
+          342.0,
+          1116.0
+        ],
+        [
+          343.0,
+          253.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0007_piece_007_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0007_piece_007_corner.png"
+    },
+    {
+      "piece_order": 8,
+      "image_name": "piece_008.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_008.jpg",
+      "corner_indices_pred": [
+        619,
+        1834,
+        3021,
+        4241
+      ],
+      "corner_points_xy_pred": [
+        [
+          1083.0,
+          337.0
+        ],
+        [
+          1084.0,
+          1198.0
+        ],
+        [
+          247.0,
+          1198.0
+        ],
+        [
+          247.0,
+          336.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0008_piece_008_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0008_piece_008_corner.png"
+    },
+    {
+      "piece_order": 9,
+      "image_name": "piece_009.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_009.jpg",
+      "corner_indices_pred": [
+        583,
+        1794,
+        2986,
+        4219
+      ],
+      "corner_points_xy_pred": [
+        [
+          1076.0,
+          325.0
+        ],
+        [
+          1074.0,
+          1186.0
+        ],
+        [
+          235.0,
+          1187.0
+        ],
+        [
+          236.0,
+          326.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0009_piece_009_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0009_piece_009_corner.png"
+    },
+    {
+      "piece_order": 10,
+      "image_name": "piece_010.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_010.jpg",
+      "corner_indices_pred": [
+        1047,
+        2264,
+        3483,
+        4702
+      ],
+      "corner_points_xy_pred": [
+        [
+          1077.0,
+          256.0
+        ],
+        [
+          1079.0,
+          1118.0
+        ],
+        [
+          238.0,
+          1118.0
+        ],
+        [
+          241.0,
+          257.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0010_piece_010_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0010_piece_010_corner.png"
+    },
+    {
+      "piece_order": 11,
+      "image_name": "piece_011.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_011.jpg",
+      "corner_indices_pred": [
+        282,
+        1492,
+        2705,
+        3920
+      ],
+      "corner_points_xy_pred": [
+        [
+          1014.0,
+          180.0
+        ],
+        [
+          1013.0,
+          1040.0
+        ],
+        [
+          175.0,
+          1040.0
+        ],
+        [
+          174.0,
+          177.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0011_piece_011_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0011_piece_011_corner.png"
+    },
+    {
+      "piece_order": 12,
+      "image_name": "piece_012.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_012.jpg",
+      "corner_indices_pred": [
+        230,
+        1447,
+        2643,
+        3856
+      ],
+      "corner_points_xy_pred": [
+        [
+          1090.0,
+          179.0
+        ],
+        [
+          1089.0,
+          1040.0
+        ],
+        [
+          251.0,
+          1039.0
+        ],
+        [
+          250.0,
+          178.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0012_piece_012_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0012_piece_012_corner.png"
+    },
+    {
+      "piece_order": 13,
+      "image_name": "piece_013.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_013.jpg",
+      "corner_indices_pred": [
+        606,
+        1814,
+        2645,
+        3499
+      ],
+      "corner_points_xy_pred": [
+        [
+          1069.0,
+          360.0
+        ],
+        [
+          1068.0,
+          1213.0
+        ],
+        [
+          237.0,
+          1213.0
+        ],
+        [
+          237.0,
+          359.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0013_piece_013_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0013_piece_013_corner.png"
+    },
+    {
+      "piece_order": 14,
+      "image_name": "piece_014.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_014.jpg",
+      "corner_indices_pred": [
+        959,
+        2177,
+        3411,
+        4626
+      ],
+      "corner_points_xy_pred": [
+        [
+          997.0,
+          156.0
+        ],
+        [
+          995.0,
+          1017.0
+        ],
+        [
+          157.0,
+          1017.0
+        ],
+        [
+          159.0,
+          156.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0014_piece_014_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0014_piece_014_corner.png"
+    },
+    {
+      "piece_order": 15,
+      "image_name": "piece_015.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_015.jpg",
+      "corner_indices_pred": [
+        189,
+        1420,
+        2611,
+        3472
+      ],
+      "corner_points_xy_pred": [
+        [
+          1059.0,
+          161.0
+        ],
+        [
+          1058.0,
+          1021.0
+        ],
+        [
+          228.0,
+          1022.0
+        ],
+        [
+          228.0,
+          161.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0015_piece_015_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0015_piece_015_corner.png"
+    },
+    {
+      "piece_order": 16,
+      "image_name": "piece_016.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_016.jpg",
+      "corner_indices_pred": [
+        975,
+        2185,
+        3380,
+        4583
+      ],
+      "corner_points_xy_pred": [
+        [
+          999.0,
+          189.0
+        ],
+        [
+          998.0,
+          1050.0
+        ],
+        [
+          160.0,
+          1050.0
+        ],
+        [
+          160.0,
+          191.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0016_piece_016_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0016_piece_016_corner.png"
+    },
+    {
+      "piece_order": 17,
+      "image_name": "piece_017.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_017.jpg",
+      "corner_indices_pred": [
+        578,
+        1803,
+        3010,
+        4230
+      ],
+      "corner_points_xy_pred": [
+        [
+          1080.0,
+          347.0
+        ],
+        [
+          1080.0,
+          1207.0
+        ],
+        [
+          242.0,
+          1208.0
+        ],
+        [
+          242.0,
+          347.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0017_piece_017_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0017_piece_017_corner.png"
+    },
+    {
+      "piece_order": 18,
+      "image_name": "piece_018.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_018.jpg",
+      "corner_indices_pred": [
+        941,
+        2160,
+        2999,
+        4198
+      ],
+      "corner_points_xy_pred": [
+        [
+          993.0,
+          283.0
+        ],
+        [
+          993.0,
+          1137.0
+        ],
+        [
+          154.0,
+          1137.0
+        ],
+        [
+          154.0,
+          284.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0018_piece_018_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0018_piece_018_corner.png"
+    },
+    {
+      "piece_order": 19,
+      "image_name": "piece_019.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_019.jpg",
+      "corner_indices_pred": [
+        600,
+        1811,
+        3014,
+        4241
+      ],
+      "corner_points_xy_pred": [
+        [
+          1171.0,
+          290.0
+        ],
+        [
+          1169.0,
+          1152.0
+        ],
+        [
+          331.0,
+          1151.0
+        ],
+        [
+          330.0,
+          291.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0019_piece_019_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0019_piece_019_corner.png"
+    },
+    {
+      "piece_order": 20,
+      "image_name": "piece_020.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_020.jpg",
+      "corner_indices_pred": [
+        636,
+        1862,
+        3066,
+        4281
+      ],
+      "corner_points_xy_pred": [
+        [
+          1075.0,
+          242.0
+        ],
+        [
+          1072.0,
+          1104.0
+        ],
+        [
+          235.0,
+          1104.0
+        ],
+        [
+          236.0,
+          243.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0020_piece_020_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0020_piece_020_corner.png"
+    },
+    {
+      "piece_order": 21,
+      "image_name": "piece_021.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_021.jpg",
+      "corner_indices_pred": [
+        594,
+        1805,
+        3018,
+        4238
+      ],
+      "corner_points_xy_pred": [
+        [
+          1085.0,
+          342.0
+        ],
+        [
+          1086.0,
+          1202.0
+        ],
+        [
+          245.0,
+          1205.0
+        ],
+        [
+          248.0,
+          342.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0021_piece_021_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0021_piece_021_corner.png"
+    },
+    {
+      "piece_order": 22,
+      "image_name": "piece_022.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_022.jpg",
+      "corner_indices_pred": [
+        631,
+        1867,
+        3083,
+        4300
+      ],
+      "corner_points_xy_pred": [
+        [
+          1162.0,
+          223.0
+        ],
+        [
+          1161.0,
+          1084.0
+        ],
+        [
+          323.0,
+          1082.0
+        ],
+        [
+          324.0,
+          223.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0022_piece_022_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0022_piece_022_corner.png"
+    },
+    {
+      "piece_order": 23,
+      "image_name": "piece_023.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_023.jpg",
+      "corner_indices_pred": [
+        328,
+        1189,
+        2408,
+        3627
+      ],
+      "corner_points_xy_pred": [
+        [
+          1186.0,
+          267.0
+        ],
+        [
+          1186.0,
+          1128.0
+        ],
+        [
+          354.0,
+          1127.0
+        ],
+        [
+          356.0,
+          267.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0023_piece_023_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0023_piece_023_corner.png"
+    },
+    {
+      "piece_order": 24,
+      "image_name": "piece_024.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_024.jpg",
+      "corner_indices_pred": [
+        836,
+        2042,
+        3248,
+        4477
+      ],
+      "corner_points_xy_pred": [
+        [
+          985.0,
+          230.0
+        ],
+        [
+          985.0,
+          1082.0
+        ],
+        [
+          148.0,
+          1083.0
+        ],
+        [
+          146.0,
+          230.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0024_piece_024_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0024_piece_024_corner.png"
+    },
+    {
+      "piece_order": 25,
+      "image_name": "piece_025.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_025.jpg",
+      "corner_indices_pred": [
+        928,
+        2142,
+        3329,
+        4190
+      ],
+      "corner_points_xy_pred": [
+        [
+          969.0,
+          262.0
+        ],
+        [
+          968.0,
+          1122.0
+        ],
+        [
+          138.0,
+          1122.0
+        ],
+        [
+          138.0,
+          261.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0025_piece_025_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0025_piece_025_corner.png"
+    },
+    {
+      "piece_order": 26,
+      "image_name": "piece_026.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_026.jpg",
+      "corner_indices_pred": [
+        961,
+        2168,
+        3367,
+        4228
+      ],
+      "corner_points_xy_pred": [
+        [
+          1058.0,
+          169.0
+        ],
+        [
+          1057.0,
+          1031.0
+        ],
+        [
+          226.0,
+          1030.0
+        ],
+        [
+          226.0,
+          169.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0026_piece_026_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0026_piece_026_corner.png"
+    },
+    {
+      "piece_order": 27,
+      "image_name": "piece_027.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_027.jpg",
+      "corner_indices_pred": [
+        605,
+        1821,
+        3035,
+        4266
+      ],
+      "corner_points_xy_pred": [
+        [
+          1104.0,
+          241.0
+        ],
+        [
+          1106.0,
+          1103.0
+        ],
+        [
+          266.0,
+          1103.0
+        ],
+        [
+          266.0,
+          239.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0027_piece_027_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0027_piece_027_corner.png"
+    },
+    {
+      "piece_order": 28,
+      "image_name": "piece_028.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_028.jpg",
+      "corner_indices_pred": [
+        618,
+        1835,
+        3056,
+        4276
+      ],
+      "corner_points_xy_pred": [
+        [
+          1097.0,
+          380.0
+        ],
+        [
+          1097.0,
+          1241.0
+        ],
+        [
+          259.0,
+          1240.0
+        ],
+        [
+          260.0,
+          380.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0028_piece_028_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0028_piece_028_corner.png"
+    },
+    {
+      "piece_order": 29,
+      "image_name": "piece_029.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_029.jpg",
+      "corner_indices_pred": [
+        630,
+        1853,
+        3073,
+        3934
+      ],
+      "corner_points_xy_pred": [
+        [
+          965.0,
+          216.0
+        ],
+        [
+          966.0,
+          1077.0
+        ],
+        [
+          135.0,
+          1076.0
+        ],
+        [
+          135.0,
+          215.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0029_piece_029_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0029_piece_029_corner.png"
+    },
+    {
+      "piece_order": 30,
+      "image_name": "piece_030.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_030.jpg",
+      "corner_indices_pred": [
+        837,
+        2037,
+        3238,
+        4445
+      ],
+      "corner_points_xy_pred": [
+        [
+          1027.0,
+          154.0
+        ],
+        [
+          1027.0,
+          1007.0
+        ],
+        [
+          189.0,
+          1007.0
+        ],
+        [
+          187.0,
+          154.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0030_piece_030_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0030_piece_030_corner.png"
+    },
+    {
+      "piece_order": 31,
+      "image_name": "piece_031.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_031.jpg",
+      "corner_indices_pred": [
+        281,
+        1517,
+        2717,
+        3943
+      ],
+      "corner_points_xy_pred": [
+        [
+          1183.0,
+          255.0
+        ],
+        [
+          1183.0,
+          1115.0
+        ],
+        [
+          345.0,
+          1116.0
+        ],
+        [
+          345.0,
+          254.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0031_piece_031_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0031_piece_031_corner.png"
+    },
+    {
+      "piece_order": 32,
+      "image_name": "piece_032.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_032.jpg",
+      "corner_indices_pred": [
+        1051,
+        2285,
+        3510,
+        4747
+      ],
+      "corner_points_xy_pred": [
+        [
+          981.0,
+          150.0
+        ],
+        [
+          981.0,
+          1011.0
+        ],
+        [
+          142.0,
+          1012.0
+        ],
+        [
+          143.0,
+          151.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0032_piece_032_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0032_piece_032_corner.png"
+    },
+    {
+      "piece_order": 33,
+      "image_name": "piece_033.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_033.jpg",
+      "corner_indices_pred": [
+        598,
+        1816,
+        3034,
+        4271
+      ],
+      "corner_points_xy_pred": [
+        [
+          1120.0,
+          325.0
+        ],
+        [
+          1120.0,
+          1184.0
+        ],
+        [
+          280.0,
+          1185.0
+        ],
+        [
+          281.0,
+          325.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0033_piece_033_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0033_piece_033_corner.png"
+    },
+    {
+      "piece_order": 34,
+      "image_name": "piece_034.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_034.jpg",
+      "corner_indices_pred": [
+        588,
+        1825,
+        3042,
+        4270
+      ],
+      "corner_points_xy_pred": [
+        [
+          1080.0,
+          345.0
+        ],
+        [
+          1078.0,
+          1206.0
+        ],
+        [
+          239.0,
+          1207.0
+        ],
+        [
+          240.0,
+          346.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0034_piece_034_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0034_piece_034_corner.png"
+    },
+    {
+      "piece_order": 35,
+      "image_name": "piece_035.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_035.jpg",
+      "corner_indices_pred": [
+        246,
+        1444,
+        2653,
+        3883
+      ],
+      "corner_points_xy_pred": [
+        [
+          1016.0,
+          252.0
+        ],
+        [
+          1016.0,
+          1112.0
+        ],
+        [
+          179.0,
+          1112.0
+        ],
+        [
+          180.0,
+          251.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0035_piece_035_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0035_piece_035_corner.png"
+    },
+    {
+      "piece_order": 36,
+      "image_name": "piece_036.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_036.jpg",
+      "corner_indices_pred": [
+        596,
+        1833,
+        3042,
+        4257
+      ],
+      "corner_points_xy_pred": [
+        [
+          1101.0,
+          241.0
+        ],
+        [
+          1100.0,
+          1102.0
+        ],
+        [
+          263.0,
+          1102.0
+        ],
+        [
+          262.0,
+          242.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0036_piece_036_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0036_piece_036_corner.png"
+    },
+    {
+      "piece_order": 37,
+      "image_name": "piece_037.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_037.jpg",
+      "corner_indices_pred": [
+        284,
+        1503,
+        2342,
+        3552
+      ],
+      "corner_points_xy_pred": [
+        [
+          1105.0,
+          278.0
+        ],
+        [
+          1104.0,
+          1131.0
+        ],
+        [
+          265.0,
+          1131.0
+        ],
+        [
+          266.0,
+          277.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0037_piece_037_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0037_piece_037_corner.png"
+    },
+    {
+      "piece_order": 38,
+      "image_name": "piece_038.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_038.jpg",
+      "corner_indices_pred": [
+        836,
+        2045,
+        3265,
+        4475
+      ],
+      "corner_points_xy_pred": [
+        [
+          984.0,
+          137.0
+        ],
+        [
+          983.0,
+          990.0
+        ],
+        [
+          143.0,
+          992.0
+        ],
+        [
+          145.0,
+          137.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0038_piece_038_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0038_piece_038_corner.png"
+    },
+    {
+      "piece_order": 39,
+      "image_name": "piece_039.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_039.jpg",
+      "corner_indices_pred": [
+        606,
+        1824,
+        3036,
+        4259
+      ],
+      "corner_points_xy_pred": [
+        [
+          1013.0,
+          253.0
+        ],
+        [
+          1014.0,
+          1117.0
+        ],
+        [
+          175.0,
+          1115.0
+        ],
+        [
+          174.0,
+          255.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0039_piece_039_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0039_piece_039_corner.png"
+    },
+    {
+      "piece_order": 40,
+      "image_name": "piece_040.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_040.jpg",
+      "corner_indices_pred": [
+        610,
+        1837,
+        3055,
+        4284
+      ],
+      "corner_points_xy_pred": [
+        [
+          1078.0,
+          344.0
+        ],
+        [
+          1079.0,
+          1204.0
+        ],
+        [
+          242.0,
+          1204.0
+        ],
+        [
+          240.0,
+          345.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0040_piece_040_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0040_piece_040_corner.png"
+    },
+    {
+      "piece_order": 41,
+      "image_name": "piece_041.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_041.jpg",
+      "corner_indices_pred": [
+        902,
+        2121,
+        3331,
+        4552
+      ],
+      "corner_points_xy_pred": [
+        [
+          1163.0,
+          180.0
+        ],
+        [
+          1164.0,
+          1041.0
+        ],
+        [
+          326.0,
+          1042.0
+        ],
+        [
+          327.0,
+          180.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0041_piece_041_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0041_piece_041_corner.png"
+    },
+    {
+      "piece_order": 42,
+      "image_name": "piece_042.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_042.jpg",
+      "corner_indices_pred": [
+        248,
+        1468,
+        2673,
+        3899
+      ],
+      "corner_points_xy_pred": [
+        [
+          1081.0,
+          272.0
+        ],
+        [
+          1083.0,
+          1134.0
+        ],
+        [
+          245.0,
+          1133.0
+        ],
+        [
+          243.0,
+          271.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0042_piece_042_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0042_piece_042_corner.png"
+    },
+    {
+      "piece_order": 43,
+      "image_name": "piece_043.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_043.jpg",
+      "corner_indices_pred": [
+        597,
+        1811,
+        3017,
+        4225
+      ],
+      "corner_points_xy_pred": [
+        [
+          1076.0,
+          252.0
+        ],
+        [
+          1074.0,
+          1111.0
+        ],
+        [
+          238.0,
+          1112.0
+        ],
+        [
+          237.0,
+          251.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0043_piece_043_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0043_piece_043_corner.png"
+    },
+    {
+      "piece_order": 44,
+      "image_name": "piece_044.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_044.jpg",
+      "corner_indices_pred": [
+        1050,
+        2274,
+        3488,
+        4703
+      ],
+      "corner_points_xy_pred": [
+        [
+          1159.0,
+          268.0
+        ],
+        [
+          1160.0,
+          1126.0
+        ],
+        [
+          322.0,
+          1126.0
+        ],
+        [
+          320.0,
+          267.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0044_piece_044_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0044_piece_044_corner.png"
+    },
+    {
+      "piece_order": 45,
+      "image_name": "piece_045.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_045.jpg",
+      "corner_indices_pred": [
+        257,
+        1481,
+        2678,
+        3906
+      ],
+      "corner_points_xy_pred": [
+        [
+          1091.0,
+          263.0
+        ],
+        [
+          1093.0,
+          1124.0
+        ],
+        [
+          255.0,
+          1124.0
+        ],
+        [
+          254.0,
+          262.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0045_piece_045_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0045_piece_045_corner.png"
+    },
+    {
+      "piece_order": 46,
+      "image_name": "piece_046.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_046.jpg",
+      "corner_indices_pred": [
+        1035,
+        2249,
+        3472,
+        4698
+      ],
+      "corner_points_xy_pred": [
+        [
+          1071.0,
+          140.0
+        ],
+        [
+          1070.0,
+          1000.0
+        ],
+        [
+          231.0,
+          1000.0
+        ],
+        [
+          231.0,
+          140.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0046_piece_046_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0046_piece_046_corner.png"
+    },
+    {
+      "piece_order": 47,
+      "image_name": "piece_047.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_047.jpg",
+      "corner_indices_pred": [
+        642,
+        1495,
+        2326,
+        3539
+      ],
+      "corner_points_xy_pred": [
+        [
+          1186.0,
+          380.0
+        ],
+        [
+          1186.0,
+          1233.0
+        ],
+        [
+          355.0,
+          1233.0
+        ],
+        [
+          355.0,
+          380.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0047_piece_047_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0047_piece_047_corner.png"
+    },
+    {
+      "piece_order": 48,
+      "image_name": "piece_048.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_048.jpg",
+      "corner_indices_pred": [
+        1214,
+        2422,
+        3622,
+        4838
+      ],
+      "corner_points_xy_pred": [
+        [
+          999.0,
+          156.0
+        ],
+        [
+          1000.0,
+          1016.0
+        ],
+        [
+          161.0,
+          1017.0
+        ],
+        [
+          161.0,
+          156.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0048_piece_048_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0048_piece_048_corner.png"
+    },
+    {
+      "piece_order": 49,
+      "image_name": "piece_049.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_049.jpg",
+      "corner_indices_pred": [
+        663,
+        1868,
+        2706,
+        3925
+      ],
+      "corner_points_xy_pred": [
+        [
+          1004.0,
+          388.0
+        ],
+        [
+          1003.0,
+          1242.0
+        ],
+        [
+          165.0,
+          1242.0
+        ],
+        [
+          165.0,
+          389.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0049_piece_049_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0049_piece_049_corner.png"
+    },
+    {
+      "piece_order": 50,
+      "image_name": "piece_050.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_050.jpg",
+      "corner_indices_pred": [
+        989,
+        2211,
+        3432,
+        4649
+      ],
+      "corner_points_xy_pred": [
+        [
+          1177.0,
+          165.0
+        ],
+        [
+          1176.0,
+          1029.0
+        ],
+        [
+          336.0,
+          1029.0
+        ],
+        [
+          338.0,
+          167.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0050_piece_050_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0050_piece_050_corner.png"
+    },
+    {
+      "piece_order": 51,
+      "image_name": "piece_051.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_051.jpg",
+      "corner_indices_pred": [
+        1014,
+        2222,
+        3439,
+        4662
+      ],
+      "corner_points_xy_pred": [
+        [
+          1114.0,
+          146.0
+        ],
+        [
+          1114.0,
+          1006.0
+        ],
+        [
+          277.0,
+          1006.0
+        ],
+        [
+          277.0,
+          146.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0051_piece_051_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0051_piece_051_corner.png"
+    },
+    {
+      "piece_order": 52,
+      "image_name": "piece_052.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_052.jpg",
+      "corner_indices_pred": [
+        610,
+        1846,
+        3062,
+        4292
+      ],
+      "corner_points_xy_pred": [
+        [
+          1080.0,
+          362.0
+        ],
+        [
+          1081.0,
+          1224.0
+        ],
+        [
+          243.0,
+          1223.0
+        ],
+        [
+          243.0,
+          363.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0052_piece_052_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0052_piece_052_corner.png"
+    },
+    {
+      "piece_order": 53,
+      "image_name": "piece_053.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_053.jpg",
+      "corner_indices_pred": [
+        1201,
+        2433,
+        3638,
+        4855
+      ],
+      "corner_points_xy_pred": [
+        [
+          1064.0,
+          160.0
+        ],
+        [
+          1067.0,
+          1022.0
+        ],
+        [
+          226.0,
+          1021.0
+        ],
+        [
+          228.0,
+          160.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0053_piece_053_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0053_piece_053_corner.png"
+    },
+    {
+      "piece_order": 54,
+      "image_name": "piece_054.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_054.jpg",
+      "corner_indices_pred": [
+        604,
+        1821,
+        3026,
+        4252
+      ],
+      "corner_points_xy_pred": [
+        [
+          1068.0,
+          271.0
+        ],
+        [
+          1068.0,
+          1131.0
+        ],
+        [
+          230.0,
+          1131.0
+        ],
+        [
+          229.0,
+          270.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0054_piece_054_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0054_piece_054_corner.png"
+    },
+    {
+      "piece_order": 55,
+      "image_name": "piece_055.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_055.jpg",
+      "corner_indices_pred": [
+        654,
+        1876,
+        3078,
+        4296
+      ],
+      "corner_points_xy_pred": [
+        [
+          977.0,
+          363.0
+        ],
+        [
+          979.0,
+          1223.0
+        ],
+        [
+          139.0,
+          1224.0
+        ],
+        [
+          142.0,
+          362.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0055_piece_055_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0055_piece_055_corner.png"
+    },
+    {
+      "piece_order": 56,
+      "image_name": "piece_056.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_056.jpg",
+      "corner_indices_pred": [
+        1015,
+        2227,
+        3433,
+        4641
+      ],
+      "corner_points_xy_pred": [
+        [
+          1074.0,
+          159.0
+        ],
+        [
+          1074.0,
+          1019.0
+        ],
+        [
+          236.0,
+          1021.0
+        ],
+        [
+          235.0,
+          160.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0056_piece_056_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0056_piece_056_corner.png"
+    },
+    {
+      "piece_order": 57,
+      "image_name": "piece_057.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_057.jpg",
+      "corner_indices_pred": [
+        293,
+        1510,
+        2709,
+        3929
+      ],
+      "corner_points_xy_pred": [
+        [
+          1174.0,
+          192.0
+        ],
+        [
+          1175.0,
+          1052.0
+        ],
+        [
+          336.0,
+          1052.0
+        ],
+        [
+          336.0,
+          192.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0057_piece_057_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0057_piece_057_corner.png"
+    },
+    {
+      "piece_order": 58,
+      "image_name": "piece_058.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_058.jpg",
+      "corner_indices_pred": [
+        284,
+        1513,
+        2710,
+        3928
+      ],
+      "corner_points_xy_pred": [
+        [
+          1078.0,
+          163.0
+        ],
+        [
+          1078.0,
+          1022.0
+        ],
+        [
+          240.0,
+          1023.0
+        ],
+        [
+          237.0,
+          162.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0058_piece_058_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0058_piece_058_corner.png"
+    },
+    {
+      "piece_order": 59,
+      "image_name": "piece_059.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_059.jpg",
+      "corner_indices_pred": [
+        1023,
+        2241,
+        3450,
+        4663
+      ],
+      "corner_points_xy_pred": [
+        [
+          1009.0,
+          252.0
+        ],
+        [
+          1010.0,
+          1112.0
+        ],
+        [
+          172.0,
+          1112.0
+        ],
+        [
+          171.0,
+          252.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0059_piece_059_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0059_piece_059_corner.png"
+    },
+    {
+      "piece_order": 60,
+      "image_name": "piece_060.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_060.jpg",
+      "corner_indices_pred": [
+        1023,
+        2236,
+        3457,
+        4674
+      ],
+      "corner_points_xy_pred": [
+        [
+          1001.0,
+          146.0
+        ],
+        [
+          1002.0,
+          1006.0
+        ],
+        [
+          163.0,
+          1007.0
+        ],
+        [
+          164.0,
+          149.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0060_piece_060_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0060_piece_060_corner.png"
+    },
+    {
+      "piece_order": 61,
+      "image_name": "piece_061.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_061.jpg",
+      "corner_indices_pred": [
+        572,
+        1774,
+        2985,
+        4212
+      ],
+      "corner_points_xy_pred": [
+        [
+          1004.0,
+          250.0
+        ],
+        [
+          1005.0,
+          1107.0
+        ],
+        [
+          166.0,
+          1112.0
+        ],
+        [
+          168.0,
+          249.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0061_piece_061_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0061_piece_061_corner.png"
+    },
+    {
+      "piece_order": 62,
+      "image_name": "piece_062.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_062.jpg",
+      "corner_indices_pred": [
+        928,
+        1788,
+        2975,
+        4188
+      ],
+      "corner_points_xy_pred": [
+        [
+          1100.0,
+          261.0
+        ],
+        [
+          1100.0,
+          1121.0
+        ],
+        [
+          269.0,
+          1122.0
+        ],
+        [
+          269.0,
+          261.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0062_piece_062_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0062_piece_062_corner.png"
+    },
+    {
+      "piece_order": 63,
+      "image_name": "piece_063.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_063.jpg",
+      "corner_indices_pred": [
+        1210,
+        2441,
+        3658,
+        4884
+      ],
+      "corner_points_xy_pred": [
+        [
+          969.0,
+          241.0
+        ],
+        [
+          967.0,
+          1102.0
+        ],
+        [
+          128.0,
+          1103.0
+        ],
+        [
+          130.0,
+          241.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0063_piece_063_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0063_piece_063_corner.png"
+    },
+    {
+      "piece_order": 64,
+      "image_name": "piece_064.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_064.jpg",
+      "corner_indices_pred": [
+        262,
+        1485,
+        2675,
+        3880
+      ],
+      "corner_points_xy_pred": [
+        [
+          987.0,
+          175.0
+        ],
+        [
+          987.0,
+          1034.0
+        ],
+        [
+          148.0,
+          1034.0
+        ],
+        [
+          148.0,
+          175.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0064_piece_064_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0064_piece_064_corner.png"
+    },
+    {
+      "piece_order": 65,
+      "image_name": "piece_065.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_065.jpg",
+      "corner_indices_pred": [
+        268,
+        1484,
+        2681,
+        3910
+      ],
+      "corner_points_xy_pred": [
+        [
+          1067.0,
+          243.0
+        ],
+        [
+          1065.0,
+          1104.0
+        ],
+        [
+          227.0,
+          1102.0
+        ],
+        [
+          229.0,
+          242.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0065_piece_065_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0065_piece_065_corner.png"
+    },
+    {
+      "piece_order": 66,
+      "image_name": "piece_066.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_066.jpg",
+      "corner_indices_pred": [
+        585,
+        1805,
+        3024,
+        4224
+      ],
+      "corner_points_xy_pred": [
+        [
+          998.0,
+          230.0
+        ],
+        [
+          1003.0,
+          1091.0
+        ],
+        [
+          162.0,
+          1092.0
+        ],
+        [
+          161.0,
+          231.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0066_piece_066_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0066_piece_066_corner.png"
+    },
+    {
+      "piece_order": 67,
+      "image_name": "piece_067.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_067.jpg",
+      "corner_indices_pred": [
+        274,
+        1495,
+        2708,
+        3929
+      ],
+      "corner_points_xy_pred": [
+        [
+          1102.0,
+          254.0
+        ],
+        [
+          1101.0,
+          1113.0
+        ],
+        [
+          262.0,
+          1113.0
+        ],
+        [
+          263.0,
+          253.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0067_piece_067_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0067_piece_067_corner.png"
+    },
+    {
+      "piece_order": 68,
+      "image_name": "piece_068.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_068.jpg",
+      "corner_indices_pred": [
+        300,
+        1518,
+        2725,
+        3943
+      ],
+      "corner_points_xy_pred": [
+        [
+          1097.0,
+          189.0
+        ],
+        [
+          1097.0,
+          1050.0
+        ],
+        [
+          259.0,
+          1048.0
+        ],
+        [
+          258.0,
+          188.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0068_piece_068_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0068_piece_068_corner.png"
+    },
+    {
+      "piece_order": 69,
+      "image_name": "piece_069.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_069.jpg",
+      "corner_indices_pred": [
+        590,
+        1822,
+        3024,
+        4232
+      ],
+      "corner_points_xy_pred": [
+        [
+          1099.0,
+          279.0
+        ],
+        [
+          1100.0,
+          1141.0
+        ],
+        [
+          261.0,
+          1139.0
+        ],
+        [
+          260.0,
+          277.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0069_piece_069_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0069_piece_069_corner.png"
+    },
+    {
+      "piece_order": 70,
+      "image_name": "piece_070.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_070.jpg",
+      "corner_indices_pred": [
+        287,
+        1489,
+        2692,
+        3906
+      ],
+      "corner_points_xy_pred": [
+        [
+          1145.0,
+          174.0
+        ],
+        [
+          1146.0,
+          1033.0
+        ],
+        [
+          305.0,
+          1035.0
+        ],
+        [
+          307.0,
+          173.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0070_piece_070_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0070_piece_070_corner.png"
+    },
+    {
+      "piece_order": 71,
+      "image_name": "piece_071.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_071.jpg",
+      "corner_indices_pred": [
+        590,
+        1451,
+        2644,
+        3884
+      ],
+      "corner_points_xy_pred": [
+        [
+          1207.0,
+          334.0
+        ],
+        [
+          1207.0,
+          1195.0
+        ],
+        [
+          375.0,
+          1196.0
+        ],
+        [
+          376.0,
+          335.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0071_piece_071_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0071_piece_071_corner.png"
+    },
+    {
+      "piece_order": 72,
+      "image_name": "piece_072.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_072.jpg",
+      "corner_indices_pred": [
+        232,
+        1096,
+        2280,
+        3499
+      ],
+      "corner_points_xy_pred": [
+        [
+          1181.0,
+          166.0
+        ],
+        [
+          1178.0,
+          1029.0
+        ],
+        [
+          349.0,
+          1026.0
+        ],
+        [
+          350.0,
+          166.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0072_piece_072_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0072_piece_072_corner.png"
+    },
+    {
+      "piece_order": 73,
+      "image_name": "piece_073.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_073.jpg",
+      "corner_indices_pred": [
+        588,
+        1825,
+        3043,
+        4275
+      ],
+      "corner_points_xy_pred": [
+        [
+          1084.0,
+          254.0
+        ],
+        [
+          1086.0,
+          1115.0
+        ],
+        [
+          248.0,
+          1116.0
+        ],
+        [
+          247.0,
+          255.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0073_piece_073_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0073_piece_073_corner.png"
+    },
+    {
+      "piece_order": 74,
+      "image_name": "piece_074.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_074.jpg",
+      "corner_indices_pred": [
+        624,
+        1834,
+        3043,
+        4274
+      ],
+      "corner_points_xy_pred": [
+        [
+          994.0,
+          338.0
+        ],
+        [
+          993.0,
+          1197.0
+        ],
+        [
+          153.0,
+          1200.0
+        ],
+        [
+          156.0,
+          338.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0074_piece_074_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0074_piece_074_corner.png"
+    },
+    {
+      "piece_order": 75,
+      "image_name": "piece_075.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_075.jpg",
+      "corner_indices_pred": [
+        594,
+        1814,
+        3026,
+        4256
+      ],
+      "corner_points_xy_pred": [
+        [
+          994.0,
+          246.0
+        ],
+        [
+          994.0,
+          1107.0
+        ],
+        [
+          157.0,
+          1107.0
+        ],
+        [
+          155.0,
+          248.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0075_piece_075_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0075_piece_075_corner.png"
+    },
+    {
+      "piece_order": 76,
+      "image_name": "piece_076.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_076.jpg",
+      "corner_indices_pred": [
+        607,
+        1820,
+        3020,
+        3881
+      ],
+      "corner_points_xy_pred": [
+        [
+          985.0,
+          367.0
+        ],
+        [
+          987.0,
+          1228.0
+        ],
+        [
+          155.0,
+          1227.0
+        ],
+        [
+          156.0,
+          366.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0076_piece_076_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0076_piece_076_corner.png"
+    },
+    {
+      "piece_order": 77,
+      "image_name": "piece_077.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_077.jpg",
+      "corner_indices_pred": [
+        293,
+        1522,
+        2731,
+        3951
+      ],
+      "corner_points_xy_pred": [
+        [
+          994.0,
+          167.0
+        ],
+        [
+          994.0,
+          1028.0
+        ],
+        [
+          155.0,
+          1027.0
+        ],
+        [
+          155.0,
+          167.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0077_piece_077_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0077_piece_077_corner.png"
+    },
+    {
+      "piece_order": 78,
+      "image_name": "piece_078.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_078.jpg",
+      "corner_indices_pred": [
+        1009,
+        2216,
+        3398,
+        4259
+      ],
+      "corner_points_xy_pred": [
+        [
+          982.0,
+          245.0
+        ],
+        [
+          982.0,
+          1108.0
+        ],
+        [
+          152.0,
+          1107.0
+        ],
+        [
+          152.0,
+          246.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0078_piece_078_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0078_piece_078_corner.png"
+    },
+    {
+      "piece_order": 79,
+      "image_name": "piece_079.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_079.jpg",
+      "corner_indices_pred": [
+        919,
+        2151,
+        3368,
+        4574
+      ],
+      "corner_points_xy_pred": [
+        [
+          1049.0,
+          157.0
+        ],
+        [
+          1050.0,
+          1018.0
+        ],
+        [
+          212.0,
+          1019.0
+        ],
+        [
+          211.0,
+          158.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0079_piece_079_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0079_piece_079_corner.png"
+    },
+    {
+      "piece_order": 80,
+      "image_name": "piece_080.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_080.jpg",
+      "corner_indices_pred": [
+        600,
+        1461,
+        2678,
+        3896
+      ],
+      "corner_points_xy_pred": [
+        [
+          1102.0,
+          349.0
+        ],
+        [
+          1102.0,
+          1210.0
+        ],
+        [
+          272.0,
+          1209.0
+        ],
+        [
+          270.0,
+          348.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0080_piece_080_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0080_piece_080_corner.png"
+    },
+    {
+      "piece_order": 81,
+      "image_name": "piece_081.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_081.jpg",
+      "corner_indices_pred": [
+        582,
+        1790,
+        3011,
+        4224
+      ],
+      "corner_points_xy_pred": [
+        [
+          1076.0,
+          237.0
+        ],
+        [
+          1075.0,
+          1097.0
+        ],
+        [
+          236.0,
+          1098.0
+        ],
+        [
+          236.0,
+          237.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0081_piece_081_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0081_piece_081_corner.png"
+    },
+    {
+      "piece_order": 82,
+      "image_name": "piece_082.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_082.jpg",
+      "corner_indices_pred": [
+        919,
+        2143,
+        3367,
+        4609
+      ],
+      "corner_points_xy_pred": [
+        [
+          1088.0,
+          153.0
+        ],
+        [
+          1090.0,
+          1016.0
+        ],
+        [
+          250.0,
+          1016.0
+        ],
+        [
+          249.0,
+          154.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0082_piece_082_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0082_piece_082_corner.png"
+    },
+    {
+      "piece_order": 83,
+      "image_name": "piece_083.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_083.jpg",
+      "corner_indices_pred": [
+        275,
+        1136,
+        2325,
+        3532
+      ],
+      "corner_points_xy_pred": [
+        [
+          1106.0,
+          259.0
+        ],
+        [
+          1106.0,
+          1120.0
+        ],
+        [
+          274.0,
+          1120.0
+        ],
+        [
+          275.0,
+          259.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0083_piece_083_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0083_piece_083_corner.png"
+    },
+    {
+      "piece_order": 84,
+      "image_name": "piece_084.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_084.jpg",
+      "corner_indices_pred": [
+        588,
+        1789,
+        3006,
+        4234
+      ],
+      "corner_points_xy_pred": [
+        [
+          1099.0,
+          349.0
+        ],
+        [
+          1099.0,
+          1209.0
+        ],
+        [
+          261.0,
+          1208.0
+        ],
+        [
+          261.0,
+          347.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0084_piece_084_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0084_piece_084_corner.png"
+    },
+    {
+      "piece_order": 85,
+      "image_name": "piece_085.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_085.jpg",
+      "corner_indices_pred": [
+        1004,
+        2228,
+        3432,
+        4656
+      ],
+      "corner_points_xy_pred": [
+        [
+          997.0,
+          263.0
+        ],
+        [
+          997.0,
+          1125.0
+        ],
+        [
+          159.0,
+          1125.0
+        ],
+        [
+          160.0,
+          263.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0085_piece_085_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0085_piece_085_corner.png"
+    },
+    {
+      "piece_order": 86,
+      "image_name": "piece_086.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_086.jpg",
+      "corner_indices_pred": [
+        1043,
+        2244,
+        3083,
+        4279
+      ],
+      "corner_points_xy_pred": [
+        [
+          1083.0,
+          275.0
+        ],
+        [
+          1083.0,
+          1129.0
+        ],
+        [
+          244.0,
+          1129.0
+        ],
+        [
+          245.0,
+          276.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0086_piece_086_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0086_piece_086_corner.png"
+    },
+    {
+      "piece_order": 87,
+      "image_name": "piece_087.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_087.jpg",
+      "corner_indices_pred": [
+        561,
+        1422,
+        2609,
+        3817
+      ],
+      "corner_points_xy_pred": [
+        [
+          1172.0,
+          255.0
+        ],
+        [
+          1172.0,
+          1116.0
+        ],
+        [
+          340.0,
+          1115.0
+        ],
+        [
+          342.0,
+          256.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0087_piece_087_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0087_piece_087_corner.png"
+    },
+    {
+      "piece_order": 88,
+      "image_name": "piece_088.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_088.jpg",
+      "corner_indices_pred": [
+        608,
+        1834,
+        3046,
+        3907
+      ],
+      "corner_points_xy_pred": [
+        [
+          981.0,
+          371.0
+        ],
+        [
+          981.0,
+          1232.0
+        ],
+        [
+          149.0,
+          1231.0
+        ],
+        [
+          150.0,
+          370.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0088_piece_088_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0088_piece_088_corner.png"
+    },
+    {
+      "piece_order": 89,
+      "image_name": "piece_089.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_089.jpg",
+      "corner_indices_pred": [
+        660,
+        1880,
+        3082,
+        4292
+      ],
+      "corner_points_xy_pred": [
+        [
+          1080.0,
+          293.0
+        ],
+        [
+          1079.0,
+          1156.0
+        ],
+        [
+          242.0,
+          1156.0
+        ],
+        [
+          242.0,
+          293.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0089_piece_089_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0089_piece_089_corner.png"
+    },
+    {
+      "piece_order": 90,
+      "image_name": "piece_090.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_090.jpg",
+      "corner_indices_pred": [
+        612,
+        1850,
+        3054,
+        3914
+      ],
+      "corner_points_xy_pred": [
+        [
+          1062.0,
+          349.0
+        ],
+        [
+          1061.0,
+          1210.0
+        ],
+        [
+          231.0,
+          1209.0
+        ],
+        [
+          231.0,
+          349.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0090_piece_090_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0090_piece_090_corner.png"
+    },
+    {
+      "piece_order": 91,
+      "image_name": "piece_091.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_091.jpg",
+      "corner_indices_pred": [
+        617,
+        1859,
+        3084,
+        4289
+      ],
+      "corner_points_xy_pred": [
+        [
+          1045.0,
+          225.0
+        ],
+        [
+          1049.0,
+          1087.0
+        ],
+        [
+          210.0,
+          1087.0
+        ],
+        [
+          209.0,
+          225.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0091_piece_091_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0091_piece_091_corner.png"
+    },
+    {
+      "piece_order": 92,
+      "image_name": "piece_092.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_092.jpg",
+      "corner_indices_pred": [
+        631,
+        1851,
+        3048,
+        4262
+      ],
+      "corner_points_xy_pred": [
+        [
+          1166.0,
+          317.0
+        ],
+        [
+          1166.0,
+          1178.0
+        ],
+        [
+          328.0,
+          1177.0
+        ],
+        [
+          329.0,
+          316.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0092_piece_092_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0092_piece_092_corner.png"
+    },
+    {
+      "piece_order": 93,
+      "image_name": "piece_093.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_093.jpg",
+      "corner_indices_pred": [
+        828,
+        2057,
+        3252,
+        4105
+      ],
+      "corner_points_xy_pred": [
+        [
+          953.0,
+          236.0
+        ],
+        [
+          953.0,
+          1089.0
+        ],
+        [
+          122.0,
+          1089.0
+        ],
+        [
+          122.0,
+          236.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0093_piece_093_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0093_piece_093_corner.png"
+    },
+    {
+      "piece_order": 94,
+      "image_name": "piece_094.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_094.jpg",
+      "corner_indices_pred": [
+        947,
+        2161,
+        3366,
+        4576
+      ],
+      "corner_points_xy_pred": [
+        [
+          1104.0,
+          257.0
+        ],
+        [
+          1104.0,
+          1120.0
+        ],
+        [
+          265.0,
+          1118.0
+        ],
+        [
+          264.0,
+          258.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0094_piece_094_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0094_piece_094_corner.png"
+    },
+    {
+      "piece_order": 95,
+      "image_name": "piece_095.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_095.jpg",
+      "corner_indices_pred": [
+        301,
+        1514,
+        2735,
+        3959
+      ],
+      "corner_points_xy_pred": [
+        [
+          998.0,
+          253.0
+        ],
+        [
+          999.0,
+          1114.0
+        ],
+        [
+          161.0,
+          1114.0
+        ],
+        [
+          160.0,
+          252.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0095_piece_095_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0095_piece_095_corner.png"
+    },
+    {
+      "piece_order": 96,
+      "image_name": "piece_096.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_096.jpg",
+      "corner_indices_pred": [
+        632,
+        1853,
+        3058,
+        4292
+      ],
+      "corner_points_xy_pred": [
+        [
+          1182.0,
+          277.0
+        ],
+        [
+          1182.0,
+          1138.0
+        ],
+        [
+          344.0,
+          1137.0
+        ],
+        [
+          343.0,
+          277.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0096_piece_096_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0096_piece_096_corner.png"
+    },
+    {
+      "piece_order": 97,
+      "image_name": "piece_097.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_097.jpg",
+      "corner_indices_pred": [
+        1047,
+        2252,
+        3090,
+        4295
+      ],
+      "corner_points_xy_pred": [
+        [
+          1019.0,
+          272.0
+        ],
+        [
+          1019.0,
+          1126.0
+        ],
+        [
+          181.0,
+          1126.0
+        ],
+        [
+          181.0,
+          273.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0097_piece_097_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0097_piece_097_corner.png"
+    },
+    {
+      "piece_order": 98,
+      "image_name": "piece_098.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_098.jpg",
+      "corner_indices_pred": [
+        585,
+        1795,
+        3016,
+        4244
+      ],
+      "corner_points_xy_pred": [
+        [
+          1086.0,
+          254.0
+        ],
+        [
+          1087.0,
+          1116.0
+        ],
+        [
+          245.0,
+          1117.0
+        ],
+        [
+          249.0,
+          256.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0098_piece_098_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0098_piece_098_corner.png"
+    },
+    {
+      "piece_order": 99,
+      "image_name": "piece_099.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_099.jpg",
+      "corner_indices_pred": [
+        220,
+        1449,
+        2650,
+        3851
+      ],
+      "corner_points_xy_pred": [
+        [
+          1064.0,
+          244.0
+        ],
+        [
+          1064.0,
+          1104.0
+        ],
+        [
+          227.0,
+          1103.0
+        ],
+        [
+          225.0,
+          243.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0099_piece_099_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0099_piece_099_corner.png"
+    },
+    {
+      "piece_order": 100,
+      "image_name": "piece_100.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_100.jpg",
+      "corner_indices_pred": [
+        598,
+        1837,
+        3061,
+        4286
+      ],
+      "corner_points_xy_pred": [
+        [
+          1068.0,
+          226.0
+        ],
+        [
+          1066.0,
+          1089.0
+        ],
+        [
+          227.0,
+          1088.0
+        ],
+        [
+          227.0,
+          227.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0100_piece_100_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0100_piece_100_corner.png"
+    },
+    {
+      "piece_order": 101,
+      "image_name": "piece_101.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_101.jpg",
+      "corner_indices_pred": [
+        1050,
+        2286,
+        3491,
+        4352
+      ],
+      "corner_points_xy_pred": [
+        [
+          962.0,
+          265.0
+        ],
+        [
+          962.0,
+          1125.0
+        ],
+        [
+          130.0,
+          1124.0
+        ],
+        [
+          130.0,
+          263.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0101_piece_101_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0101_piece_101_corner.png"
+    },
+    {
+      "piece_order": 102,
+      "image_name": "piece_102.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_102.jpg",
+      "corner_indices_pred": [
+        636,
+        1852,
+        3062,
+        4277
+      ],
+      "corner_points_xy_pred": [
+        [
+          1009.0,
+          254.0
+        ],
+        [
+          1011.0,
+          1117.0
+        ],
+        [
+          170.0,
+          1115.0
+        ],
+        [
+          171.0,
+          256.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0102_piece_102_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0102_piece_102_corner.png"
+    },
+    {
+      "piece_order": 103,
+      "image_name": "piece_103.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_103.jpg",
+      "corner_indices_pred": [
+        989,
+        2188,
+        3026,
+        4244
+      ],
+      "corner_points_xy_pred": [
+        [
+          1180.0,
+          279.0
+        ],
+        [
+          1179.0,
+          1134.0
+        ],
+        [
+          341.0,
+          1134.0
+        ],
+        [
+          341.0,
+          281.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0103_piece_103_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0103_piece_103_corner.png"
+    },
+    {
+      "piece_order": 104,
+      "image_name": "piece_104.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_104.jpg",
+      "corner_indices_pred": [
+        612,
+        1841,
+        3030,
+        4252
+      ],
+      "corner_points_xy_pred": [
+        [
+          1176.0,
+          340.0
+        ],
+        [
+          1177.0,
+          1201.0
+        ],
+        [
+          339.0,
+          1202.0
+        ],
+        [
+          339.0,
+          341.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0104_piece_104_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0104_piece_104_corner.png"
+    },
+    {
+      "piece_order": 105,
+      "image_name": "piece_105.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_105.jpg",
+      "corner_indices_pred": [
+        608,
+        1813,
+        3007,
+        4227
+      ],
+      "corner_points_xy_pred": [
+        [
+          1092.0,
+          266.0
+        ],
+        [
+          1094.0,
+          1125.0
+        ],
+        [
+          255.0,
+          1126.0
+        ],
+        [
+          254.0,
+          264.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0105_piece_105_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0105_piece_105_corner.png"
+    },
+    {
+      "piece_order": 106,
+      "image_name": "piece_106.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_106.jpg",
+      "corner_indices_pred": [
+        622,
+        1836,
+        2675,
+        3895
+      ],
+      "corner_points_xy_pred": [
+        [
+          1188.0,
+          387.0
+        ],
+        [
+          1188.0,
+          1241.0
+        ],
+        [
+          349.0,
+          1241.0
+        ],
+        [
+          350.0,
+          387.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0106_piece_106_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0106_piece_106_corner.png"
+    },
+    {
+      "piece_order": 107,
+      "image_name": "piece_107.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_107.jpg",
+      "corner_indices_pred": [
+        633,
+        1858,
+        3054,
+        4261
+      ],
+      "corner_points_xy_pred": [
+        [
+          1077.0,
+          337.0
+        ],
+        [
+          1077.0,
+          1197.0
+        ],
+        [
+          237.0,
+          1199.0
+        ],
+        [
+          238.0,
+          337.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0107_piece_107_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0107_piece_107_corner.png"
+    },
+    {
+      "piece_order": 108,
+      "image_name": "piece_108.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_108.jpg",
+      "corner_indices_pred": [
+        906,
+        2127,
+        3331,
+        4550
+      ],
+      "corner_points_xy_pred": [
+        [
+          1176.0,
+          255.0
+        ],
+        [
+          1176.0,
+          1116.0
+        ],
+        [
+          335.0,
+          1117.0
+        ],
+        [
+          337.0,
+          256.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0108_piece_108_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0108_piece_108_corner.png"
+    },
+    {
+      "piece_order": 109,
+      "image_name": "piece_109.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_109.jpg",
+      "corner_indices_pred": [
+        602,
+        1829,
+        3033,
+        3894
+      ],
+      "corner_points_xy_pred": [
+        [
+          954.0,
+          258.0
+        ],
+        [
+          954.0,
+          1119.0
+        ],
+        [
+          123.0,
+          1118.0
+        ],
+        [
+          123.0,
+          257.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0109_piece_109_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0109_piece_109_corner.png"
+    },
+    {
+      "piece_order": 110,
+      "image_name": "piece_110.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_110.jpg",
+      "corner_indices_pred": [
+        596,
+        1828,
+        3035,
+        4254
+      ],
+      "corner_points_xy_pred": [
+        [
+          1063.0,
+          370.0
+        ],
+        [
+          1063.0,
+          1230.0
+        ],
+        [
+          225.0,
+          1232.0
+        ],
+        [
+          226.0,
+          370.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0110_piece_110_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0110_piece_110_corner.png"
+    },
+    {
+      "piece_order": 111,
+      "image_name": "piece_111.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_111.jpg",
+      "corner_indices_pred": [
+        298,
+        1511,
+        2711,
+        3932
+      ],
+      "corner_points_xy_pred": [
+        [
+          1061.0,
+          254.0
+        ],
+        [
+          1060.0,
+          1114.0
+        ],
+        [
+          222.0,
+          1115.0
+        ],
+        [
+          222.0,
+          253.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0111_piece_111_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0111_piece_111_corner.png"
+    },
+    {
+      "piece_order": 112,
+      "image_name": "piece_112.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_112.jpg",
+      "corner_indices_pred": [
+        621,
+        1482,
+        2672,
+        3886
+      ],
+      "corner_points_xy_pred": [
+        [
+          1171.0,
+          252.0
+        ],
+        [
+          1172.0,
+          1113.0
+        ],
+        [
+          340.0,
+          1112.0
+        ],
+        [
+          341.0,
+          253.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0112_piece_112_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0112_piece_112_corner.png"
+    },
+    {
+      "piece_order": 113,
+      "image_name": "piece_113.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_113.jpg",
+      "corner_indices_pred": [
+        584,
+        1795,
+        3010,
+        4234
+      ],
+      "corner_points_xy_pred": [
+        [
+          1015.0,
+          361.0
+        ],
+        [
+          1014.0,
+          1222.0
+        ],
+        [
+          177.0,
+          1223.0
+        ],
+        [
+          177.0,
+          361.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0113_piece_113_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0113_piece_113_corner.png"
+    },
+    {
+      "piece_order": 114,
+      "image_name": "piece_114.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_114.jpg",
+      "corner_indices_pred": [
+        836,
+        2043,
+        3265,
+        4494
+      ],
+      "corner_points_xy_pred": [
+        [
+          1007.0,
+          250.0
+        ],
+        [
+          1009.0,
+          1103.0
+        ],
+        [
+          169.0,
+          1103.0
+        ],
+        [
+          168.0,
+          250.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0114_piece_114_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0114_piece_114_corner.png"
+    },
+    {
+      "piece_order": 115,
+      "image_name": "piece_115.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_115.jpg",
+      "corner_indices_pred": [
+        289,
+        1498,
+        2704,
+        3932
+      ],
+      "corner_points_xy_pred": [
+        [
+          1098.0,
+          185.0
+        ],
+        [
+          1099.0,
+          1046.0
+        ],
+        [
+          259.0,
+          1045.0
+        ],
+        [
+          259.0,
+          184.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0115_piece_115_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0115_piece_115_corner.png"
+    },
+    {
+      "piece_order": 116,
+      "image_name": "piece_116.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_116.jpg",
+      "corner_indices_pred": [
+        944,
+        2159,
+        3363,
+        4591
+      ],
+      "corner_points_xy_pred": [
+        [
+          1096.0,
+          249.0
+        ],
+        [
+          1096.0,
+          1109.0
+        ],
+        [
+          258.0,
+          1111.0
+        ],
+        [
+          258.0,
+          250.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0116_piece_116_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0116_piece_116_corner.png"
+    },
+    {
+      "piece_order": 117,
+      "image_name": "piece_117.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_117.jpg",
+      "corner_indices_pred": [
+        583,
+        1443,
+        2645,
+        3863
+      ],
+      "corner_points_xy_pred": [
+        [
+          1103.0,
+          277.0
+        ],
+        [
+          1103.0,
+          1137.0
+        ],
+        [
+          273.0,
+          1138.0
+        ],
+        [
+          271.0,
+          277.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0117_piece_117_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0117_piece_117_corner.png"
+    },
+    {
+      "piece_order": 118,
+      "image_name": "piece_118.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_118.jpg",
+      "corner_indices_pred": [
+        1020,
+        2225,
+        3437,
+        4665
+      ],
+      "corner_points_xy_pred": [
+        [
+          1186.0,
+          244.0
+        ],
+        [
+          1187.0,
+          1107.0
+        ],
+        [
+          347.0,
+          1104.0
+        ],
+        [
+          346.0,
+          245.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0118_piece_118_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0118_piece_118_corner.png"
+    },
+    {
+      "piece_order": 119,
+      "image_name": "piece_119.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_119.jpg",
+      "corner_indices_pred": [
+        615,
+        1825,
+        3025,
+        4254
+      ],
+      "corner_points_xy_pred": [
+        [
+          1088.0,
+          254.0
+        ],
+        [
+          1087.0,
+          1116.0
+        ],
+        [
+          250.0,
+          1116.0
+        ],
+        [
+          250.0,
+          255.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0119_piece_119_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0119_piece_119_corner.png"
+    },
+    {
+      "piece_order": 120,
+      "image_name": "piece_120.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_120.jpg",
+      "corner_indices_pred": [
+        201,
+        1425,
+        2642,
+        3868
+      ],
+      "corner_points_xy_pred": [
+        [
+          996.0,
+          249.0
+        ],
+        [
+          995.0,
+          1109.0
+        ],
+        [
+          158.0,
+          1109.0
+        ],
+        [
+          158.0,
+          248.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0120_piece_120_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0120_piece_120_corner.png"
+    },
+    {
+      "piece_order": 121,
+      "image_name": "piece_121.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_121.jpg",
+      "corner_indices_pred": [
+        642,
+        1876,
+        3099,
+        4332
+      ],
+      "corner_points_xy_pred": [
+        [
+          1079.0,
+          231.0
+        ],
+        [
+          1079.0,
+          1092.0
+        ],
+        [
+          238.0,
+          1092.0
+        ],
+        [
+          240.0,
+          230.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0121_piece_121_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0121_piece_121_corner.png"
+    },
+    {
+      "piece_order": 122,
+      "image_name": "piece_122.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_122.jpg",
+      "corner_indices_pred": [
+        590,
+        1807,
+        3001,
+        4229
+      ],
+      "corner_points_xy_pred": [
+        [
+          1170.0,
+          259.0
+        ],
+        [
+          1168.0,
+          1119.0
+        ],
+        [
+          333.0,
+          1119.0
+        ],
+        [
+          330.0,
+          258.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0122_piece_122_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0122_piece_122_corner.png"
+    },
+    {
+      "piece_order": 123,
+      "image_name": "piece_123.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_123.jpg",
+      "corner_indices_pred": [
+        626,
+        1843,
+        3056,
+        4278
+      ],
+      "corner_points_xy_pred": [
+        [
+          1109.0,
+          241.0
+        ],
+        [
+          1108.0,
+          1103.0
+        ],
+        [
+          270.0,
+          1103.0
+        ],
+        [
+          270.0,
+          245.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0123_piece_123_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0123_piece_123_corner.png"
+    },
+    {
+      "piece_order": 124,
+      "image_name": "piece_124.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_124.jpg",
+      "corner_indices_pred": [
+        589,
+        1817,
+        3016,
+        4232
+      ],
+      "corner_points_xy_pred": [
+        [
+          1183.0,
+          254.0
+        ],
+        [
+          1182.0,
+          1116.0
+        ],
+        [
+          344.0,
+          1114.0
+        ],
+        [
+          345.0,
+          255.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0124_piece_124_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0124_piece_124_corner.png"
+    },
+    {
+      "piece_order": 125,
+      "image_name": "piece_125.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_125.jpg",
+      "corner_indices_pred": [
+        631,
+        1856,
+        3056,
+        4280
+      ],
+      "corner_points_xy_pred": [
+        [
+          968.0,
+          328.0
+        ],
+        [
+          968.0,
+          1189.0
+        ],
+        [
+          130.0,
+          1188.0
+        ],
+        [
+          130.0,
+          326.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0125_piece_125_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0125_piece_125_corner.png"
+    },
+    {
+      "piece_order": 126,
+      "image_name": "piece_126.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_126.jpg",
+      "corner_indices_pred": [
+        836,
+        2065,
+        3285,
+        4485
+      ],
+      "corner_points_xy_pred": [
+        [
+          1096.0,
+          141.0
+        ],
+        [
+          1094.0,
+          995.0
+        ],
+        [
+          257.0,
+          993.0
+        ],
+        [
+          257.0,
+          141.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0126_piece_126_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0126_piece_126_corner.png"
+    },
+    {
+      "piece_order": 127,
+      "image_name": "piece_127.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_127.jpg",
+      "corner_indices_pred": [
+        630,
+        1860,
+        3065,
+        4277
+      ],
+      "corner_points_xy_pred": [
+        [
+          979.0,
+          273.0
+        ],
+        [
+          978.0,
+          1134.0
+        ],
+        [
+          140.0,
+          1136.0
+        ],
+        [
+          139.0,
+          275.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0127_piece_127_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0127_piece_127_corner.png"
+    },
+    {
+      "piece_order": 128,
+      "image_name": "piece_128.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_128.jpg",
+      "corner_indices_pred": [
+        596,
+        1456,
+        2651,
+        3868
+      ],
+      "corner_points_xy_pred": [
+        [
+          1094.0,
+          269.0
+        ],
+        [
+          1094.0,
+          1129.0
+        ],
+        [
+          262.0,
+          1129.0
+        ],
+        [
+          263.0,
+          268.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0128_piece_128_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0128_piece_128_corner.png"
+    },
+    {
+      "piece_order": 129,
+      "image_name": "piece_129.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_129.jpg",
+      "corner_indices_pred": [
+        919,
+        2127,
+        3326,
+        4544
+      ],
+      "corner_points_xy_pred": [
+        [
+          994.0,
+          178.0
+        ],
+        [
+          994.0,
+          1040.0
+        ],
+        [
+          157.0,
+          1039.0
+        ],
+        [
+          155.0,
+          178.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0129_piece_129_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0129_piece_129_corner.png"
+    },
+    {
+      "piece_order": 130,
+      "image_name": "piece_130.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_130.jpg",
+      "corner_indices_pred": [
+        995,
+        2216,
+        3437,
+        4648
+      ],
+      "corner_points_xy_pred": [
+        [
+          1068.0,
+          255.0
+        ],
+        [
+          1065.0,
+          1116.0
+        ],
+        [
+          227.0,
+          1117.0
+        ],
+        [
+          228.0,
+          256.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0130_piece_130_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0130_piece_130_corner.png"
+    },
+    {
+      "piece_order": 131,
+      "image_name": "piece_131.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_131.jpg",
+      "corner_indices_pred": [
+        1044,
+        2265,
+        3503,
+        4739
+      ],
+      "corner_points_xy_pred": [
+        [
+          1086.0,
+          256.0
+        ],
+        [
+          1087.0,
+          1116.0
+        ],
+        [
+          248.0,
+          1116.0
+        ],
+        [
+          250.0,
+          257.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0131_piece_131_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0131_piece_131_corner.png"
+    },
+    {
+      "piece_order": 132,
+      "image_name": "piece_132.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_132.jpg",
+      "corner_indices_pred": [
+        594,
+        1823,
+        3024,
+        4257
+      ],
+      "corner_points_xy_pred": [
+        [
+          1086.0,
+          281.0
+        ],
+        [
+          1084.0,
+          1141.0
+        ],
+        [
+          245.0,
+          1141.0
+        ],
+        [
+          246.0,
+          279.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0132_piece_132_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0132_piece_132_corner.png"
+    },
+    {
+      "piece_order": 133,
+      "image_name": "piece_133.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_133.jpg",
+      "corner_indices_pred": [
+        277,
+        1517,
+        2740,
+        3964
+      ],
+      "corner_points_xy_pred": [
+        [
+          1081.0,
+          261.0
+        ],
+        [
+          1083.0,
+          1120.0
+        ],
+        [
+          243.0,
+          1121.0
+        ],
+        [
+          244.0,
+          260.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0133_piece_133_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0133_piece_133_corner.png"
+    },
+    {
+      "piece_order": 134,
+      "image_name": "piece_134.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_134.jpg",
+      "corner_indices_pred": [
+        1002,
+        2222,
+        3434,
+        4654
+      ],
+      "corner_points_xy_pred": [
+        [
+          978.0,
+          150.0
+        ],
+        [
+          978.0,
+          1010.0
+        ],
+        [
+          141.0,
+          1010.0
+        ],
+        [
+          139.0,
+          151.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0134_piece_134_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0134_piece_134_corner.png"
+    },
+    {
+      "piece_order": 135,
+      "image_name": "piece_135.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_135.jpg",
+      "corner_indices_pred": [
+        598,
+        1803,
+        3008,
+        4216
+      ],
+      "corner_points_xy_pred": [
+        [
+          1015.0,
+          281.0
+        ],
+        [
+          1014.0,
+          1141.0
+        ],
+        [
+          175.0,
+          1141.0
+        ],
+        [
+          175.0,
+          281.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0135_piece_135_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0135_piece_135_corner.png"
+    },
+    {
+      "piece_order": 136,
+      "image_name": "piece_136.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_136.jpg",
+      "corner_indices_pred": [
+        638,
+        1849,
+        3036,
+        3897
+      ],
+      "corner_points_xy_pred": [
+        [
+          982.0,
+          281.0
+        ],
+        [
+          984.0,
+          1140.0
+        ],
+        [
+          152.0,
+          1142.0
+        ],
+        [
+          152.0,
+          281.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0136_piece_136_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0136_piece_136_corner.png"
+    },
+    {
+      "piece_order": 137,
+      "image_name": "piece_137.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_137.jpg",
+      "corner_indices_pred": [
+        292,
+        1525,
+        2737,
+        3959
+      ],
+      "corner_points_xy_pred": [
+        [
+          1172.0,
+          177.0
+        ],
+        [
+          1172.0,
+          1038.0
+        ],
+        [
+          333.0,
+          1037.0
+        ],
+        [
+          333.0,
+          176.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0137_piece_137_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0137_piece_137_corner.png"
+    },
+    {
+      "piece_order": 138,
+      "image_name": "piece_138.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_138.jpg",
+      "corner_indices_pred": [
+        978,
+        2202,
+        3415,
+        4649
+      ],
+      "corner_points_xy_pred": [
+        [
+          1194.0,
+          252.0
+        ],
+        [
+          1194.0,
+          1113.0
+        ],
+        [
+          354.0,
+          1112.0
+        ],
+        [
+          354.0,
+          253.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0138_piece_138_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0138_piece_138_corner.png"
+    },
+    {
+      "piece_order": 139,
+      "image_name": "piece_139.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_139.jpg",
+      "corner_indices_pred": [
+        630,
+        1863,
+        3067,
+        4302
+      ],
+      "corner_points_xy_pred": [
+        [
+          978.0,
+          245.0
+        ],
+        [
+          978.0,
+          1108.0
+        ],
+        [
+          140.0,
+          1107.0
+        ],
+        [
+          139.0,
+          246.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0139_piece_139_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0139_piece_139_corner.png"
+    },
+    {
+      "piece_order": 140,
+      "image_name": "piece_140.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_140.jpg",
+      "corner_indices_pred": [
+        828,
+        1681,
+        2867,
+        4078
+      ],
+      "corner_points_xy_pred": [
+        [
+          1084.0,
+          239.0
+        ],
+        [
+          1084.0,
+          1092.0
+        ],
+        [
+          251.0,
+          1093.0
+        ],
+        [
+          253.0,
+          239.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0140_piece_140_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0140_piece_140_corner.png"
+    },
+    {
+      "piece_order": 141,
+      "image_name": "piece_141.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_141.jpg",
+      "corner_indices_pred": [
+        884,
+        2110,
+        3311,
+        4541
+      ],
+      "corner_points_xy_pred": [
+        [
+          971.0,
+          262.0
+        ],
+        [
+          971.0,
+          1124.0
+        ],
+        [
+          133.0,
+          1123.0
+        ],
+        [
+          132.0,
+          263.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0141_piece_141_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0141_piece_141_corner.png"
+    },
+    {
+      "piece_order": 142,
+      "image_name": "piece_142.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_142.jpg",
+      "corner_indices_pred": [
+        286,
+        1147,
+        2340,
+        3552
+      ],
+      "corner_points_xy_pred": [
+        [
+          1179.0,
+          181.0
+        ],
+        [
+          1179.0,
+          1042.0
+        ],
+        [
+          348.0,
+          1041.0
+        ],
+        [
+          349.0,
+          179.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0142_piece_142_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0142_piece_142_corner.png"
+    },
+    {
+      "piece_order": 143,
+      "image_name": "piece_143.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_143.jpg",
+      "corner_indices_pred": [
+        579,
+        1798,
+        3003,
+        4213
+      ],
+      "corner_points_xy_pred": [
+        [
+          1097.0,
+          251.0
+        ],
+        [
+          1098.0,
+          1112.0
+        ],
+        [
+          258.0,
+          1111.0
+        ],
+        [
+          260.0,
+          250.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0143_piece_143_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0143_piece_143_corner.png"
+    },
+    {
+      "piece_order": 144,
+      "image_name": "piece_144.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_144.jpg",
+      "corner_indices_pred": [
+        302,
+        1523,
+        2740,
+        3959
+      ],
+      "corner_points_xy_pred": [
+        [
+          1094.0,
+          152.0
+        ],
+        [
+          1093.0,
+          1013.0
+        ],
+        [
+          253.0,
+          1014.0
+        ],
+        [
+          254.0,
+          151.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0144_piece_144_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0144_piece_144_corner.png"
+    },
+    {
+      "piece_order": 145,
+      "image_name": "piece_145.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_145.jpg",
+      "corner_indices_pred": [
+        835,
+        2050,
+        3263,
+        4490
+      ],
+      "corner_points_xy_pred": [
+        [
+          1098.0,
+          237.0
+        ],
+        [
+          1099.0,
+          1090.0
+        ],
+        [
+          259.0,
+          1089.0
+        ],
+        [
+          260.0,
+          237.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0145_piece_145_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0145_piece_145_corner.png"
+    },
+    {
+      "piece_order": 146,
+      "image_name": "piece_146.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_146.jpg",
+      "corner_indices_pred": [
+        625,
+        1860,
+        3066,
+        4277
+      ],
+      "corner_points_xy_pred": [
+        [
+          985.0,
+          237.0
+        ],
+        [
+          987.0,
+          1100.0
+        ],
+        [
+          148.0,
+          1099.0
+        ],
+        [
+          146.0,
+          237.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0146_piece_146_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0146_piece_146_corner.png"
+    },
+    {
+      "piece_order": 147,
+      "image_name": "piece_147.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_147.jpg",
+      "corner_indices_pred": [
+        216,
+        1426,
+        2621,
+        3830
+      ],
+      "corner_points_xy_pred": [
+        [
+          1080.0,
+          170.0
+        ],
+        [
+          1078.0,
+          1030.0
+        ],
+        [
+          240.0,
+          1030.0
+        ],
+        [
+          241.0,
+          169.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0147_piece_147_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0147_piece_147_corner.png"
+    },
+    {
+      "piece_order": 148,
+      "image_name": "piece_148.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_148.jpg",
+      "corner_indices_pred": [
+        296,
+        1157,
+        2363,
+        3593
+      ],
+      "corner_points_xy_pred": [
+        [
+          1093.0,
+          261.0
+        ],
+        [
+          1092.0,
+          1122.0
+        ],
+        [
+          261.0,
+          1122.0
+        ],
+        [
+          262.0,
+          260.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0148_piece_148_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0148_piece_148_corner.png"
+    },
+    {
+      "piece_order": 149,
+      "image_name": "piece_149.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_149.jpg",
+      "corner_indices_pred": [
+        242,
+        1450,
+        2664,
+        3889
+      ],
+      "corner_points_xy_pred": [
+        [
+          1106.0,
+          247.0
+        ],
+        [
+          1106.0,
+          1107.0
+        ],
+        [
+          267.0,
+          1106.0
+        ],
+        [
+          268.0,
+          247.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0149_piece_149_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0149_piece_149_corner.png"
+    },
+    {
+      "piece_order": 150,
+      "image_name": "piece_150.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_150.jpg",
+      "corner_indices_pred": [
+        633,
+        1850,
+        3070,
+        4280
+      ],
+      "corner_points_xy_pred": [
+        [
+          1086.0,
+          232.0
+        ],
+        [
+          1085.0,
+          1093.0
+        ],
+        [
+          247.0,
+          1094.0
+        ],
+        [
+          245.0,
+          231.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0150_piece_150_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0150_piece_150_corner.png"
+    },
+    {
+      "piece_order": 151,
+      "image_name": "piece_151.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_151.jpg",
+      "corner_indices_pred": [
+        868,
+        2085,
+        3295,
+        4519
+      ],
+      "corner_points_xy_pred": [
+        [
+          1177.0,
+          248.0
+        ],
+        [
+          1175.0,
+          1110.0
+        ],
+        [
+          337.0,
+          1111.0
+        ],
+        [
+          339.0,
+          249.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0151_piece_151_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0151_piece_151_corner.png"
+    },
+    {
+      "piece_order": 152,
+      "image_name": "piece_152.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_152.jpg",
+      "corner_indices_pred": [
+        1006,
+        2218,
+        3427,
+        4643
+      ],
+      "corner_points_xy_pred": [
+        [
+          1013.0,
+          252.0
+        ],
+        [
+          1014.0,
+          1112.0
+        ],
+        [
+          177.0,
+          1112.0
+        ],
+        [
+          179.0,
+          251.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0152_piece_152_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0152_piece_152_corner.png"
+    },
+    {
+      "piece_order": 153,
+      "image_name": "piece_153.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_153.jpg",
+      "corner_indices_pred": [
+        619,
+        1851,
+        3070,
+        4279
+      ],
+      "corner_points_xy_pred": [
+        [
+          1064.0,
+          339.0
+        ],
+        [
+          1065.0,
+          1200.0
+        ],
+        [
+          227.0,
+          1200.0
+        ],
+        [
+          226.0,
+          340.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0153_piece_153_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0153_piece_153_corner.png"
+    },
+    {
+      "piece_order": 154,
+      "image_name": "piece_154.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_154.jpg",
+      "corner_indices_pred": [
+        279,
+        1502,
+        2722,
+        3948
+      ],
+      "corner_points_xy_pred": [
+        [
+          972.0,
+          267.0
+        ],
+        [
+          970.0,
+          1128.0
+        ],
+        [
+          132.0,
+          1126.0
+        ],
+        [
+          132.0,
+          266.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0154_piece_154_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0154_piece_154_corner.png"
+    },
+    {
+      "piece_order": 155,
+      "image_name": "piece_155.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_155.jpg",
+      "corner_indices_pred": [
+        648,
+        1877,
+        3091,
+        4309
+      ],
+      "corner_points_xy_pred": [
+        [
+          1177.0,
+          276.0
+        ],
+        [
+          1178.0,
+          1139.0
+        ],
+        [
+          339.0,
+          1138.0
+        ],
+        [
+          339.0,
+          276.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0155_piece_155_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0155_piece_155_corner.png"
+    },
+    {
+      "piece_order": 156,
+      "image_name": "piece_156.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_156.jpg",
+      "corner_indices_pred": [
+        244,
+        1474,
+        2670,
+        3883
+      ],
+      "corner_points_xy_pred": [
+        [
+          1050.0,
+          176.0
+        ],
+        [
+          1048.0,
+          1037.0
+        ],
+        [
+          211.0,
+          1036.0
+        ],
+        [
+          210.0,
+          176.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0156_piece_156_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0156_piece_156_corner.png"
+    },
+    {
+      "piece_order": 157,
+      "image_name": "piece_157.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_157.jpg",
+      "corner_indices_pred": [
+        952,
+        2178,
+        3400,
+        4624
+      ],
+      "corner_points_xy_pred": [
+        [
+          1198.0,
+          255.0
+        ],
+        [
+          1197.0,
+          1117.0
+        ],
+        [
+          358.0,
+          1116.0
+        ],
+        [
+          358.0,
+          257.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0157_piece_157_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0157_piece_157_corner.png"
+    },
+    {
+      "piece_order": 158,
+      "image_name": "piece_158.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_158.jpg",
+      "corner_indices_pred": [
+        275,
+        1505,
+        2700,
+        3560
+      ],
+      "corner_points_xy_pred": [
+        [
+          954.0,
+          259.0
+        ],
+        [
+          954.0,
+          1119.0
+        ],
+        [
+          123.0,
+          1119.0
+        ],
+        [
+          123.0,
+          259.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0158_piece_158_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0158_piece_158_corner.png"
+    },
+    {
+      "piece_order": 159,
+      "image_name": "piece_159.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_159.jpg",
+      "corner_indices_pred": [
+        279,
+        1506,
+        2714,
+        3941
+      ],
+      "corner_points_xy_pred": [
+        [
+          1087.0,
+          160.0
+        ],
+        [
+          1088.0,
+          1019.0
+        ],
+        [
+          248.0,
+          1019.0
+        ],
+        [
+          252.0,
+          158.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0159_piece_159_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0159_piece_159_corner.png"
+    },
+    {
+      "piece_order": 160,
+      "image_name": "piece_160.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_160.jpg",
+      "corner_indices_pred": [
+        988,
+        2211,
+        3417,
+        4632
+      ],
+      "corner_points_xy_pred": [
+        [
+          1058.0,
+          249.0
+        ],
+        [
+          1057.0,
+          1109.0
+        ],
+        [
+          219.0,
+          1109.0
+        ],
+        [
+          220.0,
+          249.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0160_piece_160_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0160_piece_160_corner.png"
+    },
+    {
+      "piece_order": 161,
+      "image_name": "piece_161.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_161.jpg",
+      "corner_indices_pred": [
+        597,
+        1815,
+        3015,
+        3875
+      ],
+      "corner_points_xy_pred": [
+        [
+          1057.0,
+          246.0
+        ],
+        [
+          1055.0,
+          1106.0
+        ],
+        [
+          225.0,
+          1106.0
+        ],
+        [
+          225.0,
+          246.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0161_piece_161_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0161_piece_161_corner.png"
+    },
+    {
+      "piece_order": 162,
+      "image_name": "piece_162.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_162.jpg",
+      "corner_indices_pred": [
+        836,
+        2065,
+        3271,
+        4486
+      ],
+      "corner_points_xy_pred": [
+        [
+          982.0,
+          243.0
+        ],
+        [
+          983.0,
+          1097.0
+        ],
+        [
+          145.0,
+          1096.0
+        ],
+        [
+          143.0,
+          243.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0162_piece_162_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0162_piece_162_corner.png"
+    },
+    {
+      "piece_order": 163,
+      "image_name": "piece_163.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_163.jpg",
+      "corner_indices_pred": [
+        910,
+        2128,
+        3332,
+        4192
+      ],
+      "corner_points_xy_pred": [
+        [
+          1053.0,
+          151.0
+        ],
+        [
+          1055.0,
+          1011.0
+        ],
+        [
+          223.0,
+          1012.0
+        ],
+        [
+          223.0,
+          152.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0163_piece_163_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0163_piece_163_corner.png"
+    },
+    {
+      "piece_order": 164,
+      "image_name": "piece_164.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_164.jpg",
+      "corner_indices_pred": [
+        621,
+        1837,
+        3040,
+        4250
+      ],
+      "corner_points_xy_pred": [
+        [
+          1089.0,
+          259.0
+        ],
+        [
+          1089.0,
+          1119.0
+        ],
+        [
+          250.0,
+          1120.0
+        ],
+        [
+          251.0,
+          259.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0164_piece_164_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0164_piece_164_corner.png"
+    },
+    {
+      "piece_order": 165,
+      "image_name": "piece_165.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_165.jpg",
+      "corner_indices_pred": [
+        635,
+        1877,
+        3086,
+        4296
+      ],
+      "corner_points_xy_pred": [
+        [
+          1174.0,
+          354.0
+        ],
+        [
+          1175.0,
+          1214.0
+        ],
+        [
+          338.0,
+          1214.0
+        ],
+        [
+          338.0,
+          354.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0165_piece_165_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0165_piece_165_corner.png"
+    },
+    {
+      "piece_order": 166,
+      "image_name": "piece_166.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_166.jpg",
+      "corner_indices_pred": [
+        604,
+        1830,
+        3048,
+        4285
+      ],
+      "corner_points_xy_pred": [
+        [
+          979.0,
+          253.0
+        ],
+        [
+          978.0,
+          1114.0
+        ],
+        [
+          141.0,
+          1113.0
+        ],
+        [
+          141.0,
+          252.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0166_piece_166_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0166_piece_166_corner.png"
+    },
+    {
+      "piece_order": 167,
+      "image_name": "piece_167.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_167.jpg",
+      "corner_indices_pred": [
+        619,
+        1839,
+        3036,
+        4250
+      ],
+      "corner_points_xy_pred": [
+        [
+          1007.0,
+          276.0
+        ],
+        [
+          1008.0,
+          1136.0
+        ],
+        [
+          170.0,
+          1138.0
+        ],
+        [
+          167.0,
+          276.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0167_piece_167_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0167_piece_167_corner.png"
+    },
+    {
+      "piece_order": 168,
+      "image_name": "piece_168.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_168.jpg",
+      "corner_indices_pred": [
+        958,
+        1820,
+        3026,
+        4242
+      ],
+      "corner_points_xy_pred": [
+        [
+          1093.0,
+          254.0
+        ],
+        [
+          1093.0,
+          1116.0
+        ],
+        [
+          262.0,
+          1115.0
+        ],
+        [
+          261.0,
+          255.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0168_piece_168_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0168_piece_168_corner.png"
+    },
+    {
+      "piece_order": 169,
+      "image_name": "piece_169.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_169.jpg",
+      "corner_indices_pred": [
+        635,
+        1849,
+        3068,
+        4306
+      ],
+      "corner_points_xy_pred": [
+        [
+          1092.0,
+          261.0
+        ],
+        [
+          1093.0,
+          1118.0
+        ],
+        [
+          253.0,
+          1118.0
+        ],
+        [
+          253.0,
+          257.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0169_piece_169_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0169_piece_169_corner.png"
+    },
+    {
+      "piece_order": 170,
+      "image_name": "piece_170.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_170.jpg",
+      "corner_indices_pred": [
+        612,
+        1826,
+        3028,
+        4272
+      ],
+      "corner_points_xy_pred": [
+        [
+          1104.0,
+          272.0
+        ],
+        [
+          1103.0,
+          1133.0
+        ],
+        [
+          266.0,
+          1134.0
+        ],
+        [
+          264.0,
+          271.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0170_piece_170_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0170_piece_170_corner.png"
+    },
+    {
+      "piece_order": 171,
+      "image_name": "piece_171.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_171.jpg",
+      "corner_indices_pred": [
+        286,
+        1495,
+        2713,
+        3947
+      ],
+      "corner_points_xy_pred": [
+        [
+          1188.0,
+          263.0
+        ],
+        [
+          1189.0,
+          1122.0
+        ],
+        [
+          349.0,
+          1122.0
+        ],
+        [
+          350.0,
+          263.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0171_piece_171_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0171_piece_171_corner.png"
+    },
+    {
+      "piece_order": 172,
+      "image_name": "piece_172.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_172.jpg",
+      "corner_indices_pred": [
+        610,
+        1836,
+        3047,
+        4260
+      ],
+      "corner_points_xy_pred": [
+        [
+          978.0,
+          277.0
+        ],
+        [
+          978.0,
+          1137.0
+        ],
+        [
+          140.0,
+          1138.0
+        ],
+        [
+          139.0,
+          277.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0172_piece_172_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0172_piece_172_corner.png"
+    },
+    {
+      "piece_order": 173,
+      "image_name": "piece_173.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_173.jpg",
+      "corner_indices_pred": [
+        836,
+        2046,
+        3268,
+        4475
+      ],
+      "corner_points_xy_pred": [
+        [
+          1069.0,
+          245.0
+        ],
+        [
+          1067.0,
+          1098.0
+        ],
+        [
+          231.0,
+          1098.0
+        ],
+        [
+          230.0,
+          245.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0173_piece_173_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0173_piece_173_corner.png"
+    },
+    {
+      "piece_order": 174,
+      "image_name": "piece_174.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_174.jpg",
+      "corner_indices_pred": [
+        596,
+        1819,
+        3000,
+        3861
+      ],
+      "corner_points_xy_pred": [
+        [
+          1069.0,
+          324.0
+        ],
+        [
+          1068.0,
+          1186.0
+        ],
+        [
+          237.0,
+          1184.0
+        ],
+        [
+          237.0,
+          323.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0174_piece_174_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0174_piece_174_corner.png"
+    },
+    {
+      "piece_order": 175,
+      "image_name": "piece_175.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_175.jpg",
+      "corner_indices_pred": [
+        249,
+        1477,
+        2683,
+        3897
+      ],
+      "corner_points_xy_pred": [
+        [
+          1090.0,
+          183.0
+        ],
+        [
+          1090.0,
+          1043.0
+        ],
+        [
+          251.0,
+          1045.0
+        ],
+        [
+          252.0,
+          183.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0175_piece_175_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0175_piece_175_corner.png"
+    },
+    {
+      "piece_order": 176,
+      "image_name": "piece_176.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_176.jpg",
+      "corner_indices_pred": [
+        319,
+        1528,
+        2746,
+        3606
+      ],
+      "corner_points_xy_pred": [
+        [
+          1049.0,
+          144.0
+        ],
+        [
+          1047.0,
+          1006.0
+        ],
+        [
+          217.0,
+          1005.0
+        ],
+        [
+          217.0,
+          145.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0176_piece_176_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0176_piece_176_corner.png"
+    },
+    {
+      "piece_order": 177,
+      "image_name": "piece_177.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_177.jpg",
+      "corner_indices_pred": [
+        595,
+        1834,
+        3061,
+        4290
+      ],
+      "corner_points_xy_pred": [
+        [
+          1191.0,
+          241.0
+        ],
+        [
+          1191.0,
+          1102.0
+        ],
+        [
+          351.0,
+          1104.0
+        ],
+        [
+          353.0,
+          243.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0177_piece_177_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0177_piece_177_corner.png"
+    },
+    {
+      "piece_order": 178,
+      "image_name": "piece_178.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_178.jpg",
+      "corner_indices_pred": [
+        623,
+        1841,
+        3048,
+        4279
+      ],
+      "corner_points_xy_pred": [
+        [
+          1082.0,
+          320.0
+        ],
+        [
+          1082.0,
+          1181.0
+        ],
+        [
+          244.0,
+          1182.0
+        ],
+        [
+          243.0,
+          322.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0178_piece_178_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0178_piece_178_corner.png"
+    },
+    {
+      "piece_order": 179,
+      "image_name": "piece_179.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_179.jpg",
+      "corner_indices_pred": [
+        582,
+        1443,
+        2643,
+        3877
+      ],
+      "corner_points_xy_pred": [
+        [
+          1094.0,
+          345.0
+        ],
+        [
+          1094.0,
+          1206.0
+        ],
+        [
+          264.0,
+          1206.0
+        ],
+        [
+          263.0,
+          346.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0179_piece_179_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0179_piece_179_corner.png"
+    },
+    {
+      "piece_order": 180,
+      "image_name": "piece_180.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_180.jpg",
+      "corner_indices_pred": [
+        984,
+        2192,
+        3031,
+        4235
+      ],
+      "corner_points_xy_pred": [
+        [
+          1020.0,
+          278.0
+        ],
+        [
+          1020.0,
+          1131.0
+        ],
+        [
+          181.0,
+          1131.0
+        ],
+        [
+          182.0,
+          278.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0180_piece_180_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0180_piece_180_corner.png"
+    },
+    {
+      "piece_order": 181,
+      "image_name": "piece_181.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_181.jpg",
+      "corner_indices_pred": [
+        937,
+        2174,
+        3366,
+        4603
+      ],
+      "corner_points_xy_pred": [
+        [
+          1184.0,
+          241.0
+        ],
+        [
+          1184.0,
+          1103.0
+        ],
+        [
+          346.0,
+          1102.0
+        ],
+        [
+          346.0,
+          241.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0181_piece_181_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0181_piece_181_corner.png"
+    },
+    {
+      "piece_order": 182,
+      "image_name": "piece_182.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_182.jpg",
+      "corner_indices_pred": [
+        581,
+        1794,
+        2999,
+        4229
+      ],
+      "corner_points_xy_pred": [
+        [
+          1121.0,
+          277.0
+        ],
+        [
+          1122.0,
+          1141.0
+        ],
+        [
+          282.0,
+          1139.0
+        ],
+        [
+          284.0,
+          278.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0182_piece_182_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0182_piece_182_corner.png"
+    },
+    {
+      "piece_order": 183,
+      "image_name": "piece_183.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_183.jpg",
+      "corner_indices_pred": [
+        603,
+        1463,
+        2673,
+        3898
+      ],
+      "corner_points_xy_pred": [
+        [
+          1187.0,
+          227.0
+        ],
+        [
+          1187.0,
+          1087.0
+        ],
+        [
+          356.0,
+          1087.0
+        ],
+        [
+          354.0,
+          226.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0183_piece_183_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0183_piece_183_corner.png"
+    },
+    {
+      "piece_order": 184,
+      "image_name": "piece_184.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_184.jpg",
+      "corner_indices_pred": [
+        620,
+        1844,
+        3044,
+        4278
+      ],
+      "corner_points_xy_pred": [
+        [
+          1191.0,
+          246.0
+        ],
+        [
+          1191.0,
+          1106.0
+        ],
+        [
+          353.0,
+          1106.0
+        ],
+        [
+          352.0,
+          247.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0184_piece_184_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0184_piece_184_corner.png"
+    },
+    {
+      "piece_order": 185,
+      "image_name": "piece_185.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_185.jpg",
+      "corner_indices_pred": [
+        615,
+        1477,
+        2674,
+        3916
+      ],
+      "corner_points_xy_pred": [
+        [
+          1096.0,
+          359.0
+        ],
+        [
+          1096.0,
+          1221.0
+        ],
+        [
+          266.0,
+          1220.0
+        ],
+        [
+          267.0,
+          358.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0185_piece_185_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0185_piece_185_corner.png"
+    },
+    {
+      "piece_order": 186,
+      "image_name": "piece_186.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_186.jpg",
+      "corner_indices_pred": [
+        298,
+        1511,
+        2715,
+        3941
+      ],
+      "corner_points_xy_pred": [
+        [
+          1177.0,
+          184.0
+        ],
+        [
+          1177.0,
+          1045.0
+        ],
+        [
+          339.0,
+          1044.0
+        ],
+        [
+          339.0,
+          183.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0186_piece_186_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0186_piece_186_corner.png"
+    },
+    {
+      "piece_order": 187,
+      "image_name": "piece_187.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_187.jpg",
+      "corner_indices_pred": [
+        234,
+        1447,
+        2680,
+        3897
+      ],
+      "corner_points_xy_pred": [
+        [
+          1087.0,
+          258.0
+        ],
+        [
+          1086.0,
+          1114.0
+        ],
+        [
+          248.0,
+          1116.0
+        ],
+        [
+          249.0,
+          256.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0187_piece_187_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0187_piece_187_corner.png"
+    },
+    {
+      "piece_order": 188,
+      "image_name": "piece_188.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_188.jpg",
+      "corner_indices_pred": [
+        262,
+        1468,
+        2683,
+        3899
+      ],
+      "corner_points_xy_pred": [
+        [
+          1004.0,
+          276.0
+        ],
+        [
+          1005.0,
+          1137.0
+        ],
+        [
+          166.0,
+          1138.0
+        ],
+        [
+          166.0,
+          276.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0188_piece_188_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0188_piece_188_corner.png"
+    },
+    {
+      "piece_order": 189,
+      "image_name": "piece_189.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_189.jpg",
+      "corner_indices_pred": [
+        624,
+        1854,
+        3073,
+        4307
+      ],
+      "corner_points_xy_pred": [
+        [
+          1190.0,
+          359.0
+        ],
+        [
+          1187.0,
+          1221.0
+        ],
+        [
+          351.0,
+          1221.0
+        ],
+        [
+          349.0,
+          359.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0189_piece_189_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0189_piece_189_corner.png"
+    },
+    {
+      "piece_order": 190,
+      "image_name": "piece_190.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_190.jpg",
+      "corner_indices_pred": [
+        255,
+        1485,
+        2705,
+        3923
+      ],
+      "corner_points_xy_pred": [
+        [
+          1096.0,
+          259.0
+        ],
+        [
+          1094.0,
+          1119.0
+        ],
+        [
+          257.0,
+          1119.0
+        ],
+        [
+          257.0,
+          259.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0190_piece_190_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0190_piece_190_corner.png"
+    },
+    {
+      "piece_order": 191,
+      "image_name": "piece_191.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_191.jpg",
+      "corner_indices_pred": [
+        215,
+        1440,
+        2647,
+        3870
+      ],
+      "corner_points_xy_pred": [
+        [
+          1088.0,
+          241.0
+        ],
+        [
+          1088.0,
+          1101.0
+        ],
+        [
+          250.0,
+          1099.0
+        ],
+        [
+          248.0,
+          240.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0191_piece_191_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0191_piece_191_corner.png"
+    },
+    {
+      "piece_order": 192,
+      "image_name": "piece_192.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_192.jpg",
+      "corner_indices_pred": [
+        949,
+        2165,
+        3380,
+        4590
+      ],
+      "corner_points_xy_pred": [
+        [
+          1150.0,
+          262.0
+        ],
+        [
+          1152.0,
+          1123.0
+        ],
+        [
+          313.0,
+          1123.0
+        ],
+        [
+          314.0,
+          263.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0192_piece_192_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0192_piece_192_corner.png"
+    },
+    {
+      "piece_order": 193,
+      "image_name": "piece_193.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_193.jpg",
+      "corner_indices_pred": [
+        265,
+        1487,
+        2699,
+        3928
+      ],
+      "corner_points_xy_pred": [
+        [
+          1083.0,
+          167.0
+        ],
+        [
+          1083.0,
+          1027.0
+        ],
+        [
+          247.0,
+          1029.0
+        ],
+        [
+          245.0,
+          166.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0193_piece_193_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0193_piece_193_corner.png"
+    },
+    {
+      "piece_order": 194,
+      "image_name": "piece_194.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_194.jpg",
+      "corner_indices_pred": [
+        975,
+        2194,
+        3412,
+        4626
+      ],
+      "corner_points_xy_pred": [
+        [
+          1072.0,
+          265.0
+        ],
+        [
+          1075.0,
+          1125.0
+        ],
+        [
+          233.0,
+          1126.0
+        ],
+        [
+          235.0,
+          265.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0194_piece_194_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0194_piece_194_corner.png"
+    },
+    {
+      "piece_order": 195,
+      "image_name": "piece_195.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_195.jpg",
+      "corner_indices_pred": [
+        315,
+        1541,
+        2756,
+        3991
+      ],
+      "corner_points_xy_pred": [
+        [
+          1067.0,
+          176.0
+        ],
+        [
+          1067.0,
+          1036.0
+        ],
+        [
+          229.0,
+          1037.0
+        ],
+        [
+          229.0,
+          175.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0195_piece_195_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0195_piece_195_corner.png"
+    },
+    {
+      "piece_order": 196,
+      "image_name": "piece_196.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_196.jpg",
+      "corner_indices_pred": [
+        627,
+        1854,
+        3057,
+        4281
+      ],
+      "corner_points_xy_pred": [
+        [
+          1079.0,
+          350.0
+        ],
+        [
+          1078.0,
+          1210.0
+        ],
+        [
+          239.0,
+          1211.0
+        ],
+        [
+          239.0,
+          352.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0196_piece_196_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0196_piece_196_corner.png"
+    },
+    {
+      "piece_order": 197,
+      "image_name": "piece_197.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_197.jpg",
+      "corner_indices_pred": [
+        920,
+        2139,
+        2977,
+        4186
+      ],
+      "corner_points_xy_pred": [
+        [
+          1186.0,
+          273.0
+        ],
+        [
+          1185.0,
+          1128.0
+        ],
+        [
+          347.0,
+          1128.0
+        ],
+        [
+          348.0,
+          274.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0197_piece_197_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0197_piece_197_corner.png"
+    },
+    {
+      "piece_order": 198,
+      "image_name": "piece_198.jpg",
+      "image_path": "puzzle_sources/raster_pieces/puzzle_pieces_experimental_set_11x18/piece_198.jpg",
+      "corner_indices_pred": [
+        584,
+        1799,
+        3018,
+        4225
+      ],
+      "corner_points_xy_pred": [
+        [
+          985.0,
+          342.0
+        ],
+        [
+          985.0,
+          1203.0
+        ],
+        [
+          147.0,
+          1203.0
+        ],
+        [
+          147.0,
+          343.0
+        ]
+      ],
+      "piece_json_path": "results/puzzle_cutting_11x18/piece_corners_json/0198_piece_198_corner.json",
+      "piece_vis_path": "results/puzzle_cutting_11x18/piece_visualizations/0198_piece_198_corner.png"
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "created_by": "svg_to_mujoco_models.py",
+  "input_svg_dir": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces",
+  "output_root": "simulation/assets/piece_model_3x5",
+  "thickness_mm": 5.0,
+  "sample_step_mm": 0.8,
+  "collision_model": "hull",
+  "num_total": 15,
+  "num_success": 15,
+  "num_fail": 0,
+  "items": [
+    {
+      "piece_id": "A1",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A1.svg",
+      "visual_obj": "visual_objs/A1.obj",
+      "collision_obj": "collision_objs/A1.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1035,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.057901499999999995,
+        0.047468840354033905
+      ],
+      "centroid_shift_m": [
+        0.05281227605694162,
+        0.0498936789699112
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "A2",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A2.svg",
+      "visual_obj": "visual_objs/A2.obj",
+      "collision_obj": "collision_objs/A2.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1288,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.0553095,
+        0.0562142511642228
+      ],
+      "centroid_shift_m": [
+        0.05268266325767672,
+        0.14779258145056118
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "A3",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A3.svg",
+      "visual_obj": "visual_objs/A3.obj",
+      "collision_obj": "collision_objs/A3.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1300,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.057604499999999996,
+        0.05907909117830589
+      ],
+      "centroid_shift_m": [
+        0.05267924089783347,
+        0.248348742888771
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "A4",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A4.svg",
+      "visual_obj": "visual_objs/A4.obj",
+      "collision_obj": "collision_objs/A4.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1300,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.056322,
+        0.05698410880600097
+      ],
+      "centroid_shift_m": [
+        0.051909476309214345,
+        0.34928783271700414
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "A5",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/A5.svg",
+      "visual_obj": "visual_objs/A5.obj",
+      "collision_obj": "collision_objs/A5.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1035,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.0553815,
+        0.057738288000000054
+      ],
+      "centroid_shift_m": [
+        0.05205580528690021,
+        0.45126530871070974
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "B1",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B1.svg",
+      "visual_obj": "visual_objs/B1.obj",
+      "collision_obj": "collision_objs/B1.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1325,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.04749841838041819,
+        0.045952362312243956
+      ],
+      "centroid_shift_m": [
+        0.1495712189916197,
+        0.04785566061076732
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "B2",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B2.svg",
+      "visual_obj": "visual_objs/B2.obj",
+      "collision_obj": "collision_objs/B2.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1578,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.05878139322916667,
+        0.07116957600000001
+      ],
+      "centroid_shift_m": [
+        0.15442357107430102,
+        0.15141062768617192
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "B3",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B3.svg",
+      "visual_obj": "visual_objs/B3.obj",
+      "collision_obj": "collision_objs/B3.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1572,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.04668454083632364,
+        0.04831499311598663
+      ],
+      "centroid_shift_m": [
+        0.14970004012105187,
+        0.2538832523696065
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "B4",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B4.svg",
+      "visual_obj": "visual_objs/B4.obj",
+      "collision_obj": "collision_objs/B4.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1557,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.05787039168443423,
+        0.05728594329475522
+      ],
+      "centroid_shift_m": [
+        0.1529394351664127,
+        0.3509818086065561
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "B5",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/B5.svg",
+      "visual_obj": "visual_objs/B5.obj",
+      "collision_obj": "collision_objs/B5.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1298,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.0476332667946604,
+        0.056298288000000016
+      ],
+      "centroid_shift_m": [
+        0.14925365854833167,
+        0.4524893282679963
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "C1",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C1.svg",
+      "visual_obj": "visual_objs/C1.obj",
+      "collision_obj": "collision_objs/C1.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1044,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.05844149999999999,
+        0.056209499999999996
+      ],
+      "centroid_shift_m": [
+        0.2468515945095252,
+        0.05278836388199249
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "C2",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C2.svg",
+      "visual_obj": "visual_objs/C2.obj",
+      "collision_obj": "collision_objs/C2.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1303,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.045010469135802464,
+        0.04829323960078958
+      ],
+      "centroid_shift_m": [
+        0.2525336204188946,
+        0.15139829314875766
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "C3",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C3.svg",
+      "visual_obj": "visual_objs/C3.obj",
+      "collision_obj": "collision_objs/C3.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1309,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.0570105,
+        0.06924928799999999
+      ],
+      "centroid_shift_m": [
+        0.2470222211660769,
+        0.25367828882350235
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "C4",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C4.svg",
+      "visual_obj": "visual_objs/C4.obj",
+      "collision_obj": "collision_objs/C4.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1300,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.046089132572312556,
+        0.05514743326933331
+      ],
+      "centroid_shift_m": [
+        0.25158672604877486,
+        0.3577651462826599
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    },
+    {
+      "piece_id": "C5",
+      "svg_path": "puzzle_sources/raw_svg/puzzle_300x505_3x5_pieces/pieces/C5.svg",
+      "visual_obj": "visual_objs/C5.obj",
+      "collision_obj": "collision_objs/C5.obj",
+      "collision_model": "hull",
+      "num_contour_points": 1032,
+      "thickness_m": 0.005,
+      "mm_per_svg_unit": 1.0,
+      "bbox_xy_size_m": [
+        0.057699,
+        0.04736085920167992
+      ],
+      "centroid_shift_m": [
+        0.24649071744492426,
+        0.45550101732805975
+      ],
+      "mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ],
+      "collision_mesh_scale": [
+        0.45,
+        0.45,
+        1.0
+      ]
+    }
+  ],
+  "fails": [],
+  "workspace_scale_xy": 0.45
+}
